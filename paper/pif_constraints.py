@@ -122,9 +122,9 @@ def r_bar(curve, P):
                             left=np.nan, right=np.nan))
 
 
-# --------------------------------------------------------------------------
+# #########################
 # Figure: r_max(a)
-# --------------------------------------------------------------------------
+# #########################
 def plot_rmax(curves, output=FIG_FILE):
     spins = np.array([s for s in SPINS if s in curves and _usable(curves[s])])
     fid = [window(curves[s]) for s in spins]
@@ -175,9 +175,9 @@ def plot_rmax(curves, output=FIG_FILE):
     return output
 
 
-# --------------------------------------------------------------------------
+# #########################
 # Per-source constraints
-# --------------------------------------------------------------------------
+# #########################
 def source_constraints(source, curves, k_w=1.0, k_a=1.0, mass_range=None):
     """
     Valid (M, a) cells of a source within mass_range (default: catalogue range;
@@ -249,16 +249,16 @@ def write_table(rows, output=TABLE_FILE):
     lines = [
         r'\begin{table*}',
         r'\caption{Constraints on the individual sources for the fiducial parameters '
-        r'($h_\textup{ISCO}=0.1$, $\alpha=0.01$).}',
+        r'(($h_\textup{ISCO}=0.1$, $\alpha=0.01$, $q=3/2$).}',
         r'\label{tab:constraints}',
         r'\centering',
         r'\begin{tabular}{lcccccc}',
-        r'\hline\hline',
+        r'\toprule',
         r'Source & $\log P$ & $a>0$ & $a<0$ & $\bar r$ [$R_g$] & '
         r'\multicolumn{2}{c}{$\log M_\textup{max}$} \\',
-        r'\cline{6-7}',
+        r'\cmidrule{6-7}',
         f'& & & & & $a={A_THORNE:g}$ & $a={A_EXTREMAL:g}$ \\\\',
-        r'\hline',
+        r'\midrule',
     ]
 
     def fmt_M(M, M_hi):
@@ -272,7 +272,7 @@ def write_table(rows, output=TABLE_FILE):
             f"{_fmt_range(c['a_neg'])} & {rb} & {fmt_M(c['M_max'], c['M_hi'])} & "
             f"{fmt_M(c['M_max_ext'], c['M_hi'])} \\\\")
     lines += [
-        r'\hline',
+        r'\bottomrule',
         r'\end{tabular}',
         r'\tablefoot{',
         r'$P=M\nu_0$ in Hz\,$M_\odot$, with the rest-frame frequency $\nu_0=\nu_\textup{obs}(1+z)$, '
@@ -286,7 +286,7 @@ def write_table(rows, output=TABLE_FILE):
         rf'$P_\textup{{max}}\simeq{_fmt_sci(P_MAX)}$\,Hz\,$M_\odot$ for $a={A_THORNE:g}$ and '
         rf'$P_\textup{{max}}\simeq{_fmt_sci(P_MAX_EXT)}$\,Hz\,$M_\odot$ for $a={A_EXTREMAL:g}$ '
         r'($\nu_\textup{LT}=\nu_\phi$ at $r_\textup{ISCO}=1$); '
-        r'it does not depend on $h_\textup{ISCO}$ and $\alpha$. '
+        r'it does not depend on $h_\textup{ISCO}$, $\alpha$ and $q$. '
         r'For $a=1$ this is a kinematic bound only: $t_\textup{wave}$ diverges '
         r'($c_s=0$ at $r_\textup{ISCO}$), so no configuration with $a=1$ satisfies the PIF conditions.',
         r'$^\dagger$~$M_\textup{max}$ is below the upper end of the mass range.',
