@@ -96,7 +96,7 @@ R_OUT_GRID = np.concatenate([
     np.logspace(0, 1, N_R_OUT_INNER, endpoint=False),
     np.logspace(1, np.log10(200.0), N_R_OUT_OUTER),
 ])
-R_IN_MARGIN = 1.001      # only r_out > R_IN_MARGIN * r_in is used
+R_IN_MARGIN = 1.001      # smallest r_out / r_in: first node of every spin
 # Extended grid for thickness profiles flatter than q = 3/2 (pif_q.py), for
 # which the valid region reaches much larger radii: the same nodes up to 200,
 # then the same logarithmic density up to R_OUT_EXT_MAX.
@@ -172,26 +172,32 @@ def build_spin_curves(spins, hr_isco=HR_ISCO_DEFAULT, q=Q_SOUND,
     Returns {float(spin): SpinCurves}; spins with no valid r_out are omitted.
     q is the exponent of the sound-speed profile (pif_core.sound_speed) and
     r_out_grid the outer radii; the defaults reproduce the fiducial model.
+    The r_out of each spin are R_IN_MARGIN * r_in and the nodes of r_out_grid
+    beyond it. With r_out_grid alone the first node can be up to one grid step
+    outside r_in: the largest g is then underestimated, and the minimum |a| of
+    a source overestimated.
     """
     spins = np.unique(np.asarray(spins, dtype=float))
     r_out_grid = np.asarray(r_out_grid, dtype=float)
     r_in = r_isco(spins)
-    n_nodes = radial_nodes(r_out_grid)
-    g, tau_w, tau_a = (np.empty((spins.size, r_out_grid.size))
-                       for _ in range(3))
+    r_first = R_IN_MARGIN * r_in[:, None]
+    nodes = np.sort(np.hstack([np.tile(r_out_grid, (spins.size, 1)), r_first]),
+                    axis=1)
+    n_nodes = radial_nodes(nodes)
+    g, tau_w, tau_a = (np.empty(nodes.shape) for _ in range(3))
     for n_rad in np.unique(n_nodes):
-        sel = n_nodes == n_rad
-        geo = pif_geometric(spins[:, None], r_out_grid[None, sel],
-                            r_in=r_in[:, None], q=q, HR_ref=hr_isco,
-                            n_rad=int(n_rad))
-        g[:, sel], tau_w[:, sel], tau_a[:, sel] = geo.g, geo.tau_w, geo.tau_a
+        sel = n_nodes == n_rad                # (n_spins, n_nodes)
+        i_spin = np.nonzero(sel)[0]           # spin of each selected node
+        geo = pif_geometric(spins[i_spin], nodes[sel], r_in=r_in[i_spin], q=q,
+                            HR_ref=hr_isco, n_rad=int(n_rad))
+        g[sel], tau_w[sel], tau_a[sel] = geo.g, geo.tau_w, geo.tau_a
     curves = {}
     for i, spin in enumerate(spins):
-        keep = r_out_grid > R_IN_MARGIN * r_in[i]
+        keep = nodes[i] >= r_first[i]
         if not keep.any():
             continue
         curves[float(spin)] = SpinCurves(
-            r_out_grid[keep],
+            nodes[i, keep],
             PIFGeometric(g[i, keep], tau_w[i, keep], tau_a[i, keep],
                          geo.HR_ref, geo.alpha_ref),
         )

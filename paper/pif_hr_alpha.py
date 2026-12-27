@@ -357,8 +357,10 @@ def plot_source_timescales(curves, source_idx, data, outfile=None):
                 if c is None:
                     continue
                 m = _match_from_curves(c, nu0, M_ref, alpha=al, hr_isco=hr)
-                ax.plot(m['r_out'], m['t_wave'], color=col, lw=0.8, ls=':')
-                ax.plot(m['r_out'], m['t_align'], color=col, lw=0.8, ls='--',
+                # first node (1.001 r_isco) not drawn, as in pif_plots
+                r_out = m['r_out'][1:]
+                ax.plot(r_out, m['t_wave'][1:], color=col, lw=0.8, ls=':')
+                ax.plot(r_out, m['t_align'][1:], color=col, lw=0.8, ls='--',
                         label=f'$a={spin:.3g}$')
                 _plot_precession_markers(ax, m, nu0, col)
             ax.axhline(1.0 / nu0, color='k', lw=0.5, ls=(0, (20, 10)))

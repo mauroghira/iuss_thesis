@@ -52,10 +52,12 @@ def compute():
         out[q] = {}
         for a in SPINS:
             c = pc.nearest(curves, a)
-            g = c.geo.g
-            h_min = HR_ISCO_DEFAULT * g * c.geo.tau_w
-            a_max = ALPHA * g * c.geo.tau_a
-            out[q][a] = tuple(v[::-1] for v in (g, h_min, a_max, c.r_out))
+            # the first node, 1.001 r_isco (build_spin_curves), is far outside
+            # P_LIM and would stretch the axes: use the nodes of R_OUT only
+            g = c.geo.g[1:]
+            h_min = HR_ISCO_DEFAULT * g * c.geo.tau_w[1:]
+            a_max = ALPHA * g * c.geo.tau_a[1:]
+            out[q][a] = tuple(v[::-1] for v in (g, h_min, a_max, c.r_out[1:]))
     return out
 
 
