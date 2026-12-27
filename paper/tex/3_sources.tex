@@ -3,8 +3,9 @@
 \label{sec:results}
 %==========================================================================
 
-For each source of Table~\ref{tab:catalog} we search the $(a,M)$ plane for valid configurations, i.e.\ for a precession radius $\bar r$ that satisfies Eqs.~\eqref{eq2:Pcond} and \eqref{eq2:Ncond}, using the fiducial parameters $h_\textup{ISCO}=0.1$ and $\alpha=0.01$.
+For each source of Table~\ref{tab:catalog} we search the $(a,M)$ plane for valid configurations, i.e.\ for a precession radius $\bar r$ that satisfies Eqs.~\eqref{eq2:Pcond} and \eqref{eq2:Ncond}, using the fiducial parameters $h_\textup{ISCO}=0.1$, $\alpha=0.01$ and $q=3/2$.
 %The dependence on $h_\textup{ISCO}$ and $\alpha$ is discussed in Appendix~\ref{app:params}, and the regularities that emerge from the individual sources are generalised to the whole $(M,\nu_0)$ plane in Sect.~\ref{sec:general}.
+In this section we describe what the search gives, and leave the physical origin of the limits to Sect.~\ref{sec:general}.
 
 The precession frequency of Eq.~\eqref{eq2:gdef} is defined in the rest frame of the source, whereas Table~\ref{tab:catalog} lists the observed frequencies.
 Cosmological time dilation stretches every period by $1+z$, so we compare the model with
@@ -14,33 +15,32 @@ Cosmological time dilation stretches every period by $1+z$, so we compare the mo
     \qquad
     P=m\,\nu_0=m\,\nu_\textup{obs}\,(1+z).
 \end{equation}
-The correction increases $P$ by 0.049~dex for J1231 ($z=0.119$) and by less than 0.02~dex for all the other sources, much less than the uncertainty on the masses; it changes the bounds on the spin by at most 0.04.
+The correction increases $P$ by less than 0.05~dex, much less than the uncertainty on the masses.
 
-As a first step we impose only the frequency condition, Eq.~\eqref{eq2:Pcond}, without the timescale conditions.
+%--------------------------------------------------------------------------
+\subsection{Meaning of the limits}
+\label{sec3:grids}
+
+The search has two steps.
+The first imposes only the frequency condition, Eq.~\eqref{eq2:Pcond}.
 Figure~\ref{fig:solid_aR} shows, for each source, the outer radii at which the flow precesses at the observed frequency for some mass within the published range.
 Two features are already apparent.
-First, every band is bounded from below by the ISCO: at a given spin, the fastest precession is that of a ring at the ISCO, so for $|a|$ below a minimum value no radius reproduces $\nu_0$.
-For the sources with $\nu_0\gtrsim10^{-4}$~Hz and $M\gtrsim10^6\,M_\odot$ this rules out retrograde spins and requires $r_\textup{out}\lesssim15\,R_g$.
-Second, the sources with lower $P$ (J1347, J1257, Mrk~142, J1231 and NGC~4945) admit both spin signs and larger radii, up to several $10^2\,R_g$ for NGC~4945.
-In the following we add the conditions of Eq.~\eqref{eq2:Ncond}, which select the part of each band where the flow precesses rigidly for at least one period.
-\begin{figure}
+First, every band starts from the ISCO at a minimum $|a|$, below which no radius reproduces $\nu_0$; the required radius then increases with $|a|$, and at fixed spin it decreases with the mass.
+Second, most sources admit only prograde spins, with $r_\textup{out}\lesssim16\,R_g$, whereas J1347, J1257, Mrk~142, J1231 and NGC~4945 admit both signs of the spin and wider flows, up to $\simeq460\,R_g$ for NGC~4945.
+The second step, Eq.~\eqref{eq2:Ncond}, selects the part of each band where the flow precesses rigidly for at least one period.
+Figure~\ref{fig:grid} shows the configurations that pass both steps, and Table~\ref{tab:constraints} lists the corresponding intervals of spin and precession radius.
+Every source admits valid configurations within its published mass range, but only in a restricted part of the $(a,M)$ plane.
+
+\begin{figure*}
     \centering
-    \includegraphics[width=\linewidth]{3_sources/pif_solid_aR.pdf}
+    \includegraphics[width=0.9\hsize]{3_sources/pif_solid_aR.pdf}
     \caption{
-    Outer radii $r_\textup{out}$ at which the flow precesses at the rest-frame QPO frequency, $\nu_\textup{solid}(a,r_\textup{out})=\nu_\textup{obs}(1+z)$, as a function of spin, for each source of Table~\ref{tab:catalog} (split between the two panels in the order of the table).
+    Outer radii $r_\textup{out}$ at which the flow precesses at the rest-frame QPO frequency, $\nu_\textup{solid}(a,r_\textup{out})=\nu_\textup{obs}(1+z)$, as a function of spin, for each source of Table~\ref{tab:catalog} (split between the two panels in the order of Table~\ref{tab:constraints}).
     The shaded band of each source is bounded by the curves for the lowest and highest mass of its published range.
     The dashed line is $r_\textup{ISCO}(a)$.
     }
     \label{fig:solid_aR}
-\end{figure}
-
-
-%--------------------------------------------------------------------------
-\subsection{Valid configurations}
-\label{sec3:grids}
-
-Figure~\ref{fig:grid} shows the valid configurations of each source in the $(a,M)$ plane, and Table~\ref{tab:constraints} summarises them within the published mass ranges.
-Since validity depends on $M$ and $\nu_0$ only through $P$, the valid regions of all the sources have the same shape, shifted in $\log M$ by $-\log\nu_0$; the sources differ in where their mass range falls within this shape.
+\end{figure*}
 
 \begin{figure*}
     \centering
@@ -55,63 +55,34 @@ Since validity depends on $M$ and $\nu_0$ only through $P$, the valid regions of
 \input{3_sources/pif_source_constraints.tex}
 %fai modifiche nel codice che la genera per sistemare trtattini etc,,
 
-The shape has two edges.
-The upper edge, at high mass, is a geometric limit.
-By Eq.~\eqref{eq2:signLT}, $g_\textup{LT}$ has the same sign at all radii, so that $g(a,r_\textup{out})$ in Eq.~\eqref{eq2:gdef} is the $w$-weighted mean of $|g_\textup{LT}|$ over $[r_\textup{ISCO},r_\textup{out}]$.
-Since $|g_\textup{LT}|$ decreases with $r$, this mean is lower than the value at the inner edge, and tends to it for $r_\textup{out}\to r_\textup{ISCO}$:
-\begin{equation}
-    \label{eq3:gmax}
-    g(a,r_\textup{out})<g_\textup{max}(a)\doteq\left|g_\textup{LT}\left(r_\textup{ISCO}(a),a\right)\right| .
-\end{equation}
-The fastest flow is thus the narrowest one, a ring at the ISCO, which precesses at the test-particle frequency (Sect.~\ref{sec2:pif}).
-Equation~\eqref{eq2:Pcond} therefore has a solution only if $P<g_\textup{max}(a)$, that is, at a given spin, only for
-\begin{equation}
-    \label{eq3:Mmax_a}
-    M<g_\textup{max}(a)\,\frac{M_\odot}{\nu_0},
-\end{equation}
-whatever $h_\textup{ISCO}$ and $\alpha$.
-For $a<1$ this is also the edge of the valid region, because for $\bar r\to r_\textup{ISCO}$ the wave-propagation time vanishes and the alignment time diverges, so that Eq.~\eqref{eq2:Ncond} holds.
+For each sign of the spin, the valid region of Fig.~\ref{fig:grid} has two edges, which correspond to the two limits of Eq.~\eqref{eq4:window}.
+Each limit of Table~\ref{tab:constraints} is set by one of them:
+\begin{enumerate}[I]
+    \item \textit{Minimum $|a|$ and maximum mass.}
+    Beyond this edge $P>g_\textup{max}(a)$: no flow precesses fast enough, whatever its outer radius.
+    In Fig.~\ref{fig:solid_aR} it is where the band of a source meets the ISCO.
+    The highest mass allowed for any spin is $M_\textup{max}$ in Table~\ref{tab:constraints}.
+    \item \textit{Maximum $|a|$ and minimum mass.}
+    Beyond this edge $P<P_\textup{min}(a)$: a flow that precesses at $\nu_0$ exists, but it is too wide to complete one cycle as a rigid body, because it aligns with the BH equator within one period or, for $a\gtrsim0.9$, because bending waves do not cross it in time.
+\end{enumerate}
+At fixed spin, the outer radius $\bar r$ of the flow goes from $r_\textup{ISCO}$ at the first edge to its largest value at the second.
+The intervals of Table~\ref{tab:constraints} are the union over the published mass range: at a given mass the valid spins are fewer, and they shift to higher $|a|$ as the mass increases (Fig.~\ref{fig:grid}).
 
-The function $g_\textup{max}$ vanishes for $a=0$ and increases with $|a|$ for both signs of the spin, but much faster for prograde spins, whose ISCO is closer to the hole.
-For retrograde spins it reaches $110$~Hz at $a=-1$, a value that prograde spins already attain at $a=0.25$.
-For prograde spins it is $1.05\times10^4$~Hz at $a=0.998$ and tends to $c/(4\pi R_{g,\odot})=1.62\times10^4$~Hz for $a\to1$, where $r_\textup{ISCO}\to1$ and $\Omega_z(r_\textup{ISCO})\to0$, so that $g_\textup{LT}\to g_\varphi=c/[2\pi R_{g,\odot}(1+a)]$ (Eqs.~\ref{eq2:epiz} and \ref{eq2:scale_nu}).
-Each source has therefore a maximal mass
-\begin{equation}
-    \label{eq3:Mmax}
-    M_\textup{max}=1.62\times10^{4}\,M_\odot\left(\frac{\nu_0}{\textup{Hz}}\right)^{-1},
-\end{equation}
-and retrograde configurations exist only for
-\begin{equation}
-    \label{eq3:Mmaxretro}
-    M<110\,M_\odot\left(\frac{\nu_0}{\textup{Hz}}\right)^{-1},
-\end{equation}
-i.e.\ for $P<110$~Hz\,$M_\odot$.
-The limit of Eq.~\eqref{eq3:Mmax} is approached for $a\to1$ and $\bar r\to r_\textup{ISCO}$ but is not reached, because no configuration with $a=1$ is valid (Sect.~\ref{sec2:numerics}).
-If the spin is limited to $a\leq0.998$ \citep{Thorne1974}, the coefficient of Eq.~\eqref{eq3:Mmax} decreases by a factor of 1.53, to $1.05\times10^4\,M_\odot$.
-
-At lower masses the precession radius moves outwards.
-The lower edge of the valid region is where it moves so far that the flow aligns within one period, or, for $a\gtrsim0.9$, where bending waves no longer cross it within one period.
-Because the lower edge depends on ($h_\textup{ISCO}$, $\alpha$, $q$) and the upper one does not, the bounds on $|a|$ from below and on $M$ from above in Table~\ref{tab:constraints} are independent of the disc parameters, whereas the bounds on $|a|$ from above are not (Appendix~\ref{app:params}).
-
-According to Eq.~\eqref{eq3:Mmaxretro}, the sources fall into two groups: those with $P>110$~Hz\,$M_\odot$ over their whole mass range, for which retrograde flows are excluded (Sect.~\ref{sec3:highP}), and those whose mass range extends below this value (Sect.~\ref{sec3:lowP}).
-
+The valid region has the same shape for all the sources, shifted along the mass axis.
+What changes is the part of it that falls within the published mass range, and in this respect the sources form two groups (Sects.~\ref{sec3:highP} and \ref{sec3:lowP}).
+Sources with two QPOs are subject to a further condition (Sect.~\ref{sec3:pairs}).
 
 %--------------------------------------------------------------------------
 \subsection{Fast prograde spins and compact flows}
 \label{sec3:highP}
 
-Ten of the fifteen sources (RE~J1034+396, MS~2254.9-3712, Mrk~766, MCG-06-30-15, ESO~113-G010, 1H~0707-495, NGC~1365, NGC~5506, NGC~4151 and 1ES~1927+654) have $P>110$~Hz\,$M_\odot$ over their whole mass range.
-Retrograde flows are excluded for all of them, and a prograde spin above a minimum value is required, between $0.29$ (RE~J1034+396, at its lowest mass) and $0.84$ (1ES~1927+654 at 2.4~mHz).
-The precessing flow is compact: $\bar r\lesssim9\,R_g$ (up to $11\,R_g$ at the lowest mass of RE~J1034+396), and in most cases $\bar r\simeq2$-$6\,R_g$, at most a few times $r_\textup{ISCO}$.
-The sources with the narrowest mass ranges are the most constraining: the valid spins lie in $0.65\lesssim a\lesssim0.96$ for MS~2254.9-3712 and in $0.47\lesssim a\lesssim0.95$ for ESO~113-G010.
+Ten of the fifteen sources have no valid retrograde spin (dashes in Table~\ref{tab:constraints}).
+They require a prograde spin above a minimum value, between $\simeq0.3$ and $\simeq0.8$ depending on the source, and a compact flow, which extends to a few $r_\textup{ISCO}$ and never beyond $11\,R_g$.
+Their valid configurations form a diagonal strip in the $(a,M)$ plane, along which the required spin increases with the mass, up to nearly maximal values at the upper end of the widest mass ranges.
 
-Figure~\ref{fig:mrk766} illustrates this group with Mrk~766, whose published masses range from $1.3\times10^6\,M_\odot$ \citep{Giacche2014} to the reverberation-mapping value of $6.6\times10^6\,M_\odot$ \citep{BentzKatz2015}, i.e.\ $P\simeq200$-$1200$~Hz\,$M_\odot$.
-At the geometric mean of the range ($M=3.1\times10^6\,M_\odot$, left panel), no flow precesses fast enough for $a\leq0.5$: even a ring at the ISCO is slower than the QPO.
-Of the spins shown, only $a=0.9$ is valid, with $\bar r=6.0\,R_g$.
-At fixed $a=0.9$ (right panel) the precession radius moves inwards as the mass increases, from $6.6\,R_g$ at $2.6\times10^6\,M_\odot$ to $3.7\,R_g$ at $7.4\times10^6\,M_\odot$, and all these configurations are valid.
-For $M\leq1.8\times10^6\,M_\odot$ it lies instead at $\bar r\geq7.9\,R_g$, where both conditions fail.
-The required spin therefore increases with the mass: $0.39\leq a\leq0.85$ at the lowest mass and $0.76\leq a\leq0.94$ at the reverberation-mapping value.
-For the highest masses the upper bound on the spin is set by wave propagation, because near the ISCO of a rapidly spinning hole $\Omega_z\ll\Omega_\varphi$ and the sound speed $c_s=H\Omega_z$ is small (Sect.~\ref{sec2:timescales}).
+Figure~\ref{fig:mrk766} shows how the limits arise in the case of Mrk~766.
+At fixed mass (left panel) most spins have no precession radius: around a retrograde or slowly spinning hole even the fastest flow is slower than the QPO.
+At fixed spin (right panel) the precession radius moves inwards as the mass increases, and at the lowest masses it lies so far out that both timescale conditions fail.
 
 \begin{figure*}
     \centering
@@ -128,38 +99,22 @@ For the highest masses the upper bound on the spin is set by wave propagation, b
     \label{fig:mrk766}
 \end{figure*}
 
-\paragraph{Upper limits on the mass.}
-For two entries, NGC~4151 and the higher-frequency QPO of 1H~0707-495, $M_\textup{max}$ falls below the upper end of the mass range (daggers in Table~\ref{tab:constraints}), so that part of the published estimates is incompatible with the model for any spin and any $(h_\textup{ISCO},\alpha, q)$.
-The most significant case is NGC~4151, the source with the highest $P$, for which $M_\textup{max}=2.7\times10^7\,M_\odot$.
-The upper fifth of its mass range in logarithm, which includes the reverberation-mapping estimate \citep{Bentz2006}, is excluded, and the QPO requires both a mass in the lower part of the published range and $a\gtrsim0.83$.
-For instance, at $a=0.95$ precession radii exist only for $M\lesssim6.5\times10^6\,M_\odot$, with $\bar r\simeq2.4$-$3.5\,R_g$.
-For 1H~0707-495 (QPO a), $M_\textup{max}=5.9\times10^7\,M_\odot$ excludes the central value of the highest estimate in Table~\ref{tab:catalog} \citep{Titarchuk2025}, although not the lower end of its uncertainty.
-
-These limits require a spin arbitrarily close to one.
-For $a\leq0.998$ they decrease by a factor of 1.53: the limit for NGC~4151 becomes $1.8\times10^7\,M_\odot$, which excludes the upper third of its mass range in logarithm, and the limit for 1H~0707-495 (QPO a) becomes $3.9\times10^7\,M_\odot$, below the whole uncertainty interval of the highest estimate.
-Four more entries are then affected.
-For RE~J1034+396 and MCG-06-30-15 the limit, $\simeq3.8\times10^7\,M_\odot$, excludes the highest estimates in Table~\ref{tab:catalog} \citep{Czerny2016,Das2025}.
-For NGC~1365, $4.8\times10^7\,M_\odot$ excludes the estimate from the bulge luminosity \citep{Risaliti2009}, and for 1ES~1927+654 at 2.4~mHz, $4.2\times10^6\,M_\odot$ excludes the highest of the host-galaxy estimates \citep{Li2022}.
-For the second QPO of 1H~0707-495 the limit, $8.4\times10^7\,M_\odot$, is close to the top of the range.
-In all these sources the lower estimates remain allowed, with $a\gtrsim0.3$-$0.85$.
-
+\paragraph{Limits on the mass.}
+For six of these sources $M_\textup{max}$ falls within the published mass range (daggers in Table~\ref{tab:constraints}), so that the highest mass estimates are incompatible with the model.
+For NGC~4151 and the higher-frequency QPO of 1H~0707-495 this holds for any spin, for RE~J1034+396, MCG-06-30-15, NGC~1365 and 1ES~1927+654 if $a\leq0.998$ (last two columns).
+The strongest case is NGC~4151: unless the QPO is a harmonic of the precession (Sect.~\ref{sec4:gmax}), it requires $a\gtrsim0.82$ and a mass below the reverberation-mapping value \citep{Bentz2006}.
 
 %--------------------------------------------------------------------------
-\subsection{Both spin signs and larger flows}
+\subsection{Both spin signs and wider flows}
 \label{sec3:lowP}
 
-For J1347, J1257, Mrk~142, J1231 and NGC~4945 the mass range extends below $P=110$~Hz\,$M_\odot$, so that retrograde flows are possible.
-Every mass of their ranges is allowed for some prograde spin.
-Retrograde spins are allowed over the whole range only for J1231 and NGC~4945 ($P\leq8$~Hz\,$M_\odot$).
-For the other three sources, whose ranges reach $P\simeq200$-$340$~Hz\,$M_\odot$, they are restricted by Eq.~\eqref{eq3:Mmaxretro} to $M<3.3\times10^6\,M_\odot$ (J1257), $M<1.5\times10^6\,M_\odot$ (Mrk~142), and $M<9.0\times10^6\,M_\odot$ (J1347, higher frequency); at higher masses only prograde spins are allowed, as in Sect.~\ref{sec3:highP}.
-The spin is less constrained than in the first group: for J1347, J1257 and Mrk~142, prograde spins between $\simeq0.1$-$0.2$ and $0.8$-$0.9$ and retrograde spins with $|a|\gtrsim0.1$-$0.4$ are valid for some mass of the range.
-The precessing flow is larger, $\bar r\simeq4$-$20\,R_g$.
+The other five sources, J1347, J1257, Mrk~142, J1231 and NGC~4945, admit both prograde and retrograde spins.
 
-Figure~\ref{fig:j1257} shows the timescales of J1257 at the geometric mean of its mass range, $M=2.4\times10^6\,M_\odot$ ($P=82$~Hz\,$M_\odot$).
-Retrograde spins with $|a|\geq0.5$ and prograde spins $0.25\leq a\leq0.5$ are valid, with $\bar r\simeq6$-$11\,R_g$.
-For $a=-0.25$ and $|a|\leq0.01$ even a ring at the ISCO precesses too slowly, while for $a\geq0.9$ the precession radius moves out to $15$-$21\,R_g$, where both conditions fail.
-At fixed $a=0.5$ (right panel) the whole mass range is valid, and the precession radius decreases from $15\,R_g$ at $10^6\,M_\odot$ to $5.8\,R_g$ at $5.9\times10^6\,M_\odot$.
-Over the mass range, J1257 requires $0.11\leq a\leq0.84$ or $a\leq-0.14$.
+\paragraph{Weakly constrained sources.}
+For J1347, J1257 and Mrk~142 only holes that spin slowly, or very fast in the prograde direction, are excluded.
+Every published mass is valid for some prograde spin, whereas retrograde solutions exist only below a maximum mass.
+The flow can be wider than in the first group, up to $\simeq20\,R_g$.
+Figure~\ref{fig:j1257} shows the case of J1257: at the central mass both signs of the spin have valid precession radii, except for the slowest spins, which have no precession radius, and the fastest prograde ones, for which the flow is too wide.
 
 \begin{figure*}
     \centering
@@ -172,12 +127,10 @@ Over the mass range, J1257 requires $0.11\leq a\leq0.84$ or $a\leq-0.14$.
     \label{fig:j1257}
 \end{figure*}
 
-Two sources require a slowly spinning hole.
-J1231, the least massive of the sample ($3$-$10\times10^4\,M_\odot$, $P=2.5$-$8$~Hz\,$M_\odot$), is valid only for $0<a\leq0.38$ or $a<0$, with the largest precession radii of the sample, up to $46\,R_g$ (Fig.~\ref{fig:2xmm}).
-At these radii $t_\textup{wave}$ and $t_\textup{align}$ are both close to $1/\nu_0$, so that the range of valid radii is narrow.
-For $a=0.5$ no mass of the range is valid, because the flow aligns within one period at all the precession radii ($31$-$58\,R_g$); for $a=0.9$ both conditions fail.
-NGC~4945, with the lowest frequency of the sample ($P=0.2$-$2$~Hz\,$M_\odot$), requires $0<a\leq0.21$ or $-0.39\leq a<0$, and $\bar r\simeq6$-$74\,R_g$, partly outside the bending-wave regime (Sect.~\ref{sec2:timescales}).
-At the mass given by the rotation of the masers, $1.4\times10^6\,M_\odot$ \citep{Greenhill1997}, the valid spins are $|a|\lesssim0.1$.
+\paragraph{Slowly spinning holes.}
+J1231 and NGC~4945 are the opposite case to that of Sect.~\ref{sec3:highP}: what the model limits is the maximum spin, not the minimum.
+A prograde hole must spin slowly, $a\lesssim0.4$ and $a\lesssim0.2$, respectively, and the flow can be the widest of the sample, up to several tens of $R_g$.
+Figure~\ref{fig:2xmm} shows that at $a=0.5$ J1231 has a precession radius at every mass of its range, but always at radii where the flow aligns within one period.
 
 \begin{figure*}
     \centering
@@ -195,36 +148,20 @@ At the mass given by the rotation of the masers, $1.4\times10^6\,M_\odot$ \citep
 \label{sec3:pairs}
 
 Four sources show two frequencies (Table~\ref{tab:catalog}), which must be reproduced by the same $M$ and $a$.
+A joint solution exists for all of them, but in one source the two QPOs were observed at different epochs, and in the other three at the same time.
 
 \paragraph{1ES~1927+654.}
-The two frequencies were observed at different epochs, as the QPO drifted from 0.9 to 2.4~mHz \citep{Masterson2025}.
+The QPO drifted from 0.9 to 2.4~mHz in about two years \citep{Masterson2025}.
 In the model this can be interpreted as a single flow around a fixed BH whose outer radius shrinks.
 Both frequencies are valid together only for
 \begin{equation}
     \label{eq3:1es}
-    0.85\lesssim a\lesssim0.96,\qquad M\lesssim1.6\times10^6\,M_\odot ,
+    0.83\lesssim a\lesssim0.96,\qquad M\lesssim1.7\times10^6\,M_\odot .
 \end{equation}
-which excludes the upper part of the published mass range (Table~\ref{tab:catalog}).
-Within this region the precession radius decreases from $\bar r\simeq3$-$5\,R_g$ at 0.9~mHz to $\bar r\simeq2$-$3\,R_g$ at 2.4~mHz: the drift corresponds to a contraction of the precessing region by a factor of $\simeq1.8$, after which it remained at $\bar r\simeq2$-$3\,R_g$ as the frequency stabilised \citep{Masterson2026}.
+This is the narrowest interval of spins in the sample, and the limit on the mass excludes about the upper half (in logarithm) of the published range.
+Within this region the precession radius decreases by a factor of $\simeq1.8$ from the lower to the higher frequency, down to $\bar r\simeq2$--$3\,R_g$.
 
 \paragraph{Simultaneous pairs.}
 In ESO~113-G010, 1H~0707-495 and J1347 the two QPOs were detected in the same data, with frequency ratios of 1.8, 2.2 and 3.0.
-A joint solution exists for all three: $0.61\lesssim a\lesssim0.93$ for ESO~113-G010 over its whole mass range, $0.62\lesssim a\lesssim0.97$ and $M\lesssim1.7\times10^7\,M_\odot$ for 1H~0707-495, and $-1\leq a\lesssim0.78$ for J1347.
-A joint solution, however, assigns two different outer radii to the same flow at the same time, whereas a single rigidly precessing flow has a single precession frequency.
-If the model applies, the two peaks of each pair therefore cannot be two independent precession frequencies.
-They can instead be interpreted as harmonics of the same precession: a periodic modulation that is not sinusoidal has power not only at its fundamental frequency, the precession frequency, but also at integer multiples of it.
-This is commonly observed for type-C QPOs in XRBs, whose power spectra show a second harmonic, and often a subharmonic, besides the fundamental \citep{ingram}.
-In this interpretation only the fundamental is the precession frequency, and the constraints on the source are those of the single entry of Table~\ref{tab:constraints} that is identified with it.
-
-%--------------------------------------------------------------------------
-\subsection{Summary}
-\label{sec3:summary}
-
-For the fiducial parameters, every source of the catalogue admits valid configurations within its published mass range, but only in a restricted part of the $(a,M)$ plane:
-\begin{enumerate}[I]
-    \item the ten sources with $P>110$~Hz\,$M_\odot$ over their whole mass range require a prograde spin, $a\gtrsim0.3$-$0.85$, and a compact precessing flow, $\bar r\lesssim9\,R_g$;
-    \item the mass is bounded from above by Eq.~\eqref{eq3:Mmax}, independently of the disc parameters, which excludes part of the published estimates for NGC~4151 and 1H~0707-495 whatever the spin, and also for RE~J1034+396, MCG-06-30-15, NGC~1365 and 1ES~1927+654 if $a\leq0.998$;
-    \item the five sources whose mass range extends below $P=110$~Hz\,$M_\odot$ allow larger flows, $\bar r\simeq4$-$75\,R_g$, and retrograde spins for $M<110\,M_\odot\,(\nu_0/\textup{Hz})^{-1}$; the two with the lowest $P$ (J1231, NGC~4945) require $a\lesssim0.2$-$0.4$ if the flow is prograde.
-\end{enumerate}
-The common shape of the valid regions in Fig.~\ref{fig:grid} reflects the fact that validity depends on $M$ and $\nu_0$ only through $P$.
-In Sect.~\ref{sec:general} we use this property to extend the analysis from the observed sources to the whole $(M,\nu_0)$ plane.
+Joint solutions exist here as well, for most of the spins allowed by each frequency, but they assign two different outer radii to the same flow at the same time.
+We discuss their meaning in Sect.~\ref{sec4:pairs}.

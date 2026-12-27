@@ -1,0 +1,78 @@
+#!/bin/bash
+# Keep the tex and output files of the paper identical on all local branches.
+#
+# Git runs this after every commit. The files in SHARED are compared with those
+# of the other branches, and a branch that is behind gets them in a commit of
+# its own ("sync with <branch>: ..."). Nothing else changes on that branch, and
+# nothing is checked out.
+#
+# A version that was never on the current branch is left alone, with a warning:
+# it may contain work that is nowhere else. To replace it anyway:
+#     .githooks/post-commit --force
+#
+# The PDFs need no sync: git ignores them, so the folder has only one copy,
+# whatever the branch.
+#
+# In a new clone, turn this on with:  git config core.hooksPath .githooks
+
+SHARED=(.gitignore .githooks paper/tex 'paper/output_*/*')
+
+here=$(git symbolic-ref -q HEAD) || exit 0            # no branch, e.g. a rebase
+[ "$(git rev-parse --absolute-git-dir)" = \
+  "$(git rev-parse --path-format=absolute --git-common-dir)" ] || exit 0
+                                          # linked worktree: keep it separate
+cd "$(git rev-parse --show-toplevel)" || exit 1
+tmp=$(mktemp -d) || exit 1
+trap 'rm -rf "$tmp"' EXIT
+export GIT_INDEX_FILE=$tmp/index          # never the index of the user
+
+# Was blob $1 ever the version of file $2 on this branch? The reflog adds the
+# commits that were amended or undone.
+known() {
+    git log --format= --raw --no-abbrev --no-renames --full-history "$here" \
+        $(git reflog show --format=%H "$here" 2>/dev/null) -- ":(literal)$2" |
+        grep -q " $1 "
+}
+
+git for-each-ref --format='%(refname)|%(worktreepath)' refs/heads |
+while IFS='|' read -r ref open; do
+    [ "$ref" = "$here" ] && continue
+    name=${ref#refs/heads/}
+    # pairs ":mode_there mode_here blob_there blob_here status", "file"
+    mapfile -d '' changes < <(git diff-tree -r -z --no-renames "$ref" "$here" \
+                              -- "${SHARED[@]}")
+    (( ${#changes[@]} )) || continue
+    if [ -n "$open" ]; then
+        echo "tex and outputs: $name not updated, it is open in $open"
+        continue
+    fi
+    tip=$(git rev-parse "$ref")
+    git read-tree "$tip" || continue
+    kept=()
+    for (( i = 0; i < ${#changes[@]}; i += 2 )); do
+        read -r _ mode old new status <<< "${changes[i]}"
+        file=${changes[i+1]}
+        if [ "$status" != A ] && [ "$1" != --force ] && ! known "$old" "$file"
+        then
+            kept+=("$file")
+        elif [ "$status" = D ]; then
+            git update-index --force-remove -- "$file"
+        else
+            git update-index --add --replace --cacheinfo "$mode,$new,$file"
+        fi
+    done
+    tree=$(git write-tree) || continue
+    if [ "$tree" != "$(git rev-parse "$tip^{tree}")" ]; then
+        format="sync with ${here#refs/heads/}: %s%n%nTex and output files as of %h."
+        commit=$(git log -1 --format="$format%n%n%(trailers:only,unfold)" "$here" |
+                 git stripspace | git commit-tree "$tree" -p "$tip") &&
+        git update-ref -m "sync with ${here#refs/heads/}" "$ref" "$commit" "$tip" &&
+        echo "tex and outputs: $name updated"
+    fi
+    if (( ${#kept[@]} )); then
+        echo "tex and outputs: NOT updated on $name, where the version of these" \
+             "files was never on ${here#refs/heads/}:"
+        printf '    %s\n' "${kept[@]}"
+        echo "    to replace them: $PWD/.githooks/post-commit --force"
+    fi
+done

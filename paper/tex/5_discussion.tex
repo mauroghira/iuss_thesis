@@ -4,7 +4,7 @@
 %==========================================================================
 
 We now return to the question of Sect.~\ref{sec:intro}.
-Within the model, an XRB and an AGN with the same $P=m\,\nu_0$ and the same disc parameters are equivalent, so the rarity of QPOs in AGNs must come from one of the three explanations listed there.
+Within the model, an XRB and an AGN with the same $P=m\,\nu_0$ and the same disc parameters are equivalent, so the rarity of QPOs in AGNs must come from one or a combination of the three explanations listed there.
 We examine them in turn (Sects.~\ref{sec5:space}--\ref{sec5:detect}), discuss the limits of the analysis (Sect.~\ref{sec5:caveats}), and summarise our conclusions (Sect.~\ref{sec5:conclusions}).
 
 %--------------------------------------------------------------------------
@@ -21,7 +21,7 @@ A restricted parameter space therefore cannot, by itself, make QPOs rarer in AGN
 It could contribute in two indirect ways.
 The first is the spin.
 No value of $P$ is valid for all spins: at fixed $P$ the valid prograde spins cover an interval $\Delta a\simeq0.4$-$0.5$ for $P\simeq10$-$100$~Hz\,$M_\odot$, which narrows to $\Delta a\simeq0.05$ at $P=10^{3.5}$~Hz\,$M_\odot$ (Table~\ref{tab:AP}).
-Conversely, a hole of given spin can host a valid flow only for $P_\textup{min}(a)<P<g_\textup{max}(a)$ (Eq.~\ref{eq4:window}), an interval of 0.9--1.6~dex for $0.3\leq|a|\leq0.9$ and of at most 0.5~dex for $a\geq0.95$ (Table~\ref{tab:window}).
+Conversely, a black hole of given spin can host a valid flow only for $P_\textup{min}(a)<P<g_\textup{max}(a)$ (Eq.~\ref{eq4:window}), an interval of 0.9--1.6~dex for $0.3\leq|a|\leq0.9$ and of at most 0.5~dex for $a\geq0.95$ (Table~\ref{tab:window}).
 If the two classes had different spin distributions, they would populate different intervals of $P$.
 The available measurements, however, do not indicate such a difference.
 X-ray reflection gives $a>0.9$ for most of the AGNs with $M<3\times10^7\,M_\odot$ in which the spin has been measured, and the BH XRBs are also dominated by rapidly spinning objects \citep{Reynolds2021}.
@@ -58,12 +58,21 @@ The number of periods for which a flow precesses once the supply of misaligned g
 which does not depend on the mass: a freely precessing flow completes the same number of cycles around an XRB and around an AGN.
 Condition (ii) is $N_a>1$.
 At fixed spin, $N_a$ decreases monotonically from infinity at the ISCO to one at $r_\textup{max}$ (where alignment sets $r_\textup{max}$; Sect.~\ref{sec4:rmax}).
-Table~\ref{tab:Na} lists the precession radii, and the corresponding distance of $P$ from the upper edge, at which $N_a=2$, 5, 10 and $10^2$; $N_a=1$ is the limit $r_\textup{max}$ of Table~\ref{tab:window}.
+Figure~\ref{fig:Na} shows the precession radii, and the corresponding distance of $P$ from the upper edge, as function of $N_a$; $N_a=1$ is the limit $r_\textup{max}$ of Table~\ref{tab:window}.
 Requiring two cycles instead of one, as in \citet{Motta2017}, reduces the largest valid radius by about 20\% and raises $P_\textup{min}$ by 0.15--0.25~dex for $0.3\leq|a|\leq0.9$, where alignment sets $r_\textup{max}$.
 For the same spins, $N_a\geq5$ requires $\bar r\lesssim2.2$-$4.0\,r_\textup{ISCO}$ and $N_a\geq10^2$ requires $\bar r\lesssim1.4$-$2.0\,r_\textup{ISCO}$, i.e.\ $P$ within 0.3--0.6~dex of $g_\textup{max}(a)$.
 The flow thus aligns within ten periods in the lower 40--45\% of the valid interval of $\log P$, and within $10^2$ periods in the lower two thirds.
 For a flow of constant aspect ratio ($q=1/2$; Appendix~\ref{appA:q}) with the same $h_\textup{ISCO}$ and $\alpha$ the radii are larger, but the conclusion is the same: for the same spins, $N_a\geq10^2$ requires $\bar r\lesssim1.5$-$2.4\,r_\textup{ISCO}$ and $N_a\geq10$ requires $\bar r\lesssim2.3$-$7.4\,r_\textup{ISCO}$.
 
+\begin{figure}
+    \centering
+    \includegraphics[width=\hsize]{pif_Na.pdf}
+    \caption{
+    $r̄/r_\textup{ISCO}$ (top) and $\log{g_\textup{max}(a)/P}$ (bottom) as functions of $N_a$ for selected spins; open circles mark curves whose upper edge $r_\textup{max}$ is set by wave propagation, where $N_a(r_\textup{max}) > 1$.
+    }
+    \label{fig:Na}
+\end{figure}
+\iffalse
 \begin{table}
 \caption{Precession radius and distance from the upper edge of the valid region at which a freely precessing flow completes $N_a$ cycles before aligning, for the fiducial parameters.}
 \label{tab:Na}
@@ -91,6 +100,7 @@ For $a=0.95$ wave propagation limits the valid region to $\bar r<2.0\,r_\textup{
 By Eq.~\eqref{eqA:scal}, $N_a\propto h_\textup{ISCO}^2/\alpha$ at fixed $(a,\bar r)$.
 }
 \end{table}
+\fi
 
 In physical units $t_\textup{align}=N_a/\nu_0$,
 for the sources with $\nu_0\simeq1$-$3\times10^{-4}$~Hz, $N_a=10$ and $10^2$ correspond to about 10--30~h and 4--12~d.
@@ -188,7 +198,7 @@ Equation~\eqref{eq5:numin} is thus a necessary condition, and the masses above a
 
 Detectability also interacts with alignment.
 A QPO that is not sustained must last $N_\textup{min}$ cycles to be recognised, which replaces condition (ii) with $N_a>N_\textup{min}$.
-Since $g\,\tau_a\propto h_\textup{ISCO}^2/\alpha$ (Eq.~\ref{eqA:scal}), this is exactly condition (ii) for a flow with $h_\textup{ISCO}^2/\alpha$ lower by a factor of $N_\textup{min}$, and the result can be read in Appendix~\ref{app:params}: for $N_\textup{min}=10$, at $a=0.5$ the largest valid radius decreases from 20 to $\simeq11\,R_g$ and $P_\textup{min}$ increases from 19 to $\simeq64$~Hz\,$M_\odot$ (Table~\ref{tab:hr_alpha}; cf.\ Table~\ref{tab:Na}).
+Since $g\,\tau_a\propto h_\textup{ISCO}^2/\alpha$ (Eq.~\ref{eqA:scal}), this is exactly condition (ii) for a flow with $h_\textup{ISCO}^2/\alpha$ lower by a factor of $N_\textup{min}$, and the result can be read in Appendix~\ref{app:params}: for $N_\textup{min}=10$, at $a=0.5$ the largest valid radius decreases from 20 to $\simeq11\,R_g$ and $P_\textup{min}$ increases from 19 to $\simeq64$~Hz\,$M_\odot$ (Table~\ref{tab:hr_alpha}; cf.\ Fig.~\ref{fig:Na}).
 For $a\geq0.965$, where wave propagation sets $r_\textup{max}$ and $N_a>10$ at all the valid radii, the valid region does not change.
 This is the quantitative form of the criterion $Q>2$ of \citet{Motta2017} (Sect.~\ref{sec2:timescales}).
 
@@ -207,10 +217,11 @@ Since we require a single cycle before alignment, the valid regions are upper en
 
 \paragraph{The spin of XRBs.}
 For the fiducial parameters, a flow around a hole with $a\geq0.9$ is valid only for $P\gtrsim330$~Hz\,$M_\odot$, i.e.\ above $\simeq30$~Hz for $M=10\,M_\odot$ (Table~\ref{tab:window}).
-The spins $a>0.9$ measured by reflection in several XRBs \citep{Reynolds2021}, which show type-C QPOs at $0.1$-$10$~Hz, are therefore outside the valid region.
-% That GX 339-4, GRS 1915+105 and V404 Cyg (a > 0.9 in Table 2 of Reynolds 2021) show type-C QPOs is general knowledge, not taken from Reynolds (2021): add a reference (e.g. the review of Ingram & Motta).
+Reflection gives $a>0.9$, as a lower limit or as the central value, for eight XRBs in the compilation of \citet{Reynolds2021}.
+Seven of them show type-C QPOs at $0.1$--$10$~Hz. % i don0t want to list them, just cite the paper to say they are there
+In these seven sources the measured spin is therefore outside the valid region at the frequencies of the observed QPOs.
 The values of $h_\textup{ISCO}$ and $\alpha$ remove the tension only for the fastest of these QPOs.
-At fixed $a$ and $P$ the precession radius is fixed, and by Eq.~\eqref{eqA:scal} the two conditions of Eq.~\eqref{eq2:Ncond} become a lower limit on $h_\textup{ISCO}$ and an upper limit on $\alpha$ (Table~\ref{tab:xrb}).
+At fixed $a$ and $P$ the precession radius is fixed, and by Eq.~\eqref{eqA:scal} the two conditions of Eq.~\eqref{eq2:Ncond} become a lower limit on $h_\textup{ISCO}$ and an upper limit on $\alpha$ (Figure~\ref{fig:xrb}).
 For $a=0.9$ and $M=10\,M_\odot$, a QPO at 10~Hz ($\bar r=14\,R_g$) requires $h_\textup{ISCO}>0.13$, and $\alpha<1.4\times10^{-2}$ if $h_\textup{ISCO}=0.3$; one at 1~Hz ($\bar r=46\,R_g$) requires $h_\textup{ISCO}>0.25$ and $\alpha<1.1\times10^{-3}$; one at 0.1~Hz ($\bar r=151\,R_g$) requires $h_\textup{ISCO}>0.48$ and, at that thickness, $\alpha<3\times10^{-4}$.
 For $a=0.998$ wave propagation alone requires $h_\textup{ISCO}>0.46$ at 10~Hz and $h_\textup{ISCO}>0.86$ at 1~Hz.
 
@@ -220,7 +231,7 @@ At $\bar r=46\,R_g$ the aspect ratio is then $H/R=5\times10^{-3}$, that of a thi
 The sound speed is correspondingly low, so that bending waves are slow and alignment is fast.
 For a flow of constant aspect ratio ($q=1/2$; Appendix~\ref{appA:q}) wave propagation is not a constraint at these radii, and for $a=0.9$ and $h_\textup{ISCO}=0.2$ alignment requires $\alpha<1.2\times10^{-2}$, $1.9\times10^{-2}$ and $5.1\times10^{-2}$ at 0.1, 1 and 10~Hz ($\alpha<0.5$, $0.6$ and $1.0\times10^{-2}$ for $a=0.998$).
 With $h_\textup{ISCO}=0.2$ and $\alpha=0.01$, $a=0.9$ is valid down to $P=0.15$~Hz\,$M_\odot$ and $a=0.95$ down to $2.2$~Hz\,$M_\odot$.
-The tension is thus removed for a thick flow of constant aspect ratio and low viscosity: for $h_\textup{ISCO}=0.2$-$0.3$, $\alpha\lesssim0.01$-$0.03$ at $a=0.9$-$0.95$ and $\alpha\lesssim0.005$-$0.01$ at $a=0.998$ (Table~\ref{tab:xrb}).
+The tension is thus removed for a thick flow of constant aspect ratio and low viscosity: for $h_\textup{ISCO}=0.2$-$0.3$, $\alpha\lesssim0.01$-$0.03$ at $a=0.9$-$0.95$ and $\alpha\lesssim0.005$-$0.01$ at $a=0.998$ (Figure~\ref{fig:xrb}).
 The lower edge of the valid region is therefore the least secure result of the model, and it depends on the thickness profile more than on $h_\textup{ISCO}$ and $\alpha$.
 
 \paragraph{The extent of the flow.}
