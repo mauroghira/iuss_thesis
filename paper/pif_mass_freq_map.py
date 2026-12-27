@@ -95,7 +95,7 @@ R_OUT_GRID = np.concatenate([
     np.logspace(0, 1, N_R_OUT_INNER, endpoint=False),
     np.logspace(1, np.log10(200.0), N_R_OUT_OUTER),
 ])
-R_IN_MARGIN = 1.001      # only r_out > R_IN_MARGIN * r_in is used
+R_IN_MARGIN = 1.001      # smallest r_out / r_in: first node of every spin
 
 VALID, NOCROSS_HI, NOCROSS_LO, T_WAVE, T_ALIGN, BOTH = range(6)
 FAIL_COLORS = {
@@ -143,18 +143,25 @@ def build_spin_curves(spins, hr_isco=HR_ISCO_DEFAULT):
     """
     Compute the geometric curves once for every unique spin in `spins`.
     Returns {float(spin): SpinCurves}; spins with no valid r_out are omitted.
+    The r_out of each spin are R_IN_MARGIN * r_in and the nodes of R_OUT_GRID
+    beyond it. With R_OUT_GRID alone the first node can be up to one grid step
+    outside r_in: the largest g is then underestimated, and the minimum |a| of
+    a source overestimated.
     """
     spins = np.unique(np.asarray(spins, dtype=float))
     r_in = r_isco(spins)
-    geo = pif_geometric(spins[:, None], R_OUT_GRID[None, :],
-                        r_in=r_in[:, None], HR_ref=hr_isco)
+    r_first = R_IN_MARGIN * r_in[:, None]
+    nodes = np.sort(np.hstack([np.tile(R_OUT_GRID, (spins.size, 1)), r_first]),
+                    axis=1)
+    geo = pif_geometric(spins[:, None], nodes, r_in=r_in[:, None],
+                        HR_ref=hr_isco)
     curves = {}
     for i, spin in enumerate(spins):
-        keep = R_OUT_GRID > R_IN_MARGIN * r_in[i]
+        keep = nodes[i] >= r_first[i]
         if not keep.any():
             continue
         curves[float(spin)] = SpinCurves(
-            R_OUT_GRID[keep],
+            nodes[i, keep],
             PIFGeometric(geo.g[i, keep], geo.tau_w[i, keep],
                          geo.tau_a[i, keep], geo.HR_ref, geo.alpha_ref),
         )

@@ -46,9 +46,12 @@ def _plot_precession_markers(ax, match, nu_target, color):
 def _draw_timescale_panel(ax, matches, nu_target, colors, r_out_grid,
                           parameter_kind):
     for match, color in zip(matches, colors):
-        ax.plot(match['r_out'], match['t_wave'], color=color, lw=1, ls=':')
+        # the first node, 1.001 r_isco (pif_mass_freq_map.build_spin_curves),
+        # is not drawn: t_align diverges at r_isco and would stretch the axis
+        r_out = match['r_out'][1:]
+        ax.plot(r_out, match['t_wave'][1:], color=color, lw=1, ls=':')
         ax.plot(
-            match['r_out'], match['t_align'], color=color, lw=1, ls='--',
+            r_out, match['t_align'][1:], color=color, lw=1, ls='--',
             label=match['label'],
         )
         _plot_precession_markers(ax, match, nu_target, color)

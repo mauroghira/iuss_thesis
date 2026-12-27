@@ -29,13 +29,13 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-from setup import r_isco, set_style, fix_spines
-from pif_core import Q_SOUND, pif_geometric
-from pif_mass_freq_map import SpinCurves, radial_nodes
+from setup import r_isco, g_LT, set_style, fix_spines
+from pif_core import N_RAD, Q_SOUND, pif_geometric
+from pif_mass_freq_map import SpinCurves, R_OUT_GRID
 import pif_constraints as pc
-from pif_q import g_max, Q_ALT
 
 PLOT_DIR = os.path.join(os.path.dirname(__file__), 'plots_paper')
+Q_ALT = 0.5                             # constant aspect ratio (--q05)
 SPINS = (-1.0, -0.7, -0.3, -0.1, 0.2, 0.6, 0.9, 0.95, pc.A_THORNE)
 N_LIM = (1.0, 1e5)
 # r / r_isco - 1 from X_MIN to X_MAX (log-spaced), N_X nodes
@@ -44,12 +44,27 @@ X_MAX = {Q_SOUND: 15.0, Q_ALT: 40.0}
 N_TABLE = (2, 5, 10, 100, 1e5)        # printed, to check the text
 
 
+# g_max and radial_nodes are also in pif_q.py and pif_mass_freq_map.py of the
+# branch parameters_test; they are defined here so that this script does not
+# depend on the branch.
+def g_max(a):
+    """Upper edge of the valid region, |nu_LT(r_isco)| M [Hz Msun]."""
+    return float(abs(g_LT(r_isco(a), a)))
+
+
+def radial_nodes(r_out):
+    """Radial nodes of the integrals: N_RAD up to the last node of R_OUT_GRID,
+    doubled for every factor of two in r_out beyond it."""
+    ratio = max(r_out / R_OUT_GRID[-1], 1.0)
+    return N_RAD * 2 ** int(np.ceil(np.log2(ratio) - 1e-9))
+
+
 def spin_curve(a, q=Q_SOUND):
     """Fine curve of one spin, cut at r_max. Returns dict with N_a, r/r_isco,
     log(g_max/P) (ascending r, i.e. descending N_a) and the limit of r_max."""
     ri = r_isco(a)
     r_out = ri * (1.0 + np.logspace(np.log10(X_MIN), np.log10(X_MAX[q]), N_X))
-    geo = pif_geometric(a, r_out, q=q, n_rad=int(radial_nodes(r_out[-1])))
+    geo = pif_geometric(a, r_out, q=q, n_rad=radial_nodes(r_out[-1]))
     rm, lim, _, _ = pc.window(SpinCurves(r_out, geo))
 
     lr, lN, lg = np.log(r_out), np.log(geo.g * geo.tau_a), np.log(geo.g)

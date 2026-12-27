@@ -13,7 +13,7 @@ validity of a radius is mass independent; M and nu_0 only select which radius
 precesses at nu_0, through g(a, r_bar) = P = M nu_0. The valid P window of a
 spin is therefore [g(a, r_max), g(a, r_isco)].
 
-Outputs (output_catalog/):
+Outputs (plots_paper/):
     pif_rmax.pdf                 r_max(a), fiducial and (H/R, alpha) envelope
     pif_source_constraints.tex   LaTeX table of per-source constraints
 and a printed summary (joint constraints of sources with two QPOs, and the
