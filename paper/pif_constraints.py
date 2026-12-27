@@ -249,7 +249,7 @@ def write_table(rows, output=TABLE_FILE):
     lines = [
         r'\begin{table*}',
         r'\caption{Constraints on the individual sources for the fiducial parameters '
-        r'(($h_\textup{ISCO}=0.1$, $\alpha=0.01$, $q=3/2$).}',
+        r'($h_\textup{ISCO}=0.1$, $\alpha=0.01$, $q=3/2$).}',
         r'\label{tab:constraints}',
         r'\centering',
         r'\begin{tabular}{lcccccc}',

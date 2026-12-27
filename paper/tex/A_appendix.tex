@@ -1,26 +1,26 @@
 %==========================================================================
-\section{Comparison with previous prescriptions}
+\section{Details of the model and comparison with previous prescriptions}
 \label{app:choices}
 %==========================================================================
 
 The model of Sect.~\ref{sec:model} follows \citet{Motta2017} and \citet{FoucartLai2014} with the three differences listed in Table~\ref{tab:choices}.
-The first, the number of cycles required by condition (ii), is discussed in Sect.~\ref{sec2:timescales}.
-In this appendix we derive the statements made in Sect.~\ref{sec2:timescales} on the other two, the sound speed (Sect.~\ref{appM:cs}) and the local precession rate (Sect.~\ref{appM:omloc}), and quantify their effect on the timescales.
+The first, the number of cycles required by condition (ii), is discussed in Sect.~\ref{sec:cond}.
+In this appendix we derive the statements made in Sect.~\ref{sec2:timescales} on the other two, the sound speed (Sect.~\ref{appM:cs}) and the local precession rate (Sect.~\ref{appM:omloc}), and quantify their effect on the timescales; we then prove that the nodal precession slows down outwards (Sect.~\ref{appM:mono}).
 
 \begin{table}
 \caption{Prescriptions adopted in this work and in the reference papers.}
 \label{tab:choices}
 \centering
 \begin{tabular}{lccc}
-\hline\hline
+\toprule
  & FL14 & M18 & This work \\
-\hline
+\midrule
 Condition (ii)          & --                          & $t_\textup{align}>2/\nu_0$   & $t_\textup{align}>1/\nu_0$ \\
 $c_s$                   & $H\,\Omega_z$               & $H\,\Omega_\textup{K}$       & $H\,\Omega_z$ \\
 $\Omega_\textup{loc}$   & $\mathcal{Z}\Omega_\varphi$ & $\mathcal{Z}\Omega_\varphi$  & $\Omega_\textup{LT}$ \\
 $\omega_\textup{p}$     & $\langle\mathcal{Z}\Omega_\varphi\rangle$ & $\langle\Omega_\textup{LT}\rangle$ & $\langle\Omega_\textup{LT}\rangle$ \\
 Eq.~\eqref{eq2:BC}      & holds                       & violated                     & holds \\
-\hline
+\bottomrule
 \end{tabular}
 \tablefoot{
 FL14: \citet{FoucartLai2014}; M18: \citet{Motta2017}.
@@ -60,7 +60,7 @@ Expanding Eq.~\eqref{eqM:OzOK} for $r\gg1$ gives $\Omega_z/\Omega_\textup{K}\sim
 
 \paragraph{Effect on the timescales.}
 At fixed $H$, by Eq.~\eqref{eqM:OzOKsign} the Newtonian prescription overestimates $c_s$ at every radius for prograde spins and underestimates it for retrograde ones.
-Since $t_\textup{wave}$ is an integral of $1/c_s$ (Eq.~\ref{eq2:twave_int}), and $t_\textup{align}$ increases with $c_s$ at every radius (Eq.~\ref{eq2:talign}, where $\mathcal{G}$ and $\Sigma$ do not depend on $c_s$), the prescription $c_s=H\Omega_\textup{K}$ makes both conditions (i) and (ii) of Sect.~\ref{sec2:timescales} easier to satisfy for $a>0$ and harder for $a<0$.
+Since $t_\textup{wave}$ is an integral of $1/c_s$ (Eq.~\ref{eq2:twave_int}), and $t_\textup{align}$ increases with $c_s$ at every radius (Eq.~\ref{eq2:talign}, where $\mathcal{G}$ and $\Sigma$ do not depend on $c_s$), the prescription $c_s=H\Omega_\textup{K}$ makes both conditions (i) and (ii) of Sect.~\ref{sec:cond} easier to satisfy for $a>0$ and harder for $a<0$.
 Figure~\ref{fig:cs_choice} shows the effect on both timescales.
 At $r_\textup{out}=3\,r_\textup{ISCO}$, Eq.~\eqref{eq2:csdef} lengthens $t_\textup{wave}$ by factors of 1.95 and 1.16 for $a=0.998$ and $0.8$, and shortens $t_\textup{align}$ by factors of 3.8 and 1.4; for $a=-1$ it shortens $t_\textup{wave}$ by $4\%$ and lengthens $t_\textup{align}$ by $10\%$.
 The difference is largest for compact flows around rapidly spinning holes, and becomes negligible at large radii.
@@ -147,14 +147,16 @@ By Eq.~\eqref{eq2:signLT}, $\Omega_\textup{LT}=s\,|\Omega_\textup{LT}|$ with $s\
 Since $\tilde w>0$, it follows that $\Omega_\textup{solid}=s\,|\Omega_\textup{solid}|$, with $|\Omega_\textup{solid}|$ the $\tilde w$-mean of $|\Omega_\textup{LT}|$.
 With $\Omega_\textup{loc}=\Omega_\textup{LT}$, Eq.~\eqref{eq2:G} then gives $\mathcal{G}=s\,\mathcal{G}_\textup{abs}$, where $\mathcal{G}_\textup{abs}$ is obtained by replacing both rates with their moduli.
 $E\geq0$ is instead even in $s$.
-Moreover, $\mathcal{G}_\textup{abs}\leq0$ wherever $|\Omega_\textup{LT}|$ decreases with $r$, which we verified numerically on $r_\textup{ISCO}\leq r\leq500$ for all the spins considered.
+Moreover, $\mathcal{G}_\textup{abs}\leq0$, because $|\Omega_\textup{LT}|$ decreases with $r$ (Sect.~\ref{appM:mono}).
 Indeed, $\textup{d}\mathcal{G}_\textup{abs}/\textup{d}R=\tilde w\,(|\Omega_\textup{solid}|-|\Omega_\textup{LT}|)$ changes sign once, from negative to positive, and $\mathcal{G}_\textup{abs}$ vanishes at both edges.
 For $a<0$, then, $E+2\mathcal{G}_\textup{LT}=E+2|\mathcal{G}_\textup{abs}|\geq0$ at every radius: the closure of \citet{Motta2017} overestimates $\gamma$, and our $t_\textup{align}$ is longer at every $r_\textup{out}$.
 For $a>0$ the two terms compete, and the sign of the difference depends on $r_\textup{out}$.
 Figure~\ref{fig:omloc_choice} shows the result.
 For $a=-1$ our $t_\textup{align}$ is longer by a factor of 1.11 at $r_\textup{out}=3\,r_\textup{ISCO}$ and by $4\%$ at $r_\textup{out}=500$.
-For $a>0$ it is shorter, except in very compact flows around rapidly spinning holes ($r_\textup{out}\lesssim1.5\,r_\textup{ISCO}$ for $a=0.998$, $\lesssim1.1\,r_\textup{ISCO}$ for $a=0.8$).
-The difference reaches a factor of about five for $a=0.998$ at $r_\textup{out}\simeq2.3\,r_\textup{ISCO}$, and stays below $5\%$ for $|a|\leq0.2$ and $r_\textup{out}\geq3\,r_\textup{ISCO}$.
+For $a>0$ it is shorter, except in very compact flows ($r_\textup{out}\lesssim1.5\,r_\textup{ISCO}$ for $a=0.998$, $\lesssim1.2\,r_\textup{ISCO}$ for $a=0.8$).
+Where it is shorter, the difference reaches a factor of about five for $a=0.998$ at $r_\textup{out}\simeq2.2\,r_\textup{ISCO}$, and stays below $5\%$ for $|a|\leq0.2$ and $r_\textup{out}\geq3\,r_\textup{ISCO}$.
+In very compact flows it is instead longer, for both signs of the spin and by a factor that diverges at the ISCO: for $\Delta\doteq r_\textup{out}-r_\textup{ISCO}\to0$, $\tilde w\propto(r-r_\textup{ISCO})^p$ (Eq.~\ref{eq2:sigma}) and $\Omega_\textup{solid}-\Omega_\textup{LT}$ is of order $\Delta$, so that $\mathcal{G}_\textup{LT}\propto\Delta^{p+2}$, whereas $E\propto\Delta^{p+1}$; the ratio of the two alignment times, of order $(E/\mathcal{G}_\textup{LT})^2$, then grows as $\Delta^{-2}$.
+For $a=0.998$ it is $\simeq80$ at $r_\textup{out}=1.1\,r_\textup{ISCO}$.
 
 \begin{figure}
     \centering
@@ -167,3 +169,15 @@ The difference reaches a factor of about five for $a=0.998$ at $r_\textup{out}\s
     }
     \label{fig:omloc_choice}
 \end{figure}
+
+%--------------------------------------------------------------------------
+\subsection{Radial dependence of the nodal precession}
+\label{appM:mono}
+
+The reduction to the $(a,P)$ plane of Sect.~\ref{sec2:scaling} rests on the fact that, for every $a\neq0$, $|\Omega_\textup{LT}|$ strictly decreases with $r$ for $r\geq r_\textup{ISCO}(a)$: this makes the precession radius unique, and the ring at the ISCO the fastest flow.
+To prove it, let $x\doteq r^{-1/2}$, so that $x<1$ and $ax<1$ for $r>r_\textup{ISCO}\geq1$.
+By Eq.~\eqref{eq2:epiphi}, $t_g\,\Omega_\varphi=x^3/(1+ax^3)$ has derivative $3x^2/(1+ax^3)^2>0$ with respect to $x$.
+By Eq.~\eqref{eq2:epiz}, $(\Omega_z/\Omega_\varphi)^2=1-4ax^3+3a^2x^4$ tends to one for $x\to0$ and has derivative $-12\,a\,x^2(1-ax)$, whose sign is opposite to that of $a$, so that $|1-\Omega_z/\Omega_\varphi|$ increases with $x$ from zero.
+Hence $|\Omega_\textup{LT}|=\Omega_\varphi\,|1-\Omega_z/\Omega_\varphi|$ is the product of two positive increasing functions of $x$, i.e.\ it decreases with $r$.
+
+The highest value at each spin, $g_\textup{max}(a)$ of Eq.~\eqref{eq3:gmax}, increases with $|a|$ for both signs of the spin, from zero at $a=0$; we verified this numerically over the whole range $|a|\leq1$.
