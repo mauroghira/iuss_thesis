@@ -29,7 +29,7 @@ from setup import (
     fix_spines, set_style, A_THORNE, R_MAX, M_AGN_MIN, M_AGN_MAX, r_isco,
 )
 from catalog import CATALOG, select_sources
-from pif_core import P_TORQUE, g_solid
+from pif_core import N_RAD, P_TORQUE, g_solid
 
 set_style()
 
@@ -62,7 +62,7 @@ def _area_from_mask_2d(A, R, mask, log_x=False, log_y=False):
     return float(np.sum(cells * dx[:, None] * dy[None, :]))
 
 
-def build_solid_channel_grid(a_vals, r_out_vals, p=P_TORQUE, n_rad=300):
+def build_solid_channel_grid(a_vals, r_out_vals, p=P_TORQUE, n_rad=N_RAD):
     """
     Grid container for the nu_solid channel. It is independent of the
     sources and is computed once, before drawing their mass-range boundaries.
@@ -127,7 +127,7 @@ def _order_sources_by_area(sources, colors, chgrid, alpha_min=0.2, alpha_max=0.5
 
 def plot_solid_aR(sources=None, indices=None, outdir=DEFAULT_OUTDIR,
                   max_per_panel=MAX_PER_PANEL,
-                  n_a=201, n_rout=200, n_rad=300):
+                  n_a=201, n_rout=200, n_rad=N_RAD):
     if sources is not None and indices is not None:
         raise ValueError('Pass either sources or indices, not both')
     if sources is None:
