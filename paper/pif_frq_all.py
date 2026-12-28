@@ -4,7 +4,8 @@ pif_frq_all.py
 (a, R_out) panels for the nu_solid channel, same Region A/B logic as
 projection_plots.py (area accessible to a generic AGN vs area allowed by the
 known mass; their intersection is the coloured area), with at most
-MAX_PER_PANEL sources per panel.
+MAX_PER_PANEL sources per panel. The figure is always one column wide: the
+panels are stacked vertically and share the spin axis.
 
 Fully self-contained with respect to rpm_v2.py (no import, no side effect on
 its output). The area computation and the ordering of sources by decreasing
@@ -34,6 +35,10 @@ from pif_core import N_RAD, P_TORQUE, g_solid
 set_style()
 
 MAX_PER_PANEL = 10
+COLUMN_WIDTH = 3.5      # inches, width of one column
+PANEL_HEIGHT = 2.2      # inches, height of each panel
+LEGEND_COLUMNS = 3
+LEGEND_ROW_HEIGHT = 0.13    # inches, height added per legend row
 DEFAULT_OUTDIR = os.path.join(os.path.dirname(__file__), 'plots_paper')
 
 
@@ -140,13 +145,16 @@ def plot_solid_aR(sources=None, indices=None, outdir=DEFAULT_OUTDIR,
     chgrid = build_solid_channel_grid(a_vals, r_out_vals, p=P_TORQUE, n_rad=n_rad)
 
     n_panels = max(1, int(np.ceil(len(sources) / max_per_panel)))
-    width = 3.5 if n_panels == 1 else 7
+    n_legend_rows = int(np.ceil(len(sources) / LEGEND_COLUMNS))
+    height = (n_panels * PANEL_HEIGHT + 0.4
+              + n_legend_rows * LEGEND_ROW_HEIGHT)
     cmap = plt.get_cmap('rainbow', max(1, len(sources)))
     source_colors = [cmap(i) for i in range(len(sources))]
     fig, axes = plt.subplots(
-        1, n_panels, squeeze=False, sharey=True,
-        figsize=(width, 3.4),
+        n_panels, 1, squeeze=False, sharex=True, sharey=True,
+        figsize=(COLUMN_WIDTH, height), layout='constrained',
     )
+    fig.get_layout_engine().set(w_pad=0.02, h_pad=0.04, hspace=0)
     axes = axes.ravel()
     for panel_idx in range(n_panels):
         start = panel_idx * max_per_panel
@@ -170,11 +178,9 @@ def plot_solid_aR(sources=None, indices=None, outdir=DEFAULT_OUTDIR,
             textcoords='offset points', ha='center', va='top',
             color='purple', fontsize=8,
         )
-        ax.set_xlabel(r"Spin $a$")
-        if panel_idx == 0:
-            ax.set_ylabel(r"$R_{\rm out}$ [$R_g$]")
-        else:
-            ax.tick_params(axis='y', labelleft=False)
+        ax.set_ylabel(r"$R_{\rm out}$ [$R_g$]")
+        if panel_idx == n_panels - 1:
+            ax.set_xlabel(r"Spin $a$")
         ax.set_yscale('log')
 
     if len(sources) > 0:
@@ -184,14 +190,14 @@ def plot_solid_aR(sources=None, indices=None, outdir=DEFAULT_OUTDIR,
         ]
         fig.legend(
             legend_handles, [source['name'] for source in sources],
-            loc='upper center', bbox_to_anchor=(0.5, 1.15),
-            ncol=min(4, len(sources)), fontsize=7, framealpha=0.85,
+            loc='outside upper center',
+            ncol=min(LEGEND_COLUMNS, len(sources)), fontsize=7,
+            framealpha=0.85, handlelength=1.2, handletextpad=0.5,
+            columnspacing=1.0, labelspacing=0.3,
         )
-        fig.tight_layout()
-    else:
-        fig.tight_layout()
     output = os.path.join(outdir, 'pif_solid_aR.pdf')
-    plt.savefig(output, bbox_inches='tight')
+    # no bbox_inches='tight': it would change the width of the figure
+    fig.savefig(output)
     plt.close(fig)
     return [output]
 

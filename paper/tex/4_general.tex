@@ -57,12 +57,18 @@ A valid flow thus requires
     \nu_0<110\,\textup{Hz}\left(\frac{M}{M_\odot}\right)^{-1}
 \end{equation}
 if it is prograde and retrograde, respectively.
-The second condition excludes retrograde spins for the ten sources of Sect.~\ref{sec3:highP}; the first, read as a limit on the mass, gives the $M_\textup{max}$ of Table~\ref{tab:constraints} (its coefficient is $1.05\times10^4$~Hz for $a\leq0.998$).
+The second condition excludes retrograde spins for the ten sources of Sect.~\ref{sec3:highP}.
 %For $M=10^6$, $10^8$ and $10^9\,M_\odot$ the shortest possible periods are 62~s, 1.7~h and 17~h for a prograde flow, and 2.5~h, 10.5~d and 105~d for a retrograde one.
 
 These limits involve only the Kerr metric, not the thickness, the viscosity or the density profile of the flow.
 They are the most robust result of our analysis, and hold for any model in which the QPO is at the frequency of the nodal precession, local or averaged, of matter outside the ISCO.
-If the QPO were instead the second harmonic of the precession (Sect.~\ref{sec4:pairs}), $P$ would be half of the value used here, and the maximum masses would double.
+
+\paragraph{Limits on the mass.}
+For a QPO of given frequency, the first condition of Eq.~\eqref{eq4:numax} is an upper limit on the mass: $M_\textup{max}=1.62\times10^4\,M_\odot\,(\nu_0/\textup{Hz})^{-1}$, or $1.05\times10^4\,M_\odot\,(\nu_0/\textup{Hz})^{-1}$ for $a\leq0.998$ (last two columns of Table~\ref{tab:constraints}).
+For six sources it falls within the published mass range, so that the highest mass estimates are incompatible with the model: for NGC~4151 and the higher-frequency QPO of 1H~0707-495 at any spin, for RE~J1034+396, MCG-06-30-15, NGC~1365 and 1ES~1927+654 if $a\leq0.998$.
+The strongest case is NGC~4151, which requires $a\gtrsim0.82$ and a mass below the reverberation-mapping value \citep{Bentz2006}.
+
+If the QPO were instead the second harmonic of the precession (Sect.~\ref{sec4:pairs}), $P$ would be half of the value used here: the minimum spins would be lower, and the maximum masses would double.
 The reverberation-mapping mass of NGC~4151, for instance, would then still be excluded for $a\leq0.998$, but no longer for every spin.
 
 %--------------------------------------------------------------------------
@@ -71,7 +77,7 @@ The reverberation-mapping mass of NGC~4151, for instance, would then still be ex
 
 The lower edge of the band sets the maximum $|a|$ and the size of the flow, because a flow wider than $r_\textup{max}(a)$ does not complete one cycle as a rigid body (Fig.~\ref{fig:rmax} and Table~\ref{tab:window}).
 For most spins the reason is alignment.
-As a flow widens its period lengthens, but the alignment time does not follow: it first drops steeply, because the difference in precession rate between the inner and the outer rings increases, and with it the stress that viscosity dissipates (Eq.~\ref{eq2:G}), and then levels off (dashed curves in Figs.~\ref{fig:mrk766}--\ref{fig:2xmm}).
+As a flow widens its period lengthens, but the alignment time does not follow: it first drops steeply, because the difference in precession rate between the inner and the outer rings increases, and with it the stress that viscosity dissipates (Eq.~\ref{eq2:G}), and then levels off (dashed curves in Fig.~\ref{fig:timescales}).
 The maximum spin has the same origin: at fixed $P$, a hole that spins faster drags the gas more strongly, so that the flow must be wider to precess at the same rate, until it exceeds $r_\textup{max}(a)$.
 
 \begin{figure}
@@ -138,17 +144,35 @@ Unlike the upper edge, the lower one depends on the disc parameters $(h_\textup{
 The maximum spins and radii of Table~\ref{tab:constraints} are thus less robust than the minimum spins and the maximum masses.
 
 %--------------------------------------------------------------------------
-\subsection{Drifting and simultaneous QPOs}
+\subsection{Sources with two QPOs}
 \label{sec4:pairs}
+\label{sec3:pairs} % moved here from Sect. 3; label kept because Sect. 5 and Appendix B cite it
 
-For a given hole the precession frequency changes only with the size of the flow.
-The drift of the QPO of 1ES~1927+654 can then be interpreted as a contraction of the precessing flow, which stopped when the frequency stabilised \citep{Masterson2026}.
-The constraint of Eq.~\eqref{eq3:1es} is tight because the two frequencies are $0.43$~dex apart in $P$, and at the spin of the hole the band must be wide enough to contain both: the higher frequency sets the minimum spin, and the narrowing of the band for $a\to1$ sets the maximum.
+Four sources show two frequencies (Table~\ref{tab:catalog}), which must be reproduced by the same $M$ and $a$.
+At that spin, the band of Fig.~\ref{fig:Pspin} must then contain both values of $P$, whose distance in $\log P$ is fixed by the ratio of the frequencies.
+For a given hole the precession frequency changes only with the size of the flow, so that each frequency corresponds to a different outer radius.
 
-A rigidly precessing flow has a single frequency at a time, so the two peaks of the simultaneous pairs cannot be two independent precession frequencies.
+\paragraph{1ES~1927+654.}
+The QPO drifted from 0.9 to 2.4~mHz in about two years \citep{Masterson2025}.
+In the model this can be interpreted as a contraction of the precessing flow, which stopped when the frequency stabilised \citep{Masterson2026}.
+Both frequencies are valid together only for
+\begin{equation}
+    \label{eq3:1es}
+    0.83\lesssim a\lesssim0.96,\qquad M\lesssim1.7\times10^6\,M_\odot ,
+\end{equation}
+where the precession radius decreases by a factor of $\simeq1.8$ from the lower to the higher frequency, down to $\bar r\simeq2$--$3\,R_g$.
+This is the narrowest interval of spins in the sample, and the limit on the mass excludes about the upper half (in logarithm) of the published range.
+The constraint is tight because the two frequencies are $0.43$~dex apart in $P$: the higher one sets the minimum spin, and the narrowing of the band for $a\to1$, which must still contain both, sets the maximum.
+
+\paragraph{Pairs in the same data.}
+In ESO~113-G010, 1H~0707-495 and J1347 the two QPOs were detected in the same data, with frequency ratios of 1.8, 2.2 and 3.0.
+Here too there are values of $M$ and $a$ for which both frequencies are valid, but with two different outer radii.
+A rigidly precessing flow has a single size, and hence a single frequency, at a time, so two peaks that are present together cannot be two independent precession frequencies.
 If the model applies, they can be interpreted as harmonics of the same precession, since a periodic modulation that is not sinusoidal has power also at integer multiples of its fundamental frequency.
 Harmonics are common in the type-C QPOs of XRBs \citep{ingram}, and the observed ratios are within $10\%$ of two and three.
 The constraints on the source are then those of the entry of Table~\ref{tab:constraints} that corresponds to the fundamental.
+In 1H~0707-495, however, the two QPOs appear one after the other in the same observation \citep{Zhang2018a}.
+A contraction of the flow, as in 1ES~1927+654, is then also possible, but the radius would have to decrease by a factor of $\simeq1.6$ within one observation of $100$~ks instead of two years.
 
 %--------------------------------------------------------------------------
 \subsection{Implications for the detected sources}

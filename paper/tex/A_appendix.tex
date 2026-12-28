@@ -5,7 +5,7 @@
 
 The model of Sect.~\ref{sec:model} follows \citet{Motta2017} and \citet{FoucartLai2014} with the three differences listed in Table~\ref{tab:choices}.
 The first, the number of cycles required by condition (ii), is discussed in Sect.~\ref{sec:cond}.
-In this appendix we derive the statements made in Sect.~\ref{sec2:timescales} on the other two, the sound speed (Sect.~\ref{appM:cs}) and the local precession rate (Sect.~\ref{appM:omloc}), and quantify their effect on the timescales; we then prove that the nodal precession slows down outwards (Sect.~\ref{appM:mono}).
+In this appendix we derive the statements made in Sect.~\ref{sec2:timescales} on the other two, the sound speed (Sect.~\ref{appM:cs}) and the local precession rate (Sect.~\ref{appM:omloc}), and quantify their effect on the timescales; we then prove that the nodal precession has the sign of the spin at every radius and slows down outwards (Sect.~\ref{appM:mono}).
 
 \begin{table}
 \caption{Prescriptions adopted in this work and in the reference papers.}
@@ -135,7 +135,7 @@ This underestimates the nodal frequency by $39\%$ at the ISCO of an $a=0.998$ ho
 Our choice thus uses the same rate in the observable frequency, Eq.~\eqref{eq2:nusolid}, and in the stress, and recovers the exact test-particle limit in both.
 
 The relative difference $\Omega_\textup{LT}/(2\Omega_\varphi)$ is $\simeq a\,r^{-3/2}$ for $r\gg1$ and vanishes for $a\to0$, but it becomes of order unity close to the ISCO of a fast-spinning hole.
-There, however, the validity condition above is violated anyway: $2\mathcal{Z}=-\varepsilon$ (Sect.~\ref{sec2:kerr}) equals $\simeq0.57$ at $r_\textup{ISCO}$ for $a=0.9$ and $\simeq0.95$ for $a=0.998$, both well above $h_\textup{ISCO}$.
+There, however, the validity condition above is violated anyway: $2\mathcal{Z}$ (Eq.~\ref{eqM:Zdef}) equals $\simeq0.57$ at $r_\textup{ISCO}$ for $a=0.9$ and $\simeq0.95$ for $a=0.998$, both well above $h_\textup{ISCO}$.
 The analogous condition on $\kappa$ fails close to the ISCO for every spin, since $\kappa(r_\textup{ISCO})=0$.
 However, $\kappa$ enters the first-order solution of \citet{FoucartLai2014} only through the periastron term in the warp profile and amplitude (their Eqs.~28 and 34), not through $\mathcal{G}$ or $\gamma$ (their Eqs.~31 and 35).
 In the innermost region of a fast-spinning hole, the choice of $\Omega_\textup{loc}$ is therefore a systematic uncertainty of the linear theory that cannot be settled within it.
@@ -143,7 +143,7 @@ In the innermost region of a fast-spinning hole, the choice of $\Omega_\textup{l
 \paragraph{Size and sign of the difference.}
 Both closures share the denominator of Eq.~\eqref{eq2:talign}, $\Sigma$ and $c_s$, so they differ only through $\mathcal{G}^2$, with, by Eq.~\eqref{eqM:GM}, $\mathcal{G}_\textup{M}^2-\mathcal{G}_\textup{LT}^2=E\,(E+2\mathcal{G}_\textup{LT})$.
 
-By Eq.~\eqref{eq2:signLT}, $\Omega_\textup{LT}=s\,|\Omega_\textup{LT}|$ with $s\doteq\textup{sign}(a)$ uniform in $r$.
+Since $\Omega_\textup{LT}$ has the sign of $a$ at every radius (Sect.~\ref{appM:mono}), we can write $\Omega_\textup{LT}=s\,|\Omega_\textup{LT}|$ with $s\doteq\textup{sign}(a)$ uniform in $r$.
 Since $\tilde w>0$, it follows that $\Omega_\textup{solid}=s\,|\Omega_\textup{solid}|$, with $|\Omega_\textup{solid}|$ the $\tilde w$-mean of $|\Omega_\textup{LT}|$.
 With $\Omega_\textup{loc}=\Omega_\textup{LT}$, Eq.~\eqref{eq2:G} then gives $\mathcal{G}=s\,\mathcal{G}_\textup{abs}$, where $\mathcal{G}_\textup{abs}$ is obtained by replacing both rates with their moduli.
 $E\geq0$ is instead even in $s$.
@@ -171,7 +171,7 @@ For $a=0.998$ it is $\simeq80$ at $r_\textup{out}=1.1\,r_\textup{ISCO}$.
 \end{figure}
 
 %--------------------------------------------------------------------------
-\subsection{Radial dependence of the nodal precession}
+\subsection{Sign and radial dependence of the nodal precession}
 \label{appM:mono}
 
 The reduction to the $(a,P)$ plane of Sect.~\ref{sec2:scaling} rests on the fact that, for every $a\neq0$, $|\Omega_\textup{LT}|$ strictly decreases with $r$ for $r\geq r_\textup{ISCO}(a)$: this makes the precession radius unique, and the ring at the ISCO the fastest flow.
@@ -179,5 +179,158 @@ To prove it, let $x\doteq r^{-1/2}$, so that $x<1$ and $ax<1$ for $r>r_\textup{I
 By Eq.~\eqref{eq2:epiphi}, $t_g\,\Omega_\varphi=x^3/(1+ax^3)$ has derivative $3x^2/(1+ax^3)^2>0$ with respect to $x$.
 By Eq.~\eqref{eq2:epiz}, $(\Omega_z/\Omega_\varphi)^2=1-4ax^3+3a^2x^4$ tends to one for $x\to0$ and has derivative $-12\,a\,x^2(1-ax)$, whose sign is opposite to that of $a$, so that $|1-\Omega_z/\Omega_\varphi|$ increases with $x$ from zero.
 Hence $|\Omega_\textup{LT}|=\Omega_\varphi\,|1-\Omega_z/\Omega_\varphi|$ is the product of two positive increasing functions of $x$, i.e.\ it decreases with $r$.
+The sign of $\Omega_\textup{LT}$ follows as well: moving inwards, $\Omega_z/\Omega_\varphi$ decreases from one for $a>0$ and increases from one for $a<0$, so that $\Omega_\textup{LT}=\Omega_\varphi-\Omega_z$ has the same sign as $a$ at every $r\geq r_\textup{ISCO}(a)$.
 
-The highest value at each spin, $g_\textup{max}(a)$ of Eq.~\eqref{eq3:gmax}, increases with $|a|$ for both signs of the spin, from zero at $a=0$; we verified this numerically over the whole range $|a|\leq1$.
+The highest value at each spin, $g_\textup{max}(a)$ of Eq.~\eqref{eq3:gmax}, increases with $|a|$ for both signs of the spin, from zero at $a=0$; this can be proved analytically, and we verified it numerically over the whole range $|a|\leq1$.
+
+% Proof that g_max increases with |a|, left out of the paper.
+\iffalse
+To prove it, we replace $a$ with the parameter $y\doteq\sqrt{3\,r_\textup{ISCO}-2}$.
+At the ISCO $\kappa=0$, and Eq.~\eqref{eq2:epir} becomes a quadratic equation for $ax$, with solution $ax=(4-y)/3$ (the other root, $(4+y)/3$, is larger than one, while $ax\leq1$).
+Since $r_\textup{ISCO}=(y^2+2)/3$, this gives $a=(4-y)\sqrt{y^2+2}/(3\sqrt3)$, whose derivative with respect to $y$, $-2(y-1)^2/(3\sqrt3\sqrt{y^2+2})$, is negative for $y>1$: as $a$ increases from $-1$ to 1, $y$ decreases from 5 to 1, and $a=0$ corresponds to $y=4$.
+Equations~\eqref{eq2:epiphi} and \eqref{eq2:epiz} then give $(\Omega_z/\Omega_\varphi)^2=2(y-1)^2/(y^2+2)$ at the ISCO, and
+\begin{equation}
+    \label{eqM:gmaxy}
+    g_\textup{max}\propto\frac{\left|\sqrt{y^2+2}-\sqrt2\,(y-1)\right|}{(y^2+2)(y^2-y+6)} .
+\end{equation}
+The function in the modulus vanishes for $y=4$ and has derivative $y/\sqrt{y^2+2}-\sqrt2<0$, so that the numerator grows from zero on both sides of $a=0$.
+For $a>0$, $y$ decreases as $a$ increases, and so does the denominator: $g_\textup{max}$ increases.
+For $a<0$, $y$ and the denominator increase with $|a|$, but the denominator does so more slowly than the numerator.
+Indeed, for $4<y\leq5$ the numerator is an increasing and concave function of $y$, so that its logarithmic derivative decreases with $y$ and is never lower than its value at $y=5$, 0.98; that of the denominator, $2y/(y^2+2)+(2y-1)/(y^2-y+6)$, also decreases, and is never higher than its value at $y=4$, 0.83.
+\fi
+
+%--------------------------------------------------------------------------
+% Proof that g*tau_w increases and g*tau_a decreases with r_out, left out of the paper.
+% The lines of Sect. 2 that cite it (label appM:monotau) are commented out as well.
+\iffalse
+\subsection{Dependence of $g\,\tau_w$ and $g\,\tau_a$ on the outer radius}
+\label{appM:monotau}
+
+The lower limit on $P$ of Sect.~\ref{sec2:scaling} rests on the fact that each condition of Eq.~\eqref{eq2:Ncond} holds up to a single outer radius.
+We prove it here for the fiducial profiles ($p=3/5$, $q=3/2$) and $a\neq0$, by showing that, as $r_\textup{out}$ grows, $g\,\tau_a$ decreases for every spin, and $g\,\tau_w$ increases for every spin up to $a=0.998$ (for $a>0.95$ the last step is numerical).
+
+\paragraph{Notation.}
+Let $\mathcal{J}(r)$, $\mathcal{N}(r)$ and $\mathcal{T}(r)$ be the integrals of $w$, $|g_\textup{LT}|\,w$ and $1/c_s$ from $r_\textup{ISCO}$ to $r$.
+A flow with outer edge $r$ has $g(r)=\mathcal{N}/\mathcal{J}$ and $\tau_w\propto\mathcal{T}$ (Eqs.~\ref{eq2:gdef} and \ref{eq2:twave_int}).
+We use the variable $\varrho\doteq(r/r_\textup{ISCO})^{1/2}\geq1$; a prime denotes the derivative with respect to $\ln\varrho$, and $\hat f\doteq f'/f$ the logarithmic slope of a positive function $f$.
+As above, $x=r^{-1/2}$ and $u=ax^3$; we also define $v\doteq ax$, $b\doteq4-3v$ and $\zeta\doteq\Omega_z/\Omega_\varphi$, so that $\Omega_\varphi\propto x^3/(1+u)$ and $\zeta^2=1-b\,u$ (Eqs.~\ref{eq2:epiphi} and \ref{eq2:epiz}).
+Since $\hat x=-1$ and $|g_\textup{LT}|\propto\Omega_\varphi\,|1-\zeta|$, the local slopes are
+\begin{equation}
+    \label{eqM:slopes}
+    \begin{aligned}
+    \hat\Omega_\varphi&=U-3, & U&\doteq\frac{3u}{1+u},\\
+    \hat\zeta&=\frac{\delta}{2}, & \delta&\doteq\frac{12\,u\,(1-v)}{\zeta^2},\\
+    \hat g_\textup{LT}&=-\lambda, & \lambda&\doteq3-U+\Psi,\\
+    & & \Psi&\doteq\frac{6(1-v)}{b}\left(1+\frac1\zeta\right),
+    \end{aligned}
+\end{equation}
+where $\hat g_\textup{LT}$ is the slope of $|g_\textup{LT}|$.
+
+\paragraph{Bounds on the local slopes.}
+We need four properties, valid at every $r\geq r_\textup{ISCO}$:
+\begin{enumerate}
+    \item[(S1)] $\Psi<4$;
+    \item[(S2)] $\delta\leq2/(\varrho-1)$;
+    \item[(S3)] $(1-1/\varrho)\,(11/5+U)$ increases with $r$;
+    \item[(S4)] $(1-1/\varrho)\,\beta$ increases with $r$, where $\beta\doteq\lambda-11/5-U=4/5-2U+\Psi$.
+\end{enumerate}
+In general, $(1-1/\varrho)X$ increases if and only if $X+(\varrho-1)X'>0$.
+In the case of $\beta$, with $k\doteq6x^2(1-v)^2/\zeta^2$,
+\begin{equation}
+    \label{eqM:betaprime}
+    \beta'=\frac{18\,u}{(1+u)^2}+\frac{6v}{b^2}\left(1+\frac1\zeta\right)-\frac{6\,v\,k}{b\,\zeta} .
+\end{equation}
+
+For $a<0$, $r_\textup{ISCO}>6$ gives $-1/2<v<0$ and $-1/12<u<0$.
+Hence $\zeta>1$, $\delta<0$ (S2), $-3/11<U<0$ and $3/2<\Psi<36/11$ (S1).
+$11/5+U$ is positive and increases with $r$ (S3).
+Finally, $\beta>2$, while the only negative terms of Eq.~\eqref{eqM:betaprime} are the first two, and $(\varrho-1)|u|<1/80$ and $(\varrho-1)|v|<1/2$ give $(\varrho-1)\beta'>-1$ (S4).
+
+For $a>0$, $a\leq1\leq r_\textup{ISCO}$ gives $0<v\leq1/\varrho$ and $0<u\leq1/\varrho^3$.
+By Eqs.~\eqref{eq2:epir} and \eqref{eq2:epiz},
+\begin{equation}
+    \label{eqM:kappazeta}
+    \zeta^2=\frac{\kappa^2}{\Omega_\varphi^2}+6x^2(1-v)^2 ,
+\end{equation}
+so that $k=1-(\kappa/\Omega_z)^2$, and the stability of the orbits outside the ISCO, $\kappa^2\geq0$, implies $0<k\leq1$.
+Then $\delta=2vk/(1-v)\leq2v/(1-v)\leq2/(\varrho-1)$ (S2).
+Since $\kappa^2\geq0$ is equivalent to $x^2\left[(2-v)^2+2(1-v)^2\right]\leq1$, we also have $x(2-v)\leq1$, from which
+\begin{equation}
+    \label{eqM:zetalow}
+    \zeta\geq\frac{2(1-v)}{2-v},
+    \qquad
+    (1+u)(2-v)\leq2 ,
+\end{equation}
+because $\zeta^2-4(1-v)^2/(2-v)^2=b\,v\left[(2-v)^{-2}-x^2\right]$ and $u=vx^2\leq v/(2-v)^2$.
+The first inequality is equivalent to $\Psi\leq3$ (S1).
+Since $U'=-9u/(1+u)^2\geq-9/\varrho^3$ and $(\varrho-1)/\varrho^3\leq4/27$, we have $11/5+U+(\varrho-1)U'\geq11/5-4/3>0$ (S3).
+For (S4) it is sufficient that $\beta>0$ at the ISCO and $\beta'\geq0$ outside it.
+At the ISCO $k=1$ and $u\leq1$, so that $U\leq3/2$, $\Psi=\left[6(1-v)+\sqrt6/x\right]/b\geq\sqrt6$ (since $1/x\geq2-v$) and $\beta\geq4/5-3+\sqrt6>0$.
+Outside it, the first term of Eq.~\eqref{eqM:betaprime} is $3vk\,\zeta^2/[(1-v)^2(1+u)^2]\geq3vk$, because $\zeta\geq(1-v)(1+u)$ by Eq.~\eqref{eqM:zetalow}, and therefore
+\begin{equation}
+    \label{eqM:betalow}
+    \beta'\geq\frac{6v}{b^2\zeta}\left[1+\zeta+b\,k\left(\frac{b\,\zeta}{2}-1\right)\right] .
+\end{equation}
+The bracket is linear in $k$: it is positive for $k=0$, and for $k=1$ it is equal to $\zeta\,(1+b^2/2)-3(1-v)$, which by Eq.~\eqref{eqM:zetalow} is not lower than $b\,(b-1)(1-v)/(2-v)\geq0$ (S4).
+
+\paragraph{Slopes of the integrals.}
+By Eqs.~\eqref{eq2:sigma} and \eqref{eq2:gdef}, $w\,\textup{d}r\propto(\varrho-1)^{3/5}f\,\textup{d}\varrho$ with $f=\varrho^{11/5}/(1+u)$.
+The slope of $f$ is $11/5+U$, and that of $|g_\textup{LT}|\,f$, which replaces it in $\mathcal{N}$, is $-\beta$.
+For any $F(\varrho)=\int_1^{\varrho}(t-1)^{3/5}f(t)\,\textup{d}t$, integrating the derivative of $(t-1)^{8/5}f(t)$ from 1 to $\varrho$ gives
+\begin{equation}
+    \label{eqM:Fhat}
+    \hat F=\frac{\varrho}{\varrho-1}\left[\frac85+\left\langle\left(1-\frac1t\right)\hat f(t)\right\rangle\right],
+\end{equation}
+where $\langle\cdot\rangle$ is the mean over $1\leq t\leq\varrho$ with weight $(t-1)^{3/5}f$.
+By (S3) and (S4) the averaged function increases with $t$ for $\mathcal{J}$ and decreases for $\mathcal{N}$; comparing the mean with the value at $t=\varrho$,
+\begin{equation}
+    \label{eqM:JNhat}
+    \hat{\mathcal{J}}\leq\frac{8\,\varrho}{5\,(\varrho-1)}+\frac{11}5+U,
+    \quad
+    \hat{\mathcal{N}}\geq\frac{8\,\varrho}{5\,(\varrho-1)}-\beta .
+\end{equation}
+Hence $\hat g=\hat{\mathcal{N}}-\hat{\mathcal{J}}\geq-\lambda=\hat g_\textup{LT}$: the flow slows down less steeply than the ring at its outer edge, and $g/|g_\textup{LT}|$ increases with $r$.
+
+\paragraph{Alignment.}
+With $\Omega_\textup{loc}=\Omega_\textup{LT}$, Eq.~\eqref{eq2:G} gives $|\mathcal{G}(r)|\propto\mathcal{N}(r)-g(r_\textup{out})\,\mathcal{J}(r)=\mathcal{N}(r)\left[1-g(r_\textup{out})/g(r)\right]$.
+Taking $n\doteq\mathcal{N}(r)/\mathcal{N}(r_\textup{out})$ as integration variable, Eq.~\eqref{eq2:talign} becomes
+\begin{equation}
+    \label{eqM:gta}
+    \begin{aligned}
+    \frac{1}{g\,\tau_a}&\propto\int_0^1K(r_n)\left[1-\frac{g(r_\textup{out})}{g(r_n)}\right]^2\textup{d}n,\\
+    K&\doteq\frac{\mathcal{N}^2}{\Sigma\,c_s^2\,r^3\,w\,|g_\textup{LT}|},
+    \end{aligned}
+\end{equation}
+where $r_n$ is the radius at which $\mathcal{N}(r_n)=n\,\mathcal{N}(r_\textup{out})$.
+When $r_\textup{out}$ grows, every $r_n$ grows, and both factors of the integrand increase.
+The first does because, by Eqs.~\eqref{eqM:slopes} and \eqref{eqM:JNhat},
+\begin{equation}
+    \label{eqM:Khat}
+    \begin{aligned}
+    \hat K&=2\hat{\mathcal{N}}+\lambda-\frac35-\frac{6}{5\,(\varrho-1)}-3U-\delta\\
+    &\geq4-\Psi+\frac{2}{\varrho-1}-\delta ,
+    \end{aligned}
+\end{equation}
+which is positive by (S1) and (S2).
+The second does because $g(r_\textup{out})/g(r_n)$ decreases: $\mathcal{N}(r_\textup{out})$ and $\mathcal{N}(r_n)$ grow by the same factor, and $\textup{d}\ln g/\textup{d}\ln\mathcal{N}=1-g/|g_\textup{LT}|$ is lower at $r_\textup{out}$ than at $r_n$.
+Therefore $g\,\tau_a$ decreases with $r_\textup{out}$ for every spin.
+
+\paragraph{Wave propagation.}
+The product $g\,\tau_w\propto\mathcal{N}\mathcal{T}/\mathcal{J}$ is the mean of $(\mathcal{N}\mathcal{T})'/\mathcal{J}'$ with weight $w$, and increases with $r_\textup{out}$ if this function does, i.e.\ if
+\begin{equation}
+    \label{eqM:wcond}
+    \left(2-\frac{\lambda}{\hat{\mathcal{T}}}\right)\hat{\mathcal{N}}+\frac65-\frac{3}{5\,(\varrho-1)}-2U-\frac{\delta}{2}>0 .
+\end{equation}
+Here $\hat{\mathcal{T}}=\varrho\,h(\varrho)/\int_1^{\varrho}h\,\textup{d}t$, with $h\doteq\varrho/\Omega_z$ and $\hat h=4-U-\delta/2$.
+
+For $a<0$, $U$ and $\delta$ are negative; hence $\hat h>4$, $h(t)\leq h(\varrho)\,(t/\varrho)^4$ and $\hat{\mathcal{T}}>5$, while $\lambda<6.6$ and $\beta<4.7$.
+The first term of Eq.~\eqref{eqM:wcond} is then positive, and for $\varrho\geq3/2$ so is the sum of the others; for $\varrho<3/2$, by Eq.~\eqref{eqM:JNhat}, the left-hand side is larger than $0.48/(\varrho-1)-0.91>0$.
+
+For $0<a\leq0.95$, $v<3/4$, so that $U$ and $\delta$ decrease outwards; $U+\delta/2$ is lower than 3 at the ISCO and lower than 1 for $r\geq2\,r_\textup{ISCO}$ (the highest values, for $a=0.95$, are 2.93 and 0.90).
+Hence $\hat h>1$, $h(t)\leq h(\varrho)\,t/\varrho$ and $\hat{\mathcal{T}}\geq2r/(r-r_\textup{ISCO})$, which is not lower than 4 up to $2\,r_\textup{ISCO}$; at larger radii $\hat h>3$, and $\hat{\mathcal{T}}$ stays above 4 because $\hat{\mathcal{T}}'=\hat{\mathcal{T}}(1+\hat h-\hat{\mathcal{T}})$ is positive where $\hat{\mathcal{T}}=4$.
+With these bounds and Eq.~\eqref{eqM:JNhat} (or $\hat{\mathcal{N}}>0$, where it is stronger), the left-hand side of Eq.~\eqref{eqM:wcond} is larger than an elementary function of $a$ and $r/r_\textup{ISCO}$, whose minimum for $a\leq0.95$ is $0.08$.
+
+For higher spins these bounds are not sufficient, and we computed the slopes numerically: for $0.95<a\leq0.998$, $\textup{d}\ln(g\,\tau_w)/\textup{d}\ln r_\textup{out}>0.15$ at every radius.
+No proof can cover all the spins up to $a=1$, because the property is lost for $a\gtrsim0.9997$.
+For $a\to1$ the crossing time is dominated by the innermost rings, where the integral of Eq.~\eqref{eq2:twave} diverges for $a=1$; once they have been crossed, $\tau_w$ increases more slowly than $g$ decreases.
+\fi

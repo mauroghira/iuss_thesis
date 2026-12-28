@@ -27,23 +27,7 @@ The nodal (Lense-Thirring) frequency of a free test particle on a slightly tilte
     \label{eq2:omlt}
     \Omega_\textup{LT} \doteq \Omega_\varphi - \Omega_z ,
 \end{equation}
-non-zero only for $a\neq0$ and \emph{negative} for $a<0$.
-
-Writing $\Omega_z=\Omega_\varphi\sqrt{1+\varepsilon}$, Eq.~\eqref{eq2:epiz} gives $\varepsilon=a\,r^{-2}\left(3a-4r^{1/2}\right)$.
-Since the disc cannot extend closer to the BH than the innermost stable circular orbit (ISCO)
-\begin{align}
-    \label{eq2:isco}
-    r_\textup{ISCO}(a) &= 3 + Z_2 - \text{sign}(a)\sqrt{(3-Z_1)(3+Z_1+2Z_2)}, \\
-    Z_1 &= 1+(1-a^2)^{1/3}\left[(1+a)^{1/3}+(1-a)^{1/3}\right], \\
-    Z_2 &=\sqrt{3a^2+Z_1^2},
-\end{align}
-the bracket is always negative: trivially for $a\leq0$, and for $a>0$ because $3a<4r^{1/2}\iff r>9a^2/16$, while $9a^2/16<1\leq r$.
-Hence $\textup{sign}\,\varepsilon=-\textup{sign}\,a$ and, $\sqrt{\cdot}$ being increasing\footnote{$\Omega_\textup{LT}=\Omega_\varphi(1-\sqrt{1+\varepsilon})>0 \Leftrightarrow \sqrt{1+\varepsilon}<1 \Leftrightarrow \varepsilon <0 $},
-\begin{equation}
-    \label{eq2:signLT}
-    \Omega_\textup{LT}(r)=\textup{sign}(a)\,|\Omega_\textup{LT}(r)| \qquad \forall\, r\geq r_\textup{ISCO}(a):
-\end{equation}
-for $a<0$ the nodes regress, i.e.\ the precession is opposite to the orbital motion, at every radius.
+non-zero only for $a\neq0$ and with the same sign as $a$ at every radius of the disc (Appendix~\ref{appM:mono}): for $a<0$ it is \emph{negative} and the nodes regress, i.e.\ the precession is opposite to the orbital motion.
 
 Since $R_g = R_{g,\odot}\,m$ with $m\doteq M/M_\odot$, Eq.~\eqref{eq2:epiphi} gives
 \begin{equation}
@@ -63,7 +47,13 @@ Any weighted average of such frequencies with mass-independent weights keeps the
 
 We adopt the precessing inner flow (PIF) model \citep{PIF}: an optically thin, geometrically thick flow between an inner edge $r_\textup{in}$ and a truncation radius $r_\textup{out}$, misaligned with the BH spin by a small angle ($\lesssim15^\circ$), precesses as a rigid body.
 This model includes the simple single-particle precession \citep{stella1,stella2} in the limit $r_\textup{out}\to r_\textup{in}$.
-In the whole paper, we take $r_\textup{in}=r_\textup{ISCO}(a)$.
+In the whole paper, we take $r_\textup{in}=r_\textup{ISCO}(a)$, the radius of the innermost stable circular orbit (ISCO):
+\begin{align}
+    \label{eq2:isco}
+    r_\textup{ISCO}(a) &= 3 + Z_2 - \text{sign}(a)\sqrt{(3-Z_1)(3+Z_1+2Z_2)}, \\
+    Z_1 &= 1+(1-a^2)^{1/3}\left[(1+a)^{1/3}+(1-a)^{1/3}\right], \\
+    Z_2 &=\sqrt{3a^2+Z_1^2}.
+\end{align}
 
 For $\alpha \lesssim H/R$, with $\alpha$ the Shakura-Sunyaev viscosity parameter and $H/R$ the aspect ratio of the flow, the warp produced in the disc by the misalignment is communicated by bending waves instead of diffusing \citep{FoucartLai2014}, and the flow precesses as a solid body at a frequency given by averaging the torque of each annulus on the neighbouring ones \citep[see e.g.][]{Lodato_solid}:
 \begin{equation}
@@ -258,7 +248,7 @@ A point $(a,P)$ is valid if $\bar r(a,P)$ exists and satisfies Eq.~\eqref{eq2:Nc
 At each spin $a\neq0$ the valid values of $P$ have an upper and a lower limit.
 
 The upper limit comes from Eq.~\eqref{eq2:Pcond}.
-Since $g_\textup{LT}$ has the same sign at all radii (Eq.~\ref{eq2:signLT}), $g(a,r_\textup{out})$ in Eq.~\eqref{eq2:gdef} is the mean of $|g_\textup{LT}|$ over $[r_\textup{ISCO},r_\textup{out}]$ with the positive weight $w$, which does not depend on $r_\textup{out}$.
+Since $g_\textup{LT}$ has the same sign at all radii (Sect.~\ref{sec2:kerr}), $g(a,r_\textup{out})$ in Eq.~\eqref{eq2:gdef} is the mean of $|g_\textup{LT}|$ over $[r_\textup{ISCO},r_\textup{out}]$ with the positive weight $w$, which does not depend on $r_\textup{out}$.
 Since $|g_\textup{LT}|$ decreases with $r$ (Appendix~\ref{appM:mono}), its value at the outer edge is lower than the mean, so that
 \begin{equation}
     \label{eq2:dgdr}
@@ -275,8 +265,13 @@ Equation~\eqref{eq2:Pcond} has therefore exactly one solution for $0<P<g_\textup
 Since $g_\textup{max}$ increases with $|a|$ for both signs of the spin (Appendix~\ref{appM:mono}), at fixed $P$ this is also a lower limit on $|a|$.
 
 The lower limit comes from Eq.~\eqref{eq2:Ncond}.
-For every spin of the grid of Sect.~\ref{sec2:numerics} we find that $g\,\tau_w$ increases and $g\,\tau_a$ decreases monotonically with $r_\textup{out}$: relative to its own precession period, a wider flow is crossed more slowly and aligns faster.
+For $q=3/2$ the product $g\,\tau_w$ increases and $g\,\tau_a$ decreases monotonically with $r_\textup{out}$: relative to its own precession period, a wider flow is crossed more slowly and aligns faster.
+This can be proved analytically for $a\leq0.95$, and we verified it numerically for every spin $a<1$ of the grid of Sect.~\ref{sec2:numerics}.
 For $a<1$ both conditions hold for $r_\textup{out}\to r_\textup{ISCO}$, because a ring is crossed instantly and has no differential precession; each of them then holds up to a single radius.
+% Version with the proof in Appendix A (now commented out there):
+%For $a<1$ both conditions hold for $r_\textup{out}\to r_\textup{ISCO}$, because a ring is crossed instantly and has no differential precession.
+%As $r_\textup{out}$ grows, $g\,\tau_w$ increases and $g\,\tau_a$ decreases monotonically, as we prove in Appendix~\ref{appM:monotau}\footnote{For $p=3/5$, $q=3/2$ and $a\leq0.998$. The proof is analytic, except for $g\,\tau_w$ at $a>0.95$, where the last step is numerical. For $q=1/2$, $g\,\tau_w$ is not monotonic (Appendix~\ref{appA:q}).}: relative to its own precession period, a wider flow is crossed more slowly and aligns faster.
+%Each condition therefore holds up to a single radius.
 Calling $r_\textup{max}(a)$ the smaller of the two radii, the valid configurations are those with
 \begin{equation}
     \label{eq4:rmax}
