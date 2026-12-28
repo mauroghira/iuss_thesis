@@ -9,17 +9,17 @@ These are the values of \citet{Motta2017}, who adopted them for XRBs in the hard
 % dominated disc, and (H/R) = 0.1 as appropriate to the hard state (accretion rate of 1-10% of Eddington);
 % no justification is given for alpha = 0.01.
 None of them depends explicitly on the mass.
-In the radiation-pressure dominated region of a thin disc, for instance, the thickness is $H=\tfrac32\,(\lambda/\eta)\left[1-(r_\textup{in}/r)^{1/2}\right]R_g$ \citep{ss,accretion}, where $\lambda$ is the luminosity in units of the Eddington value and $\eta$ the radiative efficiency.
-The aspect ratio is then a function of $r$, $\lambda$ and the spin only; its maximum, reached at $r=\tfrac94\,r_\textup{in}$, is $\tfrac29\,(\lambda/\eta)/r_\textup{in}\simeq0.6\,\lambda$ for $r_\textup{in}=r_\textup{ISCO}$ and both $a=0$ and $a=0.998$, so that $h_\textup{ISCO}=0.1$ corresponds to $\lambda\simeq0.15$--$0.2$.
+In the radiation-pressure dominated region of a thin disc, for instance, the aspect ratio is a function only of the radius in units of $R_g$, of the spin and of the luminosity in units of the Eddington value \citep{ss,accretion}\footnote{The thickness is $H=\tfrac32\,(\lambda/\eta)\left[1-(r_\textup{in}/r)^{1/2}\right]R_g$, where $\lambda$ is the luminosity in units of the Eddington value and $\eta$ the radiative efficiency. The maximum of $H/R$, reached where $(r_\textup{in}/r)^{1/2}=\tfrac23$, is $\tfrac29\,(\lambda/\eta)/r_\textup{in}\simeq0.6\,\lambda$ for $r_\textup{in}=r_\textup{ISCO}$ at any spin, so that $h_\textup{ISCO}=0.1$ corresponds to $\lambda\simeq0.15$--$0.2$. For $\lambda=1$, $H/R>0.1$ out to $\simeq40$--$220\,R_g$ for prograde spins.}: close to the Eddington limit the disc is thick out to radii larger than those of the flows required by most of the sources.
 The disc parameters of XRBs and AGNs are thus expected to differ where the accretion states differ, not because of the mass; they are in any case not constrained by observations in either class.
-The equivalence of Sect.~\ref{sec2:scaling} between an XRB and an AGN with the same $P$ holds at fixed disc parameters, so that different parameters in the two classes are one way of breaking it.
-In this appendix we therefore repeat the analysis of Sect.~\ref{sec:general} for other values of $h_\textup{ISCO}$ and $\alpha$ (Sects.~\ref{appA:scalings}--\ref{appA:sources}) and for a different thickness profile (Sect.~\ref{appA:q}), and examine how the constraints on the individual sources change.
+
+In this appendix we repeat the analysis of Sect.~\ref{sec:general} for other values of $h_\textup{ISCO}$ and $\alpha$ (Sects.~\ref{appA:scalings} and \ref{appA:general}) and for a different thickness profile (Sect.~\ref{appA:q}), and examine how the constraints on the individual sources change (Sect.~\ref{appA:sources}).
+The minimum spins and the maximum masses do not depend on these parameters; the maximum spins and the size of the flow do, and the thickness profile has the largest effect.
 
 %--------------------------------------------------------------------------
 \subsection{Scalings}
 \label{appA:scalings}
 
-The two parameters enter the model only through constant factors.
+The parameters $h_\textup{ISCO}$ and $\alpha$ enter the model only through constant factors.
 The precession frequency, Eq.~\eqref{eq2:gdef}, does not depend on them.
 By Eq.~\eqref{eq2:twave}, $\tau_w\propto h_\textup{ISCO}^{-1}$; by Eqs.~\eqref{eq2:talign} and \eqref{eq2:cs}, $\tau_a\propto c_s^2/\alpha\propto h_\textup{ISCO}^{2}/\alpha$.
 The two sides of Eq.~\eqref{eq2:Ncond} thus scale as
@@ -35,59 +35,53 @@ First, the upper edge of the valid region, $P<g_\textup{max}(a)$, is the same fo
 Second, wave propagation depends on $h_\textup{ISCO}$ only: a thinner flow has a lower sound speed and is crossed more slowly.
 Third, alignment depends on the single combination $h_\textup{ISCO}^{2}/\alpha$: a thicker or less viscous flow aligns more slowly.
 
-We consider the grid $h_\textup{ISCO}\in\{0.03,0.1,0.3\}$, $\alpha\in\{10^{-3},10^{-2},10^{-1}\}$, over which $h_\textup{ISCO}^{2}/\alpha$ spans four orders of magnitude, from $9\times10^{-3}$ to 90, with the fiducial case in the middle.
-By Eq.~\eqref{eqA:scal} this requires no new integration.
-Figure~\ref{fig:hr_alpha_map} shows the $(a,P)$ plane of Fig.~\ref{fig:Pspin} for the nine combinations.
+Figure~\ref{fig:hr_alpha_map} shows the $(a,P)$ plane of Fig.~\ref{fig:Pspin} for nine combinations of the two parameters, over which $h_\textup{ISCO}^{2}/\alpha$ spans four orders of magnitude around the fiducial value; by Eq.~\eqref{eqA:scal} they require no new integration.
 
 \begin{figure*}
     \centering
     \includegraphics[width=0.9\hsize]{6_appendix/pif_hr_alpha_map.pdf}
     \caption{
     As Fig.~\ref{fig:Pspin}, for $h_\textup{ISCO}\in\{0.03,0.1,0.3\}$ (columns) and $\alpha\in\{10^{-3},10^{-2},10^{-1}\}$ (rows); the fiducial case has a thick frame.
+    Along the diagonals from top left to bottom right $h_\textup{ISCO}^2/\alpha$ is the same within $10\%$.
     The orange line is the value of $P$ for which $\bar r=r_\textup{ISCO}\,h_\textup{ISCO}/\alpha$, the outer limit of the bending-wave regime: configurations below it lie outside the regime.
     For $\alpha\geq h_\textup{ISCO}$ the line coincides with $g_\textup{max}(a)$; for $h_\textup{ISCO}/\alpha\geq100$ it lies outside the panel or beyond $r_\textup{out}=200$.
     }
     \label{fig:hr_alpha_map}
 \end{figure*}
 
-The validity of each panel is limited by the condition $\alpha\lesssim H/R$, i.e.\ $\bar r\lesssim r_\textup{ISCO}\,h_\textup{ISCO}/\alpha$ (Sect.~\ref{sec2:timescales}), which also depends on the two parameters.
-The limit is $100$ and $300\,r_\textup{ISCO}$ for $\alpha=10^{-3}$ and $h_\textup{ISCO}\geq0.1$, and $30\,r_\textup{ISCO}$ for $(0.03,10^{-3})$ and $(0.3,10^{-2})$: in these four cases, as in the fiducial one, the valid region lies within the bending-wave regime, except at most for $|a|\lesssim0.1$.
-For $(0.03,10^{-2})$ and $(0.3,10^{-1})$ the limit is $3\,r_\textup{ISCO}$, and only part of the valid region is within it: $|a|\gtrsim0.3$ in the first case, $a\gtrsim0.93$ in the second.
-For $(0.1,10^{-1})$ and $(0.03,10^{-1})$, $\alpha\geq h_\textup{ISCO}$ and no radius is in the bending-wave regime: the warp would diffuse instead of propagating, Eq.~\eqref{eq2:talign} does not apply, and the corresponding panels are only formal.
+The model applies only where the warp propagates as a wave, $\alpha\lesssim H/R$, i.e.\ for $\bar r\lesssim r_\textup{ISCO}\,h_\textup{ISCO}/\alpha$ (Sect.~\ref{sec2:timescales}; orange line in Fig.~\ref{fig:hr_alpha_map}).
+When $h_\textup{ISCO}/\alpha$ is large, as in the fiducial case, the whole valid region is within this limit, except close to $a=0$; as the ratio decreases, only its upper part is.
+For $\alpha\geq h_\textup{ISCO}$ no radius is in the bending-wave regime: the warp would diffuse instead of propagating, Eq.~\eqref{eq2:talign} does not apply, and the corresponding panels are only formal.
 The bottom row of Fig.~\ref{fig:hr_alpha_map} must therefore be read with caution.
 
 %--------------------------------------------------------------------------
 \subsection{The valid region}
 \label{appA:general}
 
-For all nine combinations $g$ is the same function, and the radii that satisfy Eq.~\eqref{eq2:Ncond} still form a single interval starting at the ISCO.
-The description of Sect.~\ref{sec4:rmax} therefore holds unchanged: at fixed spin the valid configurations are $r_\textup{ISCO}<\bar r<r_\textup{max}(a)$, i.e.\ $P_\textup{min}(a)<P<g_\textup{max}(a)$, and the disc parameters only move $r_\textup{max}$, hence the lower edge $P_\textup{min}$.
-In Fig.~\ref{fig:hr_alpha_map} the upper edge of the green region is the same in all panels, as are the cusp at $a=0$ and the limits $P<110$~Hz\,$M_\odot$ for retrograde and $P<1.62\times10^4$~Hz\,$M_\odot$ for prograde spins.
-The grey band of Fig.~\ref{fig:rmax} is the range spanned by $r_\textup{max}$.
+A constant factor does not change the monotonicity of $g\,\tau_w$ and $g\,\tau_a$ (Sect.~\ref{sec2:scaling}), so that in all the panels of Fig.~\ref{fig:hr_alpha_map} the valid radii form a single interval starting at the ISCO.
+The description of Sect.~\ref{sec4:rmax} therefore holds unchanged, and the disc parameters only move $r_\textup{max}(a)$ (grey band in Fig.~\ref{fig:rmax}), hence the lower edge of the green region.
 
 \paragraph{Alignment.}
-Where alignment sets $r_\textup{max}$, the lower edge depends only on $h_\textup{ISCO}^{2}/\alpha$ (Table~\ref{tab:hr_alpha}).
-Combinations with the same $h_\textup{ISCO}^{2}/\alpha$ within $10\%$ have the same $r_\textup{max}$ within about $5\%$: in Fig.~\ref{fig:hr_alpha_map} the panels along the diagonals from top left to bottom right differ only at high prograde spin, where wave propagation takes over.
-For each decade in $h_\textup{ISCO}^{2}/\alpha$, $r_\textup{max}$ increases by a factor of $1.5$--$2.6$ and $P_\textup{min}$ decreases by $0.3$--$1$~dex, the more so the larger $h_\textup{ISCO}^{2}/\alpha$.
-At $a=0.5$ the valid interval of $P$ is 0.4~dex wide for $h_\textup{ISCO}^{2}/\alpha=9\times10^{-3}$, 1.3~dex for the fiducial case and 3.1~dex for $h_\textup{ISCO}^{2}/\alpha=90$, and the largest valid flow extends to 7, 20 and 170~$R_g$, respectively.
-A thin and viscous flow can thus precess visibly only if it is a narrow ring close to the ISCO, $\bar r\lesssim2\,r_\textup{ISCO}$, whereas a thick flow of low viscosity can extend to tens of $r_\textup{ISCO}$.
-For retrograde spins the effect is the same: the lowest $P$ valid for $a=-1$ goes from 39 to less than 0.3~Hz\,$M_\odot$.
+Where alignment sets $r_\textup{max}$, the lower edge depends only on $h_\textup{ISCO}^{2}/\alpha$: the panels along the diagonals of Fig.~\ref{fig:hr_alpha_map} differ only at high prograde spin, where wave propagation takes over.
+The valid region widens with this combination, for both signs of the spin (Table~\ref{tab:hr_alpha}).
+A thin and viscous flow can precess visibly only if it is a narrow ring close to the ISCO, whereas a thick flow of low viscosity can extend to tens of $r_\textup{ISCO}$.
 
 \begin{table}
 \caption{Largest valid precession radius and lower limit of the valid interval of $P$ where they are set by alignment, as functions of $h_\textup{ISCO}^{2}/\alpha$.}
 \label{tab:hr_alpha}
 \centering
 \begin{tabular}{lcccc}
-\hline\hline
+\toprule
 $h_\textup{ISCO}^{2}/\alpha$ & \multicolumn{2}{c}{$a=-1$} & \multicolumn{2}{c}{$a=0.5$} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
  & $r_\textup{max}$ & $P_\textup{min}$ & $r_\textup{max}$ & $P_\textup{min}$ \\
-\hline
+\midrule
 $9\times10^{-3}$ & 15       & 39          & 7.1      & 137 \\
 $0.09$--$0.1$    & 23       & 18          & 10--11   & 64--67 \\
 $0.9$--$1$       & 43--45   & 4.9--5.2    & 20       & 19--20 \\
 $9$--$10$        & 113--119 & 0.72--0.80  & 50--53   & 2.9--3.2 \\
 $90$             & $>200$   & $<0.26$     & 171      & 0.29 \\
-\hline
+\bottomrule
 \end{tabular}
 \tablefoot{
 Radii in $R_g$, $P_\textup{min}$ in Hz\,$M_\odot$; for comparison $g_\textup{max}=110$ and $347$~Hz\,$M_\odot$ for $a=-1$ and $0.5$.
@@ -97,77 +91,40 @@ The combination $(0.03,10^{-3})$, with $h_\textup{ISCO}^{2}/\alpha=0.9$, is omit
 \end{table}
 
 \paragraph{Wave propagation.}
-Wave propagation limits the valid region only for rapidly spinning prograde holes, from a spin $a_w$ upwards (dark grey in Fig.~\ref{fig:hr_alpha_map}).
-Since it becomes the limiting condition where it fails before alignment, $a_w$ decreases with $h_\textup{ISCO}$ and with $\alpha$: $a_w=0.48$, $0.65$ and $0.80$ for $h_\textup{ISCO}=0.03$ and $\alpha=10^{-3}$, $10^{-2}$, $10^{-1}$; $a_w=0.77$, $0.91$ and $0.965$ for $h_\textup{ISCO}=0.1$; $a_w=0.95$ and $0.998$ for $h_\textup{ISCO}=0.3$ and $\alpha=10^{-3}$, $10^{-2}$, while for $(0.3,10^{-1})$ alignment is the limit at all spins.
-Above $a_w$ the lower edge depends on $h_\textup{ISCO}$ only.
-For $h_\textup{ISCO}=0.03$ the valid flows around rapidly spinning holes are very narrow rings, $r_\textup{max}=1.24\,r_\textup{ISCO}$ at $a=0.9$ and $1.03\,r_\textup{ISCO}$ at $a=0.998$, and the valid interval of $P$ is only 0.15 and 0.02~dex wide.
-For $h_\textup{ISCO}=0.3$, instead, wave propagation is almost irrelevant: at $a=0.998$ the flow can extend to $2.3$--$3.9\,r_\textup{ISCO}$, and the valid interval is $0.6$--$1$~dex wide.
+Wave propagation limits the valid region only around rapidly spinning prograde BHs (dark grey in Fig.~\ref{fig:hr_alpha_map}).
+It takes over from alignment at a lower spin in thinner flows, which are crossed more slowly, and in less viscous ones, which align more slowly.
+For the thinnest flows the valid region almost closes there, and only very narrow rings are left, whereas for the thickest ones it remains wide up to $a=0.998$.
 The narrowing of the valid region towards $a\to1$ found in Sect.~\ref{sec4:aP} is therefore a property of thin flows.
 
 \paragraph{Valid spins at fixed $P$.}
-In terms of the set $A(P)$ of Sect.~\ref{sec4:AP}, the end of each interval closer to $a=0$, which is set by $g_\textup{max}(a)=P$, does not move, while the other end does.
-The minimum $|a|$ required by a given $P$, and the absence of retrograde solutions above $110$~Hz\,$M_\odot$, are thus independent of the disc parameters.
-The maximum valid spin increases with $h_\textup{ISCO}^{2}/\alpha$ and with $h_\textup{ISCO}$.
-At $P=100$~Hz\,$M_\odot$, where the minimum prograde spin is $0.24$, it goes from $0.44$ for $(0.03,10^{-1})$ to $0.76$ for the fiducial case and $0.98$ for $(0.3,10^{-3})$.
-At $P=10^3$~Hz\,$M_\odot$, where the minimum is $0.75$, it depends almost only on the thickness: $0.84$ for $h_\textup{ISCO}=0.03$, $0.92$--$0.94$ for $0.1$, and $0.97$--$0.995$ for $0.3$.
-At low $P$ the change is the largest.
-At $P=1$~Hz\,$M_\odot$ the valid spins are $|a|\lesssim0.03$ for $(0.03,10^{-1})$, $a\leq0.16$ and $a\geq-0.23$ for the fiducial case, and $a\leq0.35$--$0.66$ with all retrograde spins for $h_\textup{ISCO}^{2}/\alpha\geq9$.
-The correspondence between $P$ and spin of Sect.~\ref{sec4:AP} is therefore robust at high $P$, where a rapidly spinning hole is required in all cases, and becomes weak for $P\lesssim10$~Hz\,$M_\odot$.
-
-%--------------------------------------------------------------------------
-\subsection{Individual sources}
-\label{appA:sources}
-
-Each source selects an interval of $P$ in Fig.~\ref{fig:hr_alpha_map}, so that the constraints of Table~\ref{tab:constraints} change as follows.
-
-The lower bounds on $|a|$ and the upper bounds on the mass are the same for all nine combinations, since they follow from $g_\textup{max}$ (Sect.~\ref{sec3:grids}).
-In particular, the need for a prograde spin in the ten sources of Sect.~\ref{sec3:highP}, their minimum spins, and the mass limits of NGC~4151, RE~J1034+396, MCG-06-30-15, 1H~0707-495, NGC~1365 and 1ES~1927+654 do not depend on the disc parameters.
-% Numerical note: for h_ISCO = 0.03 the valid interval at a ~ 0.998 is narrower than the
-% r_out grid spacing (2.3%), so the grid loses the last ~0.1 dex below the mass limit
-% (e.g. the valid fraction of the mass range of RE J1034+396 drops from 0.91 to 0.85).
-% The continuous limit is unchanged.
-
-For the same ten sources the upper bound on the spin changes by about $0.1$, mostly with $h_\textup{ISCO}$.
-Where the mass range does not reach $M_\textup{max}$, the maximum spin is $0.85$ for $h_\textup{ISCO}=0.03$ and $0.97$--$0.998$ for $h_\textup{ISCO}=0.3$ for Mrk~766 ($0.95$ in the fiducial case), $0.89$ and $0.98$--$0.998$ for MS~2254.9-3712 ($0.96$), and $0.86$ and $0.98$--$0.998$ for the higher-frequency QPO of ESO~113-G010 ($0.95$).
-The precessing flow remains compact, $\bar r<15\,R_g$ in all cases.
-A fast but not necessarily extremal spin and a compact flow are thus required for all combinations.
-
-For the five sources of Sect.~\ref{sec3:lowP} the change is larger.
-The maximum prograde spin varies between $0.57$ and $0.99$ for J1257, between $0.46$ and $0.98$ for the lower-frequency QPO of J1347, and between $0.65$ and $0.99$ for Mrk~142, while their retrograde solutions do not change.
-The two sources with the lowest $P$ are the most sensitive.
-For J1231 the maximum prograde spin goes from $0.11$ to $0.89$, and retrograde spins are limited to $|a|\leq0.14$--$0.36$ for $h_\textup{ISCO}^{2}/\alpha\leq0.1$.
-For NGC~4945 the valid spins go from $|a|\leq0.04$ for $(0.03,10^{-1})$ to $a\leq0.74$ and all retrograde spins for $(0.3,10^{-3})$; retrograde spins down to $a=-1$ are valid only for $h_\textup{ISCO}^{2}/\alpha\geq9$.
-The conclusion that these two sources require a slowly spinning hole (Sect.~\ref{sec3:lowP}) therefore holds only for $h_\textup{ISCO}^{2}/\alpha\lesssim1$.
-
-The source most affected is 1ES~1927+654 (Sect.~\ref{sec3:pairs}).
-Its two frequencies differ by a factor of $2.7$, i.e.\ $0.43$~dex in $P$ at fixed mass, and both require $a\geq0.84$.
-A common spin exists only if the valid interval of $P$ at that spin is wider than $0.43$~dex.
-For $h_\textup{ISCO}=0.03$ it is less than $0.3$~dex wide for $a\geq0.84$, and no spin reproduces both frequencies, whatever $\alpha$: in the model, the observed drift excludes a thin flow.
-For $h_\textup{ISCO}=0.1$ the solution is that of Eq.~\eqref{eq3:1es}, with the mass limit reduced to $1.3\times10^6\,M_\odot$ for $\alpha=10^{-1}$.
-For $h_\textup{ISCO}=0.3$ it widens to $0.85\lesssim a\leq0.998$ and $M\lesssim4.1\times10^6\,M_\odot$.
-The joint solutions of the simultaneous pairs survive in all cases, but shrink for thin flows: for 1H~0707-495, $0.62\lesssim a\lesssim0.77$ and $M\lesssim4\times10^6\,M_\odot$ for $h_\textup{ISCO}=0.03$ and $\alpha\leq10^{-2}$.
+Read at fixed $P$, each panel of Fig.~\ref{fig:hr_alpha_map} gives the set $A(P)$ of Sect.~\ref{sec4:AP}.
+The end of each interval of spins closer to $a=0$ is set by $g_\textup{max}(a)=P$ and does not move; the other end moves away from $a=0$ as the flow becomes thicker or less viscous.
+At high $P$ this matters little, because the minimum spin is already high.
+At low $P$, instead, the valid spins go from a narrow interval around $a=0$, for thin and viscous flows, to most of the possible values, for thick flows of low viscosity.
+The correspondence between $P$ and spin of Sect.~\ref{sec4:AP} is therefore robust at high $P$, where a rapidly spinning BH is always required, and weak at low $P$.
 
 %--------------------------------------------------------------------------
 \subsection{Thickness profile}
 \label{appA:q}
 % All numbers and Fig. hr_alpha_map_q from pif_q.py (q = 1/2).
 
-The exponent $q$ of Eq.~\eqref{eq2:HR} does not enter the model through a constant factor.
-It sets the radial dependence of the sound speed (Eq.~\ref{eq2:cs}), hence the integrands of Eqs.~\eqref{eq2:twave} and \eqref{eq2:talign}, and its effect cannot be obtained from the fiducial results by a rescaling.
-For $q=3/2$ the thickness does not depend on radius and the aspect ratio decreases outwards, $H/R=h_\textup{ISCO}\,r_\textup{ISCO}/r$: for $h_\textup{ISCO}=0.1$ it is below $10^{-2}$ beyond $10\,r_\textup{ISCO}$.
-This is the profile of a radiation-pressure dominated thin disc, not that of a geometrically thick hot flow, whose aspect ratio is roughly constant \citep[$H/R\simeq0.2$ in][]{PIF}.
+The exponent $q$ of Eq.~\eqref{eq2:HR} sets the radial dependence of the sound speed (Eq.~\ref{eq2:cs}), hence the integrands of Eqs.~\eqref{eq2:twave} and \eqref{eq2:talign}, and its effect cannot be obtained from the fiducial results by a rescaling.
+For $q=3/2$ the thickness does not depend on radius and the aspect ratio decreases outwards, $H/R=h_\textup{ISCO}\,r_\textup{ISCO}/r$.
+This is the profile of a radiation-pressure dominated thin disc, not that of a geometrically thick hot flow.
+There most of the dissipated energy is not radiated but stored in the gas, so that, away from the ISCO, $c_s^2$ is approximately a fixed fraction of $GM/R$ and $H/R=c_s/(R\,\Omega_\textup{K})$ does not depend on the radius \citep{NarayanYi1994,YuanNarayan2014}; \citet{PIF} adopt $H/R=0.2$.
 % Check that Ingram, Done & Fragile (2009) adopt h/r = 0.2 for the hot flow.
+% (checked: h/r = 0.2, a single value with no radial dependence, arXiv:0901.1238)
 We therefore repeat the analysis for $q=1/2$, i.e.\ $H/R=h_\textup{ISCO}$ at every radius.
 
 Three properties follow without any computation.
-First, the precession frequency does not depend on $q$: $g(a,r_\textup{out})$, the upper edge $g_\textup{max}(a)$, the minimum spins and the maximum masses are unchanged, and Eq.~\eqref{eqA:scal} still holds exactly.
-Second, since $(r/r_\textup{ISCO})^{-1/2}\geq(r/r_\textup{ISCO})^{-3/2}$ for $r\geq r_\textup{ISCO}$, the sound speed is larger at every radius than for $q=3/2$ and the same $h_\textup{ISCO}$.
+First, the precession frequency does not depend on $q$, so that the upper edge is unchanged, and Eq.~\eqref{eqA:scal} still holds exactly.
+Second, at every $r>r_\textup{ISCO}$ the aspect ratio, and with it the sound speed, is higher than for $q=3/2$ and the same $h_\textup{ISCO}$.
 Then $t_\textup{wave}$ is shorter and $t_\textup{align}$ is longer (in Eq.~\ref{eq2:talign}, $\mathcal{G}$ and $\Sigma$ do not depend on $c_s$), and every configuration that is valid for $q=3/2$ is valid for $q=1/2$.
+By the same argument, an aspect ratio that increases outwards from the same $h_\textup{ISCO}$, as in simulations of hot flows \citep{White2020}, would extend the valid region further.
 Third, the condition $\alpha\lesssim H/R$ becomes $\alpha\lesssim h_\textup{ISCO}$ at all radii: the whole flow is in the bending-wave regime, or none of it is.
 
-Since the valid region reaches larger radii, we extend the grid of $r_\textup{out}$ to $10^3\,R_g$ with the same logarithmic spacing, and for $r_\textup{out}>200$ we increase the number of radial nodes so that their spacing does not exceed $0.1\,R_g$, as in the fiducial grid.
-With four times as many nodes, $r_\textup{max}$ and $P_\textup{min}$ change by less than $1\%$.
-Figure~\ref{fig:hr_alpha_map_q} shows the $(a,P)$ plane for the nine combinations of Sect.~\ref{appA:scalings}, and Table~\ref{tab:q} lists $r_\textup{max}$ and $P_\textup{min}$.
+Figure~\ref{fig:hr_alpha_map_q} shows the $(a,P)$ plane for the same nine combinations, and Table~\ref{tab:q} compares the largest valid radii and the lower edge for the two profiles.
+Since the valid region reaches larger radii, the grid of $r_\textup{out}$ is here extended to $10^3\,R_g$\footnote{With the same logarithmic spacing and, for $r_\textup{out}>200$, with more radial nodes, so that their spacing does not exceed $0.1\,R_g$, as in the fiducial grid. With four times as many nodes, $r_\textup{max}$ and $P_\textup{min}$ change by less than $1\%$.}.
 
 \begin{figure*}
     \centering
@@ -186,14 +143,16 @@ Figure~\ref{fig:hr_alpha_map_q} shows the $(a,P)$ plane for the nine combination
 \label{tab:q}
 \centering
 \begin{tabular}{rcccccccc}
-\hline\hline
+\toprule
  & \multicolumn{2}{c}{$q=3/2$} & \multicolumn{6}{c}{$q=1/2$} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-9}
  & \multicolumn{2}{c}{$(0.1,\,10^{-2})$} & \multicolumn{2}{c}{$(0.1,\,10^{-2})$} & \multicolumn{2}{c}{$(0.2,\,10^{-2})$} & \multicolumn{2}{c}{$(0.3,\,10^{-1})$} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
 $a$ & $r_\textup{max}$ & $P_\textup{min}$ & $r_\textup{max}$ & $P_\textup{min}$ & $r_\textup{max}$ & $P_\textup{min}$ & $r_\textup{max}$ & $P_\textup{min}$ \\
-\hline
+\midrule
 $-1$    & 45   & 4.9              & $>10^3$ & $<0.012$          & $>10^3$ & $<0.012$  & 711     & 0.022 \\
 $-0.5$  & 45   & 2.7              & $>10^3$ & $<0.007$          & $>10^3$ & $<0.007$  & $>10^3$ & $<0.007$ \\
-$0.1$   & 59   & 0.39             & $>10^3$ & $<0.002$          & $>10^3$ & $<0.002$  & $>10^3$ & $<0.002$ \\
+$0.1$   & 59   & 0.38             & $>10^3$ & $<0.002$          & $>10^3$ & $<0.002$  & $>10^3$ & $<0.002$ \\
 $0.3$   & 31   & 4.5              & $>10^3$ & $<0.006$          & $>10^3$ & $<0.006$  & $>10^3$ & $<0.006$ \\
 $0.5$   & 20   & 19               & 316     & 0.090             & $>10^3$ & $<0.010$  & 215     & 0.19 \\
 $0.7$   & 13   & 66               & 58      & 3.9               & $>10^3$ & $<0.016$  & 49      & 5.4 \\
@@ -201,7 +160,7 @@ $0.9$   & 7.4  & 328              & 17      & 66                & 408     & 0.15
 $0.95$  & 3.9  & $1.24\times10^3$ & 11      & 171               & 110     & 2.2       & 10.5    & 200 \\
 $0.98$  & 2.3  & $3.39\times10^3$ & 7.8     & 408               & 48      & 13        & 7.2     & 467 \\
 $0.998$ & 1.39 & $8.96\times10^3$ & 1.41    & $8.84\times10^3$  & 18      & 94        & 4.1     & $1.56\times10^3$ \\
-\hline
+\bottomrule
 \end{tabular}
 \tablefoot{
 The pairs in the header are $(h_\textup{ISCO},\alpha)$.
@@ -212,87 +171,122 @@ All the limits are set by alignment, except for $a\geq0.95$ with $q=3/2$ and for
 \end{table*}
 
 \paragraph{Alignment.}
-For $q=3/2$ the number of cycles $N_a=g\,\tau_a$ (Eq.~\ref{eq5:Na}) decreases steeply with radius, whereas for $q=1/2$ it flattens: for $a=0.5$ and the fiducial $h_\textup{ISCO}$ and $\alpha$, $N_a=35$, $2.3$, $1.1$ and $0.8$ at $r_\textup{out}=10$, $50$, $200$ and $10^3$, against $13$, $0.11$, $8.5\times10^{-3}$ and $6\times10^{-4}$.
+A flow of constant thickness has a lower aspect ratio the wider it is, and the number of cycles $N_a$ (Eq.~\ref{eq5:Na}) that it completes before aligning decreases steeply with its size; for a constant aspect ratio the decrease is much shallower.
 Two consequences follow.
-The first is that the valid region is much wider.
-For the fiducial $h_\textup{ISCO}$ and $\alpha$, alignment does not limit the flow within $10^3\,R_g$ for all retrograde spins and for $a\leq0.43$; at $a=0.5$, $r_\textup{max}$ increases from 20 to $316\,R_g$ and the valid interval of $P$ from 1.3 to 3.6~dex.
-For higher spins the change is smaller but still large: $r_\textup{max}$ increases by a factor of $2.3$--$4.4$ for $0.7\leq a\leq0.98$, and $P_\textup{min}$ decreases by $0.7$--$1.2$~dex.
-The second is that, where it is large, $r_\textup{max}$ is very sensitive to $h_\textup{ISCO}^2/\alpha$, because $N_a$ crosses unity at a shallow angle.
-A factor of four in $h_\textup{ISCO}^2/\alpha$ moves $r_\textup{max}$ at $a=0.9$ from 17 to $408\,R_g$, and at $a=0.5$ from 316 to beyond the grid.
-For $q=1/2$ alignment is therefore better described as a condition on $h_\textup{ISCO}^2/\alpha$ at each spin than as a limit on the radius: for $h_\textup{ISCO}^2/\alpha\geq9$ all the spins up to $a=0.998$ are valid at $P=1$~Hz\,$M_\odot$, and for $h_\textup{ISCO}^2/\alpha=0.9$--$1$ those with $a\leq0.59$--$0.61$ (against $a\leq0.15$--$0.16$ for $q=3/2$).
+The first is that the valid region is much wider (Table~\ref{tab:q}).
+For the fiducial $h_\textup{ISCO}$ and $\alpha$, alignment no longer limits the flow within the grid around retrograde and slowly spinning BHs; around faster ones the largest valid radius more than doubles, except at the highest spins, where wave propagation is the limit.
+The second is that, where it is large, $r_\textup{max}$ is very sensitive to $h_\textup{ISCO}^2/\alpha$, because $N_a$ crosses unity at a shallow angle (compare the columns of Table~\ref{tab:q} at $a=0.9$): alignment is then better described as a condition on $h_\textup{ISCO}^2/\alpha$ at each spin than as a limit on the radius.
+Close to the ISCO, instead, the two profiles coincide by construction, and also for a constant aspect ratio a flow that precesses for many periods is compact: $N_a\geq10^2$ requires $\bar r\lesssim2.4\,r_\textup{ISCO}$ for $|a|\geq0.3$ (cf.\ Sect.~\ref{sec5:align}).
 
 \paragraph{Wave propagation.}
-For $q=1/2$ the number of wave crossings per period, $g\,\tau_w$, is not monotonic: it has a maximum at $\bar r\simeq1.8$--$2.7\,r_\textup{ISCO}$ and decreases at larger radii, because the crossing time increases more slowly than the precession period.
-Bending waves therefore cross the flow in time at all radii if they do so near the maximum, which requires $h_\textup{ISCO}>0.05$, $0.07$, $0.10$ and $0.19$ for $a=0.9$, $0.95$, $0.98$ and $0.998$.
-For $h_\textup{ISCO}\geq0.2$ wave propagation never limits the valid region.
-For $h_\textup{ISCO}=0.1$ it fails only for $a\geq0.985$, in an interval of radii around the maximum: $2.4\lesssim\bar r\lesssim4.4\,R_g$ for $a=0.985$ and $2.0\lesssim\bar r\lesssim5.3\,R_g$ for $a=0.99$.
-For these two spins the valid radii form two intervals instead of one, so that the description of Sect.~\ref{sec4:rmax} does not apply; for $a\geq0.995$ alignment fails before wave propagation recovers, and the flow is limited to $\bar r<1.1$--$1.2\,r_\textup{ISCO}$ as for $q=3/2$.
-For $h_\textup{ISCO}=0.03$ the same happens from $a\simeq0.8$--$0.85$ upwards (dark grey and white regions in the left column of Fig.~\ref{fig:hr_alpha_map_q}).
+For $q=1/2$ the crossing time in units of the period, $g\,\tau_w$, is not monotonic: it has a maximum within $3\,r_\textup{ISCO}$ and decreases at larger radii, because the crossing time increases more slowly than the precession period.
+If bending waves cross the flow in time near the maximum, they do so at all radii.
+This is the case at every spin for $h_\textup{ISCO}\geq0.2$, and at all but the highest spins for the fiducial thickness.
+Otherwise the condition fails in an interval of radii around the maximum, and a wider flow can be valid again if it has not aligned: the valid radii then form two intervals instead of one (e.g.\ upper left panel of Fig.~\ref{fig:hr_alpha_map_q}), and the description of Sect.~\ref{sec4:rmax} does not apply.
 
-\paragraph{Rapidly spinning holes at low $P$.}
+\paragraph{Rapidly spinning BHs at low $P$.}
 The region most affected is that of high spin and low $P$, which is the one occupied by the XRBs with a reflection spin $a>0.9$ and a type-C QPO (Sect.~\ref{sec5:caveats}).
-At fixed $a$ and $P$ the precession radius does not depend on the disc parameters, and by Eq.~\eqref{eqA:scal} the conditions of Eq.~\eqref{eq2:Ncond} are equivalent to
+At fixed $a$ and $P$ the precession radius does not depend on the disc parameters, and by Eq.~\eqref{eqA:scal} the conditions of Eq.~\eqref{eq2:Ncond} become a lower limit on the thickness and an upper limit on the viscosity,
 \begin{equation}
     \label{eqA:bounds}
     h_\textup{ISCO}>0.1\,N_w^\textup{fid},
     \qquad
     \alpha<0.01\left(\frac{h_\textup{ISCO}}{0.1}\right)^{2}N_a^\textup{fid},
 \end{equation}
-where $N_w^\textup{fid}$ and $N_a^\textup{fid}$ are the values of $g\,\tau_w$ and $g\,\tau_a$ at $\bar r(a,P)$ for $h_\textup{ISCO}=0.1$ and $\alpha=0.01$.
-Table~\ref{tab:xrb} lists the two limits for the two profiles.
-For $q=3/2$ a hole with $a=0.9$ is valid at $P=100$~Hz\,$M_\odot$ for $h_\textup{ISCO}=0.2$--$0.3$ and $\alpha\lesssim0.006$--$0.014$, but at $P=10$~Hz\,$M_\odot$ it requires $\alpha\lesssim10^{-3}$, and at $P=1$~Hz\,$M_\odot$ it requires $h_\textup{ISCO}\simeq0.5$; for $a=0.998$ it would require $h_\textup{ISCO}\gtrsim0.5$--$1.7$, which is not a disc.
-For $q=1/2$ wave propagation is satisfied for $h_\textup{ISCO}>0.06$ in all cases, and for $h_\textup{ISCO}=0.2$ alignment is satisfied for $\alpha\lesssim0.01$--$0.05$ at $a=0.9$ and $\alpha\lesssim0.005$--$0.01$ at $a=0.998$.
-A viscosity $\alpha=0.1$ is instead excluded at these spins for $P\leq10$~Hz\,$M_\odot$ even for $h_\textup{ISCO}=0.3$, and is allowed at $P=100$~Hz\,$M_\odot$ only for $a\lesssim0.9$.
+where $N_w^\textup{fid}$ and $N_a^\textup{fid}$ are the values of $g\,\tau_w$ and $g\,\tau_a$ at $\bar r(a,P)$ for $h_\textup{ISCO}=0.1$ and $\alpha=0.01$ (Table~\ref{tab:xrb}).
+With a constant thickness only the fastest of these QPOs are within reach: the slower ones need a flow so wide that its outer part is thin even if it is very thick at the ISCO.
+With a constant aspect ratio wave propagation is not a constraint, and alignment only requires a low viscosity, of the order of $10^{-2}$.
 
 \begin{table}
-\caption{Limits on $h_\textup{ISCO}$ and $\alpha$ for rapidly spinning holes at the values of $P$ of type-C QPOs.}
+\caption{Limits on $h_\textup{ISCO}$ and $\alpha$ for rapidly spinning BHs at the values of $P$ of type-C QPOs.}
 \label{tab:xrb}
 \centering
 \begin{tabular}{rrrccccc}
-\hline\hline
+\toprule
  & & & \multicolumn{2}{c}{$q=3/2$} & \multicolumn{3}{c}{$q=1/2$} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-8}
 $a$ & $P$ & $\bar r$ & $h_\textup{min}$ & $\alpha_\textup{max}$ & $h_\textup{min}$ & \multicolumn{2}{c}{$\alpha_\textup{max}$} \\
  & & & & $(0.3)$ & & $(0.2)$ & $(0.3)$ \\
-\hline
-$0.9$   & 1   & 151 & 0.48 & --                  & 0.012 & 0.012  & 0.028 \\
-        & 10  & 46  & 0.25 & $1.1\times10^{-3}$  & 0.021 & 0.019  & 0.043 \\
-        & 100 & 14  & 0.13 & $1.4\times10^{-2}$  & 0.036 & 0.051  & 0.12 \\
-$0.95$  & 1   & 165 & 0.71 & --                  & 0.014 & 0.0090 & 0.020 \\
-        & 10  & 50  & 0.37 & --                  & 0.024 & 0.013  & 0.030 \\
-        & 100 & 15  & 0.20 & $5.7\times10^{-3}$  & 0.043 & 0.029  & 0.066 \\
-$0.998$ & 1   & 195 & 1.7  & --                  & 0.018 & 0.0048 & 0.011 \\
-        & 10  & 59  & 0.86 & --                  & 0.031 & 0.0062 & 0.014 \\
-        & 100 & 18  & 0.46 & --                  & 0.057 & 0.010  & 0.023 \\
-\hline
+\midrule
+$0.9$   & 1   & 151 & 0.48 & --   & 0.012 & 1.2  & 2.8 \\
+        & 10  & 46  & 0.25 & 0.11 & 0.021 & 1.9  & 4.3 \\
+        & 100 & 14  & 0.13 & 1.4  & 0.036 & 5.1  & 12 \\
+$0.95$  & 1   & 165 & 0.71 & --   & 0.014 & 0.90 & 2.0 \\
+        & 10  & 50  & 0.37 & --   & 0.024 & 1.3  & 3.0 \\
+        & 100 & 15  & 0.20 & 0.57 & 0.043 & 2.9  & 6.6 \\
+$0.998$ & 1   & 195 & 1.7  & --   & 0.018 & 0.48 & 1.1 \\
+        & 10  & 59  & 0.86 & --   & 0.031 & 0.62 & 1.4 \\
+        & 100 & 18  & 0.46 & --   & 0.057 & 1.0  & 2.3 \\
+\bottomrule
 \end{tabular}
 \tablefoot{
 $P$ in Hz\,$M_\odot$ ($P=1$, 10 and 100 correspond to 0.1, 1 and 10~Hz for $M=10\,M_\odot$); $\bar r$ in $R_g$, independent of $q$.
 $h_\textup{min}$: smallest $h_\textup{ISCO}$ for which bending waves cross the flow within one period.
-$\alpha_\textup{max}$: largest $\alpha$ for which the flow does not align within one period, for the value of $h_\textup{ISCO}$ in parentheses (Eq.~\ref{eqA:bounds}); a dash means that this value is below $h_\textup{min}$.
+$\alpha_\textup{max}$: largest $\alpha$, in units of $10^{-2}$, for which the flow does not align within one period, for the value of $h_\textup{ISCO}$ in parentheses (Eq.~\ref{eqA:bounds}); a dash means that this value is below $h_\textup{min}$.
 }
 \end{table}
 
-\paragraph{Individual sources.}
-The lower bounds on $|a|$ and the upper bounds on the mass do not change.
-For the ten sources of Sect.~\ref{sec3:highP} the changes are small, because their flows are compact: for the fiducial $h_\textup{ISCO}$ and $\alpha$ the largest valid spin increases from $0.95$--$0.96$ to $0.99$ for Mrk~766, MS~2254.9-3712 and ESO~113-G010, and the largest precession radius by up to $\simeq20\%$, to at most $13\,R_g$.
-A fast prograde spin and a compact flow are still required.
-The joint solution of 1ES~1927+654 widens to $0.85\lesssim a\lesssim0.985$ and $M\lesssim2.4\times10^6\,M_\odot$, and to $a\leq0.998$ and $M\lesssim4.1\times10^6\,M_\odot$ for $h_\textup{ISCO}=0.2$.
-The five sources of Sect.~\ref{sec3:lowP} change more.
-The largest valid prograde spin increases from $0.84$ to $0.96$ for J1257, from $0.89$ to $0.96$ for Mrk~142 and from $0.78$ to $0.93$ for the lower-frequency QPO of J1347.
-For J1231 it increases from $0.38$ to $0.75$, with precession radii up to $71\,R_g$, and for NGC~4945 from $0.21$ to $0.66$, with all the retrograde spins valid and precession radii up to $234\,R_g$; for $h_\textup{ISCO}=0.2$ and $\alpha=0.01$ both sources are valid up to $a\simeq0.95$--$0.97$.
-The conclusion that these two sources require a slowly spinning hole (Sect.~\ref{sec3:lowP}) is therefore specific to a flow of constant thickness.
-
 %--------------------------------------------------------------------------
-\subsection{Summary}
-\label{appA:summary}
+\subsection{Individual sources}
+\label{appA:sources}
+% Table tab:srcpar from pif_tables_disc.py.
 
-The constraints that follow from the precession frequency alone, i.e.\ the upper edge of the valid region, the minimum spins and the maximum masses, do not depend on $h_\textup{ISCO}$, $\alpha$ and $q$.
-The disc parameters set how far from the ISCO a valid flow can extend, hence the lowest valid $P$ at each spin: alignment through $h_\textup{ISCO}^{2}/\alpha$ at all spins, wave propagation through $h_\textup{ISCO}$ for rapidly spinning prograde holes.
-Thin or viscous flows are valid only as narrow rings close to the ISCO, in an interval of $P$ of a few tenths of a dex below $g_\textup{max}(a)$; thick flows of low viscosity are valid over two to three decades in $P$.
-The thickness profile has the largest effect.
-If the aspect ratio is constant instead of decreasing outwards, the lower edge moves down by $0.7$--$1.2$~dex for $0.7\leq a\leq0.98$ and by more than two decades for $a\leq0.5$, wave propagation is no longer a constraint for $h_\textup{ISCO}\geq0.2$, and rapidly spinning holes are valid at the values of $P$ of type-C QPOs for $h_\textup{ISCO}=0.2$--$0.3$ and $\alpha\lesssim0.005$--$0.03$, depending on the spin.
-The lower edge of the valid region, and the upper bounds on the spin that follow from it, are thus the results that depend most on the assumed structure of the flow.
+Each source selects an interval of $P$ in Figs.~\ref{fig:hr_alpha_map} and \ref{fig:hr_alpha_map_q}.
+The minimum spins and the maximum masses of Table~\ref{tab:constraints} are the same for all the disc parameters, since they follow from $g_\textup{max}$ (Sect.~\ref{sec4:gmax}), and so is the need for a prograde spin in the ten sources of Sect.~\ref{sec3:highP}.
+% Numerical note: for h_ISCO = 0.03 the valid interval at a ~ 0.998 is narrower than the
+% r_out grid spacing (2.3%), so the grid loses the last ~0.1 dex below the mass limit
+% (e.g. the valid fraction of the mass range of RE J1034+396 drops from 0.91 to 0.85).
+% The continuous limit is unchanged.
+What changes is the largest valid spin and the size of the flow (Table~\ref{tab:srcpar}).
 
-With respect to the question of Sect.~\ref{sec:intro}, a difference in the disc parameters between XRBs and AGNs does not move the upper edge, and so it cannot make accessible to one class values of $P$ that are forbidden to the other.
-It changes instead the extent of the valid region below the edge, i.e.\ the range of spins compatible with a given $P$ and the range of $P$ compatible with a given spin.
-If the inner flows of AGNs were thinner or more viscous than those of XRBs, or if their thickness were constant while the aspect ratio of the flows of XRBs is, at a given spin a QPO could appear only in a narrow interval of $P$ just below $g_\textup{max}(a)$, and only for a flow confined to the immediate vicinity of the ISCO.
+\begin{table*}
+\caption{Largest valid prograde spin and largest valid precession radius of the sources for different disc parameters.}
+\label{tab:srcpar}
+\centering
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{largest prograde spin} & \multicolumn{4}{c}{largest $\bar r$ [$R_g$]} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+ & \multicolumn{2}{c}{$q=3/2$} & \multicolumn{2}{c}{$q=1/2$} & \multicolumn{2}{c}{$q=3/2$} & \multicolumn{2}{c}{$q=1/2$} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+Source & fiducial & all & $(0.1,\,10^{-2})$ & $(0.2,\,10^{-2})$ & fiducial & all & $(0.1,\,10^{-2})$ & $(0.2,\,10^{-2})$ \\
+\midrule
+MS 2254.9-3712   & 0.96 & 0.89--0.998 & 0.99 & 0.998 & 5.4 & 4.4--6.6 & 6.3 & 6.8 \\
+Mrk 766          & 0.95 & 0.85--0.998 & 0.99 & 0.998 & 8.9 & 6.3--12  & 11  & 12  \\
+ESO 113-G010 (a) & 0.95 & 0.86--0.998 & 0.99 & 0.998 & 6.0 & 4.7--7.3 & 6.9 & 7.5 \\
+ESO 113-G010 (b) & 0.93 & 0.80--0.99  & 0.99 & 0.998 & 7.8 & 5.7--9.8 & 9.1 & 10  \\
+1ES 1927+654 (b) & 0.98 & 0.97--0.998 & 0.99 & 0.998 & 5.6 & 4.5--6.8 & 6.4 & 6.9 \\
+1ES 1927+654 (both) & 0.96 & 0.94--0.998 & 0.98 & 0.998 & 5.6 & 5.0--6.8 & 6.3 & 6.9 \\
+NGC 5506         & 0.99 & 0.98--0.998 & 0.99 & 0.998 & 8.2 & 5.9--10  & 9.6 & 11  \\
+\midrule
+J1347 (a)        & 0.90 & 0.68--0.99  & 0.97 & 0.998 & 13  & 11--19   & 16  & 20  \\
+J1347 (b)        & 0.78 & 0.46--0.98  & 0.93 & 0.998 & 19  & 15--31   & 26  & 34  \\
+J1257            & 0.84 & 0.57--0.99  & 0.96 & 0.998 & 17  & 15--27   & 23  & 30  \\
+Mrk 142          & 0.89 & 0.65--0.99  & 0.96 & 0.998 & 15  & 15--24   & 21  & 26  \\
+J1231            & 0.38 & 0.11--0.89  & 0.75 & 0.97  & 46  & 16--80   & 71  & 104 \\
+NGC 4945         & 0.21 & 0.04--0.74  & 0.66 & 0.95  & 74  & 25--234  & 234 & 356 \\
+\bottomrule
+\end{tabular}
+\tablefoot{
+Fiducial: $(h_\textup{ISCO},\alpha)=(0.1,10^{-2})$, as in Table~\ref{tab:constraints}.
+All: lowest and highest value over the nine combinations of Fig.~\ref{fig:hr_alpha_map}.
+The pairs in the header are $(h_\textup{ISCO},\alpha)$.
+Top: sources of Sect.~\ref{sec3:highP}; for those not listed, spins up to 0.998 are valid in all the cases considered here.
+For 1ES~1927+654 (both), the two frequencies are valid for the same mass and spin (Sect.~\ref{sec4:pairs}): there is no solution for $h_\textup{ISCO}=0.03$, and the largest mass is $1.7$, $1.4$--$4.2$, $2.4$ and $4.2\times10^6\,M_\odot$ in the four cases.
+Bottom: sources of Sect.~\ref{sec3:lowP}.
+Here the grid of $r_\textup{out}$ extends to $10^3\,R_g$ for both profiles.
+}
+\end{table*}
+
+For the ten sources of Sect.~\ref{sec3:highP} the change is small.
+Their flows are always compact, for a reason that does not involve the disc parameters: at fixed $P$ the precession radius increases with the spin (Sect.~\ref{sec3:grids}), and even around a nearly extremal BH it does not exceed $\simeq16\,R_g$ at the lowest $P$ of these sources.
+A fast prograde spin and a compact flow are thus required in all cases.
+
+For the five sources of Sect.~\ref{sec3:lowP} the change is larger.
+J1347, J1257 and Mrk~142 remain weakly constrained, with the same retrograde solutions.
+J1231 and NGC~4945, which have the lowest $P$, are the most sensitive.
+They require a slowly spinning BH in the fiducial case (where J1231 also admits all the retrograde spins) and for thinner or more viscous flows; for thicker or less viscous ones, or for a constant aspect ratio with the same $h_\textup{ISCO}$ and $\alpha$, faster prograde spins and all the retrograde ones are also valid.
+
+The joint solution of 1ES~1927+654 (Sect.~\ref{sec4:pairs}) is the constraint that depends most on the thickness, because at the common spin the valid interval of $P$ must be wide enough to contain both frequencies.
+In the thinnest flows it never is, whatever the viscosity and the profile: in the model, the observed drift excludes a thin flow.
+In thicker flows, or for a constant aspect ratio, the solution extends to higher spins and masses than in the fiducial case (Table~\ref{tab:srcpar}).

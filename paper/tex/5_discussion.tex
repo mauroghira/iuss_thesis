@@ -1,74 +1,31 @@
 %==========================================================================
-\section{Discussion and conclusions}
+\section{Discussion}
 \label{sec:discussion}
 %==========================================================================
 
-We now return to the question of Sect.~\ref{sec:intro}.
-Within the model, an XRB and an AGN with the same $P=m\,\nu_0$ and the same disc parameters are equivalent, so the rarity of QPOs in AGNs must come from one or a combination of the three explanations listed there.
-We examine them in turn (Sects.~\ref{sec5:space}--\ref{sec5:detect}), discuss the limits of the analysis (Sect.~\ref{sec5:caveats}), and summarise our conclusions (Sect.~\ref{sec5:conclusions}).
+The constraints of Sects.~\ref{sec:results} and \ref{sec:general} are conditional on the QPOs being produced by a precessing flow.
+In this section we first examine what this implies for the detected sources: what keeps the flow misaligned (Sect.~\ref{sec5:align}), and whether the required spins agree with independent measurements (Sect.~\ref{sec5:spin}).
+We then comment on the rarity of QPOs in the population of AGNs at large (Sect.~\ref{sec5:rarity}), and discuss the limits of the analysis (Sect.~\ref{sec5:caveats}).
 
 %--------------------------------------------------------------------------
-\subsection{Restricted parameter space}
-\label{sec5:space}
-
-The valid region of the $(M,\nu_0)$ plane is a diagonal band with a single sharp edge, $P<g_\textup{max}(a)\leq1.62\times10^4$~Hz\,$M_\odot$ (Eq.~\ref{eq4:numax}).
-Below this edge every value of $P$ is valid for some spin (Sect.~\ref{sec4:rmax}).
-The edge only forbids periods shorter than 62~s, 1.7~h and 17~h for $M=10^6$, $10^8$ and $10^9\,M_\odot$ (2.5~h, 10.5~d and 105~d for retrograde flows), and no AGN is excluded by it: all fifteen sources of Table~\ref{tab:catalog} admit valid configurations within their published mass ranges (Sect.~\ref{sec3:grids}).
-Moreover, the band is the same for the two classes.
-The interval of type-C QPOs, $P\simeq1$-$300$~Hz\,$M_\odot$, is valid for AGNs exactly as it is for XRBs, and it is where the valid set of spins is the widest (Sect.~\ref{sec4:AP}).
-A restricted parameter space therefore cannot, by itself, make QPOs rarer in AGNs than in XRBs.
-
-It could contribute in two indirect ways.
-The first is the spin.
-No value of $P$ is valid for all spins: at fixed $P$ the valid prograde spins cover an interval $\Delta a\simeq0.4$-$0.5$ for $P\simeq10$-$100$~Hz\,$M_\odot$, which narrows to $\Delta a\simeq0.05$ at $P=10^{3.5}$~Hz\,$M_\odot$ (Table~\ref{tab:AP}).
-Conversely, a black hole of given spin can host a valid flow only for $P_\textup{min}(a)<P<g_\textup{max}(a)$ (Eq.~\ref{eq4:window}), an interval of 0.9--1.6~dex for $0.3\leq|a|\leq0.9$ and of at most 0.5~dex for $a\geq0.95$ (Table~\ref{tab:window}).
-If the two classes had different spin distributions, they would populate different intervals of $P$.
-The available measurements, however, do not indicate such a difference.
-X-ray reflection gives $a>0.9$ for most of the AGNs with $M<3\times10^7\,M_\odot$ in which the spin has been measured, and the BH XRBs are also dominated by rapidly spinning objects \citep{Reynolds2021}.
-The AGN sample is moreover biased towards high spins, because it is selected in X-ray flux and the radiative efficiency increases with the spin \citep{Reynolds2021}, so the AGN population could actually be richer in slowly rotating objects, which would admit a wider range for $P$.
-The same bias is less relevant for the XRB measurements.
-Six sources of Table~\ref{tab:catalog} have a reflection spin in the compilation of \citet{Reynolds2021}: $a>0.92$ for Mrk~766, $a>0.97$ for NGC~1365, $a>0.94$ for 1H~0707-495, $a=0.91^{+0.06}_{-0.07}$ for MCG-06-30-15, $a=0.93\pm0.04$ for NGC~5506 and $a>0.9$ for NGC~4151.
-All six belong to the group that requires a fast prograde spin (Sect.~\ref{sec3:highP}), and for each of them the measured spin lies within the valid interval of the model for part of the published mass range, with $\bar r\lesssim8\,R_g$.
-The agreement constrains the mass: for the fiducial parameters, $a>0.92$ is valid for Mrk~766 only for $M\gtrsim3.3\times10^6\,M_\odot$, and $a>0.97$ for NGC~1365 only for $M\gtrsim1.1\times10^7\,M_\odot$.
-
-The second is the structure of the flow.
-The upper edge does not depend on $h_\textup{ISCO}$ and $\alpha$, but the extent of the valid region below it does (Appendix~\ref{app:params}): for $h_\textup{ISCO}^2/\alpha=9\times10^{-3}$ the valid interval at $a=0.5$ shrinks from 1.3 to 0.4~dex, and the flow must be a ring within $2\,r_\textup{ISCO}$.
-If the inner flows of AGNs were thinner or more viscous than those of XRBs, a QPO would require a mass and a spin tuned to each other within a factor of two to three.
-This cannot be assessed at present, since the parameters of the inner flows are not constrained by observations in either class.
-
-The radial profile of the thickness has a larger effect than its normalisation.
-The fiducial profile, $q=3/2$ in Eq.~\eqref{eq2:HR}, is that of a radiation-pressure dominated disc, whose thickness does not depend on radius \citep{accretion}; in App.~\ref{app:params} we analyse also the case $q=1/2$, which gives a constant aspect ratio.
-For $q=1/2$ and the same $h_\textup{ISCO}$ and $\alpha$, the valid interval at $a=0.5$ widens from 1.3 to 3.6~dex, with flows of up to $\simeq320\,R_g$, and at $P=1$~Hz\,$M_\odot$ the largest valid spin increases from $0.16$ to $0.61$.
-The two profiles belong to different accretion states, not to different masses.
-If the inner flows of the AGNs of Table~\ref{tab:catalog}, most of which are narrow-line Seyfert~1 galaxies accreting at a high fraction of the Eddington rate \citep[e.g.]{DoneJin2016, Jin2020}, were radiation-pressure dominated, and those of XRBs in the hard state were hot flows of constant aspect ratio, then for the same $h_\textup{ISCO}$ and $\alpha$ an AGN could host a QPO only within 0.9~dex of $g_\textup{max}(a)$ for $a=0.9$ and 1.3~dex for $a=0.5$, with a compact flow, whereas an XRB could host it over 1.6 and 3.6~dex for the same spins.
-A restricted parameter space would then contribute to the rarity of QPOs in AGNs, through the accretion state and not through the mass.
-The model allows this possibility but does not establish it, because the thickness profile of the inner flow is not known in either class.
-
-
-%--------------------------------------------------------------------------
-\subsection{Alignment}
+\subsection{Alignment and supply of misaligned gas}
 \label{sec5:align}
 
-Condition (ii) of Sect.~\ref{sec2:timescales} requires that the flow survives for one precession period.
-The number of periods for which a flow precesses once the supply of misaligned gas stops is, by Eq.~\eqref{eq2:scalings},
+Left to itself, a misaligned flow settles into the equatorial plane of the BH and stops precessing.
+Condition (ii) of Sect.~\ref{sec:cond} requires only that this takes longer than one period.
+The number of periods that the flow completes before aligning is, by Eq.~\eqref{eq2:scalings},
 \begin{equation}
     \label{eq5:Na}
     N_a\doteq\nu_0\,t_\textup{align}=\frac{g}{m}\,m\,\tau_a=g(a,\bar r)\,\tau_a(a,\bar r),
 \end{equation}
 which does not depend on the mass: a freely precessing flow completes the same number of cycles around an XRB and around an AGN.
-Condition (ii) is $N_a>1$.
-At fixed spin, $N_a$ decreases monotonically from infinity at the ISCO to one at $r_\textup{max}$ (where alignment sets $r_\textup{max}$; Sect.~\ref{sec4:rmax}).
-Figure~\ref{fig:Na} shows the precession radii, and the corresponding distance of $P$ from the upper edge, as function of $N_a$; $N_a=1$ is the limit $r_\textup{max}$ of Table~\ref{tab:window}.
-Requiring two cycles instead of one, as in \citet{Motta2017}, reduces the largest valid radius by about 20\% and raises $P_\textup{min}$ by 0.15--0.25~dex for $0.3\leq|a|\leq0.9$, where alignment sets $r_\textup{max}$.
-For the same spins, $N_a\geq5$ requires $\bar r\lesssim2.2$-$4.0\,r_\textup{ISCO}$ and $N_a\geq10^2$ requires $\bar r\lesssim1.4$-$2.0\,r_\textup{ISCO}$, i.e.\ $P$ within 0.3--0.6~dex of $g_\textup{max}(a)$.
-The flow thus aligns within ten periods in the lower 40--45\% of the valid interval of $\log P$, and within $10^2$ periods in the lower two thirds.
-For a flow of constant aspect ratio ($q=1/2$; Appendix~\ref{appA:q}) with the same $h_\textup{ISCO}$ and $\alpha$ the radii are larger, but the conclusion is the same: for the same spins, $N_a\geq10^2$ requires $\bar r\lesssim1.5$-$2.4\,r_\textup{ISCO}$ and $N_a\geq10$ requires $\bar r\lesssim2.3$-$7.4\,r_\textup{ISCO}$.
+At fixed spin, $N_a$ decreases monotonically with the size of the flow, from infinity at the ISCO to one at $r_\textup{max}$, where alignment sets $r_\textup{max}$ (Sect.~\ref{sec4:rmax}).
 
 \begin{figure}
     \centering
     \includegraphics[width=\hsize]{pif_Na.pdf}
     \caption{
-    $r̄/r_\textup{ISCO}$ (top) and $\log{g_\textup{max}(a)/P}$ (bottom) as functions of $N_a$ for selected spins; open circles mark curves whose upper edge $r_\textup{max}$ is set by wave propagation, where $N_a(r_\textup{max}) > 1$.
+    $\bar r/r_\textup{ISCO}$ (top) and $\log\left[g_\textup{max}(a)/P\right]$ (bottom) as functions of $N_a$ for selected spins; open circles mark curves whose upper edge $r_\textup{max}$ is set by wave propagation, where $N_a(r_\textup{max}) > 1$.
     }
     \label{fig:Na}
 \end{figure}
@@ -102,105 +59,146 @@ By Eq.~\eqref{eqA:scal}, $N_a\propto h_\textup{ISCO}^2/\alpha$ at fixed $(a,\bar
 \end{table}
 \fi
 
-In physical units $t_\textup{align}=N_a/\nu_0$,
-for the sources with $\nu_0\simeq1$-$3\times10^{-4}$~Hz, $N_a=10$ and $10^2$ correspond to about 10--30~h and 4--12~d.
-The alignment time is therefore shorter, by many orders of magnitude, than any timescale of the fuelling of an AGN, and the fraction of time during which a QPO excited by an isolated episode is visible is negligible.
-As an illustration, for episodes at the rate of optically selected tidal disruption events, $\Gamma\simeq3\times10^{-5}$~yr$^{-1}$ per galaxy \citep{Yao2023}, and $\nu_0=2.8\times10^{-4}$~Hz, Eq.~\eqref{eq2:duty} gives $f_\textup{QPO}\simeq3\times10^{-9}\,N_a$, i.e.\ less than $10^{-6}$ for $N_a\leq10^2$.
+\paragraph{Alignment is fast.}
+Figure~\ref{fig:Na} shows that most of the valid flows align quickly.
+For $0.3\leq|a|\leq0.9$, alignment takes less than $10^2$ periods in the lower two thirds of the valid interval of $\log P$; only flows with $\bar r\lesssim1.4$--$2.0\,r_\textup{ISCO}$ last longer, and only rings within $\simeq10\%$ of the ISCO last for $10^5$ periods.
+For the sources with $\nu_0\simeq1$--$3\times10^{-4}$~Hz, $10^2$ periods are 4--12~d, many orders of magnitude less than any timescale of the fuelling of an AGN.
+The conclusion is the same for a flow of constant aspect ratio (Appendix~\ref{appA:q}).
 
-The observations exclude a free decay more directly.
-The QPO of RE~J1034+396 is recurrent: it was detected in 2007 and in 2018, and in six of the eight observations in between that are suitable for the analysis, while it was absent in 2009 and in one of the three observations of 2011 \citep{Alston2014,Jin2020}.
-The interval of 11~yr corresponds to $\simeq10^5$ periods.
-A single freely precessing flow would need $N_a\gtrsim10^5$, hence, for the spins allowed for this source ($a\geq0.29$; Sect.~\ref{sec3:highP}), $\bar r\lesssim1.03$-$1.12\,r_\textup{ISCO}$ and a value of $P$ within 0.02-0.09~dex of $g_\textup{max}(a)$; moreover, a free decay would not explain the disappearance and return of the signal.
-In addition, the period in 2018 is $7\%$ shorter than in 2007 \citep{Jin2020}, which in the model is a change of $\bar r$, not a decay.
-The QPO of 1ES~1927+654 has been present for more than two years, $\gtrsim6\times10^4$ cycles, while its precession radius contracted by a factor of $\simeq1.8$ (Sect.~\ref{sec3:pairs}).
-If the model applies, in both sources the tilt of the flow is maintained or repeatedly restored, and $t_\textup{align}$ is not the time for which the QPO is visible but the time for which it survives the end of the supply.
+\paragraph{The detected QPOs last longer.}
+The QPOs that have been followed for years do not decay in this way.
+That of RE~J1034+396 was detected in six of the eight observations between 2007 and 2018 that are suitable for the analysis \citep{Alston2014,Jin2020}, an interval of $\simeq10^5$ periods; it was absent in 2009 and in one of the observations of 2011, and its period was $7\%$ shorter in 2018 than in 2007.
+That of 1ES~1927+654 has been observed since 2022 \citep{Masterson2025,Masterson2026}, for more than $10^5$ periods, while its precession radius contracted (Sect.~\ref{sec4:pairs}).
+Each of the two QPOs of 1H~0707-495 was found in two observations, separated by nine months and by more than two years \citep{Zhang2018a}.
+A freely precessing flow could last that long only as a narrow ring at the ISCO, and it would explain neither the disappearance and return of the signals nor the changes of their periods.
+If the model applies, in these sources the tilt of the flow is therefore maintained, or repeatedly restored, by a supply of misaligned gas, and $t_\textup{align}$ is not the time for which the QPO is visible but the time for which it survives the end of the supply.
 
-The same holds for XRBs, and this is the central point of the comparison.
-Since $N_a$ does not depend on the mass, a type-C QPO at 1~Hz with $N_a=10$-$10^3$ would decay in 10--$10^3$~s, whereas type-C QPOs are observed throughout hard and intermediate states that last weeks to months \citep{ingram}.
-In both classes the QPO is thus seen for a time much longer than $t_\textup{align}$, and a visible QPO requires that misaligned gas be supplied for as long as it is observed.
-If each episode maintains the tilt for a time $t_\textup{sup}$, after which the flow precesses freely, a QPO is visible at a given time if and only if the last episode started less than $t_\textup{sup}+t_\textup{align}$ earlier, and the derivation of Eq.~\eqref{eq2:duty} gives
+In most of the other sources the signal was seen for $\lesssim10^2$ periods, which a free decay could cover, but the chance of observing one would be small.
+To estimate it, suppose that misaligned gas is supplied in episodes that occur as a stationary Poisson process of rate $\Gamma$, and that each of them maintains the tilt for a time $t_\textup{sup}$, after which the flow precesses freely.
+If conditions (i) and (ii) hold, a QPO is visible at a given time if and only if at least one episode started within the preceding interval of length $t_\textup{sup}+t_\textup{align}$, whether or not the episodes overlap.
+The probability that no event of the process falls within an interval of length $\tau$ is $e^{-\Gamma\tau}$, so that a QPO is visible for a fraction of the time
 \begin{equation}
     \label{eq5:duty}
-    f_\textup{QPO}=1-e^{-\Gamma\,(t_\textup{sup}+t_\textup{align})}\simeq\Gamma\,t_\textup{sup}\qquad(t_\textup{align}\ll t_\textup{sup}\ll\Gamma^{-1}).
+    f_\textup{QPO}=1-e^{-\Gamma\,(t_\textup{sup}+t_\textup{align})} .
 \end{equation}
-The duty cycle is then set by the supply, not by the alignment of the inner flow, and the difference between the two classes lies in $\Gamma\,t_\textup{sup}$, a quantity that the scaling with mass does not constrain.
+Without a sustained supply, $t_\textup{sup}\ll t_\textup{align}$, episodes as rare as tidal disruption events, $\Gamma\simeq3\times10^{-5}$~yr$^{-1}$ per galaxy \citep{Yao2023}, would make a QPO with a period of 1~h visible for a fraction $\simeq3\times10^{-9}\,N_a$ of the time; for $f_\textup{QPO}=0.1$ and $N_a=10^2$ an episode every 40~d would be needed.
+The detections thus point to a supply that is sustained, $t_\textup{sup}\gg t_\textup{align}$, or renewed every few weeks.
+In the first case, if the episodes are rare ($\Gamma\,t_\textup{sup}\ll1$), Eq.~\eqref{eq5:duty} reduces to $f_\textup{QPO}\simeq\Gamma\,t_\textup{sup}$: the duty cycle is set by the supply, not by the alignment of the inner flow.
 
-In an XRB the outer disc lies in the orbital plane, with which the spin of the hole need not be aligned if the hole received a kick at formation \citep{Martin2008,King2005}.
-The time needed by the disc torques to align the spin with the orbit is at least a substantial fraction of the lifetime of the system, so that black holes in binaries are expected to be routinely misaligned, in contrast to AGNs \citep{Maccarone2002,Martin2008}.
-The reservoir of misaligned gas is permanent on all observable timescales, $\Gamma\,t_\textup{sup}\gtrsim1$.
+\paragraph{Origin of the misaligned gas.}
+The same holds for XRBs, and this is the central point of the comparison.
+A type-C QPO at 1~Hz with $N_a=10$--$10^3$ would decay in 10--$10^3$~s, whereas type-C QPOs are observed throughout hard and intermediate states that last weeks to months \citep{ingram}.
+In both classes a visible QPO therefore means that the inner flow is being fed with misaligned gas.
+What differs is where this gas comes from.
+
+In an XRB the outer disc lies in the orbital plane, with which the spin of the BH need not be aligned if the BH received a kick at formation \citep{Martin2008,King2005}.
+The time needed by the disc torques to align the spin with the orbit is at least a substantial fraction of the lifetime of the system \citep{Maccarone2002,Martin2008}, so that the reservoir of misaligned gas is permanent on all observable timescales.
+
 In an AGN there is no such reservoir.
-Each accretion event is expected to be initially misaligned with the spin \citep{King2005}, but the hole and the disc then align on a time
+Each accretion event is expected to be initially misaligned with the spin \citep{King2005,KingPringle2006}, but the BH and the disc then align on a time \citep{NatarajanPringle1998}
 \begin{equation}
     \label{eq5:tNP}
-    t_\textup{al}\simeq6\times10^5~\textup{yr}
+    t_\textup{al}\simeq6\times10^5\,a^{11/16}\left(\frac{L}{0.1\,L_\textup{Edd}}\right)^{-7/8}\,\textup{yr}
 \end{equation}
-for $M=10^8\,M_\odot$, a luminosity of one tenth of the Eddington value and $\alpha=0.03$, with a negligible dependence on the mass, $t_\textup{al}\propto M^{-1/16}$ \citep{NatarajanPringle1998}; this is much shorter than the accretion time, $M/\dot M\simeq4.5\times10^8$~yr at the same luminosity for a radiative efficiency of 0.1.
-A misaligned supply is then expected only for a time $t_\textup{sup}\sim t_\textup{al}$ at the beginning of each accretion event, or after a rearrangement of the inner disc such as that of 1ES~1927+654 \citep{Masterson2025}.
-A misaligned outer disc is moreover necessary but not sufficient: where the disc is thin and viscous, $\alpha>H/R$, the warp diffuses and the inner disc is forced into the equatorial plane of the hole \citep{BPC,King2005}, so that the tilt reaches the inner flow only if the latter is geometrically thick, in AGNs as in XRBs.
-We regard an intermittent supply as the most likely origin of an intrinsic rarity, but the model does not predict $\Gamma$ or $t_\textup{sup}$: it shows that the alignment of the inner flow is too fast to matter by itself, in both classes, and that the question is how often the inner flow of an AGN is fed out of the equatorial plane of the hole.
+for $\alpha=0.03$ and a radiative efficiency of 0.3, with a negligible dependence on the mass, $t_\textup{al}\propto M^{-1/16}$.
+For the sources that accrete close to the Eddington limit this is $\lesssim10^5$~yr, comparable to the duration of a single accretion event \citep[$\sim10^5$~yr;][]{Schawinski2015}.
+The outer disc of an AGN is thus expected to be misaligned for a sizeable part of each event, but not permanently.
+
+A misaligned outer disc is moreover necessary but not sufficient.
+Where the disc is thin and viscous, $\alpha>H/R$, the warp diffuses and the inner disc is forced into the equatorial plane of the BH \citep{BPC,King2005}, for a standard disc within several tens to $\sim10^2\,R_g$ \citep{NatarajanPringle1998}.
+Most of the detected sources require smaller flows (Table~\ref{tab:constraints}), which can be fed with misaligned gas only if the gas is geometrically thick, $H/R\gtrsim\alpha$, out to such radii, or if the inner disc has recently been rearranged, as in 1ES~1927+654 \citep{Trakhtenbrot2019,Ricci2020,Masterson2025}.
+The first case is expected close to the Eddington limit, where radiation pressure makes the inner disc thick (Appendix~\ref{app:params}), and where many of the detected sources accrete \citep[e.g.][]{DoneJin2016,Jin2020}.
+The second suggests that QPOs should appear preferentially where the inner flow has recently been disturbed, such as in changing-look AGNs and tidal disruption events.
 
 %--------------------------------------------------------------------------
-\subsection{Detectability}
-\label{sec5:detect}
+\subsection{Comparison with the measured spins}
+\label{sec5:spin}
 
+Six sources of Table~\ref{tab:catalog} have a spin measured from the X-ray reflection spectrum in the compilation of \citet{Reynolds2021}.
+All six belong to the group that requires a fast prograde spin (Sect.~\ref{sec3:highP}), and all six are found to spin fast (Table~\ref{tab:spins}).
+The agreement is not by itself a strong test, because the sources with a measured spin are selected in X-ray flux, which favours rapidly spinning BHs \citep{Reynolds2021}.
+The two measurements together, however, constrain the mass, since at each spin only the masses with $P_\textup{min}(a)<m\,\nu_0<g_\textup{max}(a)$ are valid (Eq.~\ref{eq4:window}).
+
+The last column of Table~\ref{tab:spins} gives the masses compatible with both the QPO and the measured spin.
+The lowest published estimates are excluded for all the sources except MCG-06-30-15 and NGC~4151, and the highest ones for all except Mrk~766.
+The most restricted source is NGC~1365, for which the published masses span a factor of $\simeq30$ and the valid ones a factor of $\simeq4$.
+The upper limits depend only on the Kerr metric, the lower ones also on the structure of the flow (Appendix~\ref{app:params}).
+
+\begin{table}
+\caption{Masses compatible with the QPO and with the spin measured from X-ray reflection, for the fiducial parameters.}
+\label{tab:spins}
+\centering
+\begin{tabular}{lccc}
+\toprule
+Source & $a$ & \multicolumn{2}{c}{$M$ [$10^6\,M_\odot$]} \\
+\cmidrule{3-4}
+ & & published & valid \\
+\midrule
+Mrk 766         & $>0.92$                & 1.3--7.4 & 3.2--7.4 \\
+MCG-06-30-15    & $0.91^{+0.06}_{-0.07}$ & 1.2--58  & 1.2--19 \\
+1H 0707-495 (a) & $>0.94$                & 2--86    & 3.3--38 \\
+1H 0707-495 (b) & $>0.94$                & 2--86    & 7.3--84 \\
+NGC 1365        & $>0.97$                & 2--63    & 11--48 \\
+NGC 5506        & $0.93\pm0.04$          & 4--100   & 4.7--80 \\
+NGC 4151        & $>0.9$                 & 2.5--51  & 2.5--18 \\
+\bottomrule
+\end{tabular}
+\tablefoot{
+Spins from \citet{Reynolds2021}; lower limits are combined with $a\leq0.998$.
+Published masses as in Table~\ref{tab:catalog}.
+Last column: part of the published range for which a valid configuration exists at a spin within the measured interval.
+}
+\end{table}
+
+%--------------------------------------------------------------------------
+\subsection{Rarity of QPOs in AGNs}
+\label{sec5:rarity}
+
+Low-frequency QPOs are common in XRBs, whereas in AGNs only the fifteen X-ray candidates of Table~\ref{tab:catalog} have been reported.
+Within the model, an XRB and an AGN with the same $P$ and the same disc parameters are equivalent (Sect.~\ref{sec2:scaling}), so that the difference must come from the region of parameter space that the two classes occupy, from the supply of misaligned gas, or from the observations.
+The sample is too small to choose between these explanations, which are not mutually exclusive, but the model allows us to comment on each of them.
+
+\paragraph{Parameter space.}
+At fixed disc parameters the valid region is the same for the two classes.
+Its only sharp edge (Eq.~\ref{eq4:numax}) forbids periods shorter than 1~min for $M=10^6\,M_\odot$ and than 17~h for $M=10^9\,M_\odot$; below it every $P$ is valid for some spin (Sect.~\ref{sec4:rmax}), and the counterparts of type-C QPOs are valid for AGNs exactly as they are for XRBs (Sect.~\ref{sec4:AP}).
+The two classes could differ only indirectly.
+If they had different spins, they would populate different intervals of $P$; the available measurements do not indicate this, since rapidly spinning BHs dominate in both \citep{Reynolds2021}.
+If their inner flows had a different structure, the lower edge of the valid region would differ (Appendix~\ref{app:params}).
+A constant thickness, our fiducial profile, is that of a radiation-pressure dominated disc \citep{accretion}, but a hot flow may also be described by a roughly constant aspect ratio, for which the valid interval of $P$ is much wider (Table~\ref{tab:q}).
+Many of the AGNs of Table~\ref{tab:catalog} are narrow-line Seyfert~1 galaxies, which accrete at a high fraction of the Eddington rate \citep[e.g.][]{DoneJin2016,Jin2020}: if their inner flows were of the first kind, and those of XRBs in the hard state of the second, only compact flows, with $P$ close to $g_\textup{max}(a)$, could produce a QPO in these AGNs.
+The difference would come from the accretion state, not from the mass.
+The model allows this possibility but does not establish it, because the thickness profile of the inner flow is not known in either class.
+
+\paragraph{Supply.}
+The supply of misaligned gas is permanent in XRBs and intermittent in AGNs (Sect.~\ref{sec5:align}).
+This lowers the fraction of AGNs with a QPO at any given time, by a factor that depends on how often, for how long, and out to which radius the inner flow is fed out of the equatorial plane of the BH.
+The scaling with mass does not constrain any of these quantities.
+
+\paragraph{Detectability.}
 That QPOs like those of XRBs, scaled to the masses of AGNs, would be very difficult to detect with the available data was shown by \citet{VaughanUttley2005} with simulated light curves, and it is commonly regarded as the main reason for the lack of detections \citep[e.g.][]{Jin2020}.
-Here we combine this argument with the validity conditions of the model, in order to determine which configurations remain observable.
-
+The model turns this argument into limits on the mass and on the spin.
 An observation of duration $T_\textup{obs}$ covers
 \begin{equation}
     \label{eq5:Ncyc}
     N_\textup{cyc}=\nu_\textup{obs}\,T_\textup{obs}=\frac{P\,T_\textup{obs}}{m\,(1+z)}
 \end{equation}
 precession periods (Eq.~\ref{eq3:nurest}).
-At fixed $P$, hence at fixed validity, this number decreases as $1/m$: the configuration with $P=100$~Hz\,$M_\odot$ gives $1.4\times10^6$ cycles in 135~ks around a $10\,M_\odot$ hole, and 1.4 cycles around a hole of $10^7\,M_\odot$.
-This is the one respect in which the two classes are not equivalent, because $T_\textup{obs}$ is fixed by the instrument and not by the source.
-We count a QPO as detectable if the observation covers at least $N_\textup{min}$ cycles, which adds to the conditions on $P$ a condition on the frequency alone, independent of the mass:
-\begin{equation}
-    \label{eq5:numin}
-    \nu_\textup{obs}\geq\nu_\textup{min}\doteq\frac{N_\textup{min}}{T_\textup{obs}} .
-\end{equation}
-For a single uninterrupted exposure we take $T_\textup{obs}=135$~ks, the longest allowed by the orbit of \textit{XMM-Newton} \citep{XMMUHB}, with which most of the QPOs of Table~\ref{tab:catalog} were found.
-The choice of $N_\textup{min}$ depends on the strength and width of the signal.
-A strictly sinusoidal modulation is difficult to distinguish from red noise when fewer than about two cycles are observed, and relatively easy with about five \citep{Vaughan2016}; for a weak, broad QPO considerably more than 100 cycles are needed \citep{VaughanUttley2005}.
-We adopt $N_\textup{min}=5$ as the least restrictive requirement, and give the results for $N_\textup{min}=100$ for comparison.
-Then $\nu_\textup{min}=3.7\times10^{-5}$~Hz, a period of 7.5~h ($7.4\times10^{-4}$~Hz, 23~min, for $N_\textup{min}=100$).
-
-In the $(M,\nu_0)$ plane of Fig.~\ref{fig:mfmap} this is a horizontal line, and together with the upper edge of the valid band (Eq.~\ref{eq4:numax}) it leaves a triangle,
-\begin{equation}
-    \label{eq5:triangle}
-    \nu_\textup{min}\,(1+z)\leq\nu_0<\frac{g_\textup{max}(a)}{m},
-\end{equation}
-which is empty for
+At fixed $P$, hence at fixed validity, this number decreases as $1/m$, because $T_\textup{obs}$ is fixed by the instrument and not by the source: here the two classes are not equivalent.
+If at least $N_\textup{min}$ cycles are needed for a detection, a QPO is observable only for $\nu_\textup{obs}\geq N_\textup{min}/T_\textup{obs}$.
+In the $(M,\nu_0)$ plane of Fig.~\ref{fig:mfmap} this is a horizontal line, which together with the upper edge of the valid band (Eq.~\ref{eq4:numax}) leaves a triangle, empty for
 \begin{equation}
     \label{eq5:Mdet}
-    M>4.4\times10^{8}\,M_\odot\left(\frac{T_\textup{obs}}{135~\textup{ks}}\right)\left(\frac{N_\textup{min}}{5}\right)^{-1}(1+z)^{-1}
+    M>4.4\times10^{8}\,M_\odot\left(\frac{T_\textup{obs}}{135~\textup{ks}}\right)\left(\frac{N_\textup{min}}{5}\right)^{-1}(1+z)^{-1} .
 \end{equation}
-($2.8\times10^8\,M_\odot$ for $a\leq0.998$), and for $M>3.0\times10^6\,M_\odot$ for retrograde flows.
-Below these masses, the condition $P\geq m\,\nu_\textup{min}\,(1+z)$ removes the lower part of the valid band, and the part that is left requires a spin that increases with the mass (Table~\ref{tab:AP}).
-For $M=10^6\,M_\odot$, $P\geq37$~Hz\,$M_\odot$, which leaves most of the interval of type-C QPOs and all spins with $a\gtrsim0.1$.
-For $M=10^7\,M_\odot$, $P\geq370$~Hz\,$M_\odot$: the whole interval of type-C QPOs is lost, and only flows with $a\gtrsim0.5$ and $\bar r\lesssim7\,R_g$ remain.
-For $M=10^8\,M_\odot$, $P\geq3.7\times10^3$~Hz\,$M_\odot$, which is valid only for $a\gtrsim0.94$ and $\bar r\lesssim2.2\,R_g$, in an interval of frequencies 0.6~dex wide.
-The counterparts of type-C QPOs ($P\leq300$~Hz\,$M_\odot$) can be detected in a single exposure only for $M\leq8\times10^6\,M_\odot$, and those at $P\leq10$~Hz\,$M_\odot$, i.e.\ below 1~Hz in a $10\,M_\odot$ binary, only for $M\leq2.7\times10^5\,M_\odot$.
-For $N_\textup{min}=100$ all these masses are lower by a factor of 20: no valid configuration is detectable above $2.2\times10^7\,M_\odot$, and the counterparts of type-C QPOs only below $4\times10^5\,M_\odot$.
+
+We take $T_\textup{obs}=135$~ks, the longest exposure allowed by the orbit of \textit{XMM-Newton} \citep{XMMUHB}, with which most of the QPOs of Table~\ref{tab:catalog} were found, and $N_\textup{min}=5$ as the least restrictive requirement: this is enough for a strictly sinusoidal modulation \citep{Vaughan2016}, whereas a weak, broad QPO needs considerably more than 100 cycles \citep{VaughanUttley2005}, which lowers all the masses given here by more than a factor of 20.
+The observed frequency must then be higher than $3.7\times10^{-5}$~Hz, a period of 7.5~h.
+The counterparts of type-C QPOs ($P\lesssim300$~Hz\,$M_\odot$) can be detected only for $M\lesssim8\times10^6\,M_\odot$, and at higher masses only the fastest configurations are left, with $a\gtrsim0.5$ and $\bar r\lesssim7\,R_g$ for $M=10^7\,M_\odot$, and $a\gtrsim0.94$ and $\bar r\lesssim2.2\,R_g$ for $M=10^8\,M_\odot$.
 
 This selection accounts for the distribution of the observed sample.
-Twelve of the fifteen sources have $\nu_\textup{obs}>3.7\times10^{-5}$~Hz, and for the masses of the catalogue, a few $10^6$ to a few $10^7\,M_\odot$, Eq.~\eqref{eq5:numin} selects $P\gtrsim10^2$-$10^3$~Hz\,$M_\odot$, the interval in which the sample is concentrated (Sect.~\ref{sec4:AP}).
-The fast prograde spins and compact flows required by ten sources (Sect.~\ref{sec3:highP}) are therefore, at least in part, a consequence of the selection: they are the only valid configurations whose period is short enough to be seen in one exposure.
-The three sources at lower frequencies are those found by other means: J1347 and NGC~4945 in monitoring campaigns \citep{Carpano2018,Smith2020}, and J1257, which covers 4.5 cycles in 135~ks and for which only a few cycles were observed \citep{j1257}.
-The same numbers explain the weakness of the sample.
-Apart from 1ES~1927+654, all the sources cover fewer than 100 cycles in 135~ks, and most of them between 8 and 40, well below the number required for a secure detection of a weak QPO \citep{VaughanUttley2005}; this is consistent with the fact that only one QPO is confirmed by independent analyses (Sect.~\ref{sec:intro}).
-
-Monitoring campaigns reach much lower frequencies: with $T_\textup{obs}=10$~yr and $N_\textup{min}=5$, $\nu_\textup{min}=1.6\times10^{-8}$~Hz and the counterparts of type-C QPOs are covered up to $M\sim10^8\,M_\odot$.
-The number of cycles is however not the only requirement.
-The variability of AGNs is red noise, and the intermittent sampling of the monitoring redistributes the power of a QPO over a broad range of frequencies: \citet{VaughanUttley2005} show that even a strong type-C QPO, scaled to $10^7\,M_\odot$, would not be recovered from the best monitoring light curves available.
-Significances computed without an explicit model of the red-noise continuum, or without accounting for the gaps, are overestimated \citep{VaughanUttley2006,Gurpide2025}, as found for NGC~4945 (Sect.~\ref{sec:intro}).
-Equation~\eqref{eq5:numin} is thus a necessary condition, and the masses above are upper limits.
-
-Detectability also interacts with alignment.
-A QPO that is not sustained must last $N_\textup{min}$ cycles to be recognised, which replaces condition (ii) with $N_a>N_\textup{min}$.
-Since $g\,\tau_a\propto h_\textup{ISCO}^2/\alpha$ (Eq.~\ref{eqA:scal}), this is exactly condition (ii) for a flow with $h_\textup{ISCO}^2/\alpha$ lower by a factor of $N_\textup{min}$, and the result can be read in Appendix~\ref{app:params}: for $N_\textup{min}=10$, at $a=0.5$ the largest valid radius decreases from 20 to $\simeq11\,R_g$ and $P_\textup{min}$ increases from 19 to $\simeq64$~Hz\,$M_\odot$ (Table~\ref{tab:hr_alpha}; cf.\ Fig.~\ref{fig:Na}).
-For $a\geq0.965$, where wave propagation sets $r_\textup{max}$ and $N_a>10$ at all the valid radii, the valid region does not change.
-This is the quantitative form of the criterion $Q>2$ of \citet{Motta2017} (Sect.~\ref{sec2:timescales}).
+Twelve of the fifteen sources lie above the limit in frequency; the other three were found in monitoring campaigns \citep[J1347 and NGC~4945;][]{Carpano2018,Smith2020}, or cover only a few cycles \citep[J1257;][]{j1257}.
+The fast prograde spins and the compact flows required by ten sources (Sect.~\ref{sec3:highP}) are therefore, at least in part, a consequence of the selection: for $M\gtrsim3\times10^6\,M_\odot$ all the retrograde configurations are too slow to be detected in one exposure, and the lowest prograde spin that can be detected increases with the mass.
+Monitoring campaigns reach much lower frequencies, but the variability of AGNs is red noise: \citet{VaughanUttley2005} show that even a strong type-C QPO, scaled to $10^7\,M_\odot$, would not be recovered from the best light curves available to them, and that several years of continuous monitoring are probably required.
 
 %--------------------------------------------------------------------------
 \subsection{Limits of the analysis}
@@ -208,72 +206,68 @@ This is the quantitative form of the criterion $Q>2$ of \citet{Motta2017} (Sect.
 
 \paragraph{The sample.}
 Only the QPO of RE~J1034+396 is confirmed by independent analyses, and the masses of most sources are uncertain by an order of magnitude (Sect.~\ref{sec:intro}).
-The constraints of Sect.~\ref{sec:results} are conditional on the QPO being real and on the model being applicable; the general results of Sect.~\ref{sec:general} and of this section do not depend on the sample.
+Significances computed without an explicit model of the red-noise continuum, or without accounting for the gaps in the light curve, are overestimated \citep{VaughanUttley2006,Gurpide2025}.
+The constraints of Sect.~\ref{sec:results} are conditional on the QPO being real and on the model being applicable; the properties of the valid region (Sect.~\ref{sec:general}) do not depend on the sample.
 
-\paragraph{The model.}
-The alignment rate is a first-order result of the linear theory of bending waves, which is not satisfied close to the ISCO of a rapidly spinning hole (Sect.~\ref{sec2:timescales}), where most of the configurations required by the sources with high $P$ lie; there the choice of $\Omega_\textup{loc}$ changes $t_\textup{align}$ by up to a factor of five.
-The lower edge of the valid region, $P_\textup{min}(a)$, and the values of $N_a$ carry this uncertainty and those on $(h_\textup{ISCO},\alpha)$ and on the thickness profile (Appendix~\ref{app:params}), whereas the upper edge and all the results that follow from it (minimum spins, maximum masses, Eq.~\ref{eq5:Mdet}) depend only on the Kerr metric and on the surface-density profile.
-Since we require a single cycle before alignment, the valid regions are upper envelopes.
+\paragraph{The inner region of the flow.}
+The alignment rate is a first-order result of the linear theory of bending waves, whose validity condition is not satisfied close to the ISCO of a rapidly spinning BH (Sect.~\ref{sec2:timescales}), where most of the configurations required by the sources with high $P$ lie.
+There the choice of $\Omega_\textup{loc}$ changes $t_\textup{align}$ by up to a factor of five, and by more very close to the ISCO (Appendix~\ref{appM:omloc}).
+The lower edge of the valid region, $P_\textup{min}(a)$, and the values of $N_a$ carry this uncertainty and those on the disc parameters (Appendix~\ref{app:params}), whereas the upper edge and all the results that follow from it (minimum spins, maximum masses, Eq.~\ref{eq5:Mdet}) depend only on the Kerr metric.
+Since we require a single cycle before alignment, the valid regions are upper envelopes: with two cycles, as in \citet{Motta2017}, the largest valid radius is smaller by about $20\%$ where alignment sets it.
+More generally, by Eq.~\eqref{eqA:scal} requiring $N$ cycles in condition (ii) is equivalent to dividing $h_\textup{ISCO}^2/\alpha$ by $N$, and the effect can be read in Table~\ref{tab:hr_alpha}.
 
-\paragraph{The spin of XRBs.}
-For the fiducial parameters, a flow around a hole with $a\geq0.9$ is valid only for $P\gtrsim330$~Hz\,$M_\odot$, i.e.\ above $\simeq30$~Hz for $M=10\,M_\odot$ (Table~\ref{tab:window}).
+\paragraph{The thickness of the flow.}
+For the fiducial parameters, a flow around a BH with $a\geq0.9$ is valid only for $P\gtrsim330$~Hz\,$M_\odot$, i.e.\ above $\simeq30$~Hz for $M=10\,M_\odot$ (Table~\ref{tab:window}).
 Reflection gives $a>0.9$, as a lower limit or as the central value, for eight XRBs in the compilation of \citet{Reynolds2021}.
-Seven of them show type-C QPOs at $0.1$--$10$~Hz. % i don0t want to list them, just cite the paper to say they are there
-In these seven sources the measured spin is therefore outside the valid region at the frequencies of the observed QPOs.
-The values of $h_\textup{ISCO}$ and $\alpha$ remove the tension only for the fastest of these QPOs.
-At fixed $a$ and $P$ the precession radius is fixed, and by Eq.~\eqref{eqA:scal} the two conditions of Eq.~\eqref{eq2:Ncond} become a lower limit on $h_\textup{ISCO}$ and an upper limit on $\alpha$ (Figure~\ref{fig:xrb}).
-For $a=0.9$ and $M=10\,M_\odot$, a QPO at 10~Hz ($\bar r=14\,R_g$) requires $h_\textup{ISCO}>0.13$, and $\alpha<1.4\times10^{-2}$ if $h_\textup{ISCO}=0.3$; one at 1~Hz ($\bar r=46\,R_g$) requires $h_\textup{ISCO}>0.25$ and $\alpha<1.1\times10^{-3}$; one at 0.1~Hz ($\bar r=151\,R_g$) requires $h_\textup{ISCO}>0.48$ and, at that thickness, $\alpha<3\times10^{-4}$.
-For $a=0.998$ wave propagation alone requires $h_\textup{ISCO}>0.46$ at 10~Hz and $h_\textup{ISCO}>0.86$ at 1~Hz.
-
+Seven of them show type-C QPOs at $0.1$--$10$~Hz \citep[e.g.][]{Motta2011,Motta2012,Motta2015,Bharali2019,Nath2024,Debnath2026}. % i don0t want to list them, just cite the paper to say they are there
+% Motta+2011: GX 339-4, 0.2-9 Hz; Motta+2012: GRO J1655-40, 0.1-13 Hz in the hard and hard-intermediate states.
+% Motta+2015: GX 339-4, GRO J1655-40, 4U 1630-47, XTE J1752-223; Bharali+2019: GRS 1716-249; Nath+2024: EXO 1846-031; Debnath+2026: GS 1354-64.
+% V404 Cyg, the eighth source, has QPOs at 0.07-1 Hz that can be interpreted as type C (Huppenkothen+2017, arXiv:1610.08653).
+In these seven sources the measured spin is outside the valid region at the frequencies of the observed QPOs.
 The tension originates in the thickness profile.
-For $q=3/2$ the thickness is $H=h_\textup{ISCO}\,r_\textup{ISCO}\,R_g$ at all radii, i.e.\ $0.23\,R_g$ for $a=0.9$ and $h_\textup{ISCO}=0.1$.
-At $\bar r=46\,R_g$ the aspect ratio is then $H/R=5\times10^{-3}$, that of a thin disc and not of a hot flow, and the radius is beyond the limit of the bending-wave regime, $10\,r_\textup{ISCO}=23\,R_g$ (Sect.~\ref{sec2:timescales}).
-The sound speed is correspondingly low, so that bending waves are slow and alignment is fast.
-For a flow of constant aspect ratio ($q=1/2$; Appendix~\ref{appA:q}) wave propagation is not a constraint at these radii, and for $a=0.9$ and $h_\textup{ISCO}=0.2$ alignment requires $\alpha<1.2\times10^{-2}$, $1.9\times10^{-2}$ and $5.1\times10^{-2}$ at 0.1, 1 and 10~Hz ($\alpha<0.5$, $0.6$ and $1.0\times10^{-2}$ for $a=0.998$).
-With $h_\textup{ISCO}=0.2$ and $\alpha=0.01$, $a=0.9$ is valid down to $P=0.15$~Hz\,$M_\odot$ and $a=0.95$ down to $2.2$~Hz\,$M_\odot$.
-The tension is thus removed for a thick flow of constant aspect ratio and low viscosity: for $h_\textup{ISCO}=0.2$-$0.3$, $\alpha\lesssim0.01$-$0.03$ at $a=0.9$-$0.95$ and $\alpha\lesssim0.005$-$0.01$ at $a=0.998$ (Figure~\ref{fig:xrb}).
+With a constant thickness, the large flow needed to precess at low frequency around a rapidly spinning BH is thin at its outer edge: for a QPO at 1~Hz around a $10\,M_\odot$ BH with $a=0.9$ it extends to $\bar r\simeq46\,R_g$, where $H/R\simeq5\times10^{-3}$.
+Bending waves are then slow, and alignment is fast.
+The tension is removed for a thick flow of constant aspect ratio and low viscosity, $h_\textup{ISCO}=0.2$--$0.3$ and $\alpha\lesssim0.005$--$0.03$ depending on the spin (Table~\ref{tab:xrb}; Appendix~\ref{appA:q}).
 The lower edge of the valid region is therefore the least secure result of the model, and it depends on the thickness profile more than on $h_\textup{ISCO}$ and $\alpha$.
 
 \paragraph{The extent of the flow.}
-The precessing flow is the region that emits the X-rays.
-Reverberation lags and microlensing locate this region within a few tens of $R_g$ of the hole \citep[e.g.][]{Uttley2014}, which is consistent with the compact flows of the sources with high $P$, but not with the largest valid radii, $\bar r\simeq46$ and $74\,R_g$, found for J1231 and NGC~4945 (Sect.~\ref{sec3:lowP}).
-For a flow of constant aspect ratio the valid radii of the same two sources reach $71$ and $234\,R_g$ (Appendix~\ref{appA:q}), so that this limit matters more.
+The precessing flow is the region that emits the X-rays, which reverberation lags and microlensing locate within a few tens of $R_g$ of the BH \citep[e.g.][]{Uttley2014}.
+This is consistent with the compact flows of the sources with high $P$, but not with the largest valid radii found for J1231 and NGC~4945 (Table~\ref{tab:constraints}), which are even larger for a flow of constant aspect ratio (Appendix~\ref{appA:sources}).
 If the flow cannot extend that far, the lower part of the valid band is lost, and with it the counterparts of the slowest type-C QPOs, independently of their detectability.
 
 \paragraph{Accretion state and other models.}
-The equivalence at fixed $P$ holds for every model in which the QPO frequency is a combination of the frequencies of Sect.~\ref{sec2:kerr}, and so does the argument of Sect.~\ref{sec5:detect}; the valid band and the alignment time are instead specific to the precessing flow.
+The equivalence at fixed $P$ holds for every model in which the QPO frequency is a combination of the frequencies of Sect.~\ref{sec2:kerr}, and so does the argument on detectability; the valid band and the alignment time are instead specific to the precessing flow.
 Scaled to $10\,M_\odot$, most of the sample lies at $\sim100$~Hz, in the range of the high-frequency QPOs of XRBs (Sect.~\ref{sec4:AP}), and it is commonly interpreted in that framework \citep{Smith2021,Zhang2025}; the QPO of RE~J1034+396, in particular, has been proposed as the counterpart of the 67~Hz QPO of GRS~1915+105 \citep{Jin2020}.
-High-frequency QPOs are rare in XRBs as well: they are detected in fewer than 10\% of the observations of fewer than one third of the sources, and only in a specific accretion state \citep{VaughanUttley2005}.
-The QPO of RE~J1034+396 is likewise present only in a specific spectral state \citep{Jin2020}.
-If the QPOs of AGNs are counterparts of the high-frequency QPOs, their rarity therefore has an analogue in XRBs, and the dependence on the accretion state is a fourth factor, which our analysis addresses only partially by variyng the value of $q$.
+High-frequency QPOs are rare in XRBs as well: a systematic search in the \textit{RXTE} observations of 22 sources found 11 of them, all in two sources \citep{Belloni2012}.
+If the QPOs of AGNs are their counterparts, their rarity has an analogue in XRBs, and the accretion state plays a role that our analysis addresses only partially, by varying $q$.
 
-Models based on trapped oscillations of the disc \citep{wagoner,kato} or on the accretion-ejection instability \citep{AEI,AEI_SMBH} do not require a misaligned flow, and for them the second explanation would take a different form: the relevant times are the growth and damping times of the modes.
+Models based on trapped oscillations of the disc \citep{wagoner,kato} or on the accretion-ejection instability \citep{AEI,AEI_SMBH} do not require a misaligned flow, and the arguments of Sect.~\ref{sec5:align} do not apply to them: the relevant times are the growth and damping times of the modes.
 We leave to future work the extension of the analysis of Sects.~\ref{sec:model}--\ref{sec:general} to these models.
 
-%--------------------------------------------------------------------------
-\subsection{Conclusions}
-\label{sec5:conclusions}
+%==========================================================================
+\section{Conclusions}
+\label{sec:conclusions}
+%==========================================================================
 
-We applied the model of a rigidly precessing inner flow, with the conditions on wave propagation and alignment of \citet{Motta2017}, to the fifteen AGNs with a reported X-ray QPO and to the whole mass-frequency plane.
+We applied the model of a rigidly precessing inner flow, with the conditions on wave propagation and alignment of \citet{Motta2017}, to the fifteen AGNs with a reported X-ray QPO.
 Our conclusions are the following.
 \begin{enumerate}
     \item The model depends on mass and frequency only through $P=m\,\nu_0$.
-    At fixed disc parameters it reduces to a single function of the spin, the largest valid precession radius $r_\textup{max}(a)$, and the valid configurations are those with $P_\textup{min}(a)<P<g_\textup{max}(a)$.
-    The upper limit is the precession frequency of a ring at the ISCO and does not depend on the disc parameters.
-    \item All the sources admit valid configurations.
-    Ten require a prograde spin $a\gtrsim0.3$-$0.85$ and a flow within $\simeq9\,R_g$, in agreement with the reflection spins available for six of them; the upper limit on $P$ gives a maximal mass, $M<1.62\times10^4\,M_\odot\,(\nu_0/\textup{Hz})^{-1}$, which excludes part of the published mass estimates of NGC~4151 and 1H~0707-495, and of four more sources if $a\leq0.998$.
-    \item The restricted parameter space does not explain the rarity of QPOs in AGNs: the valid region is the same for the two classes and includes the counterparts of type-C QPOs.
-    It could contribute only if AGNs differed from XRBs in spin, which the available measurements do not indicate, or in the thickness, its radial profile and the viscosity of the inner flow.
-    The radial profile matters most: with a constant aspect ratio instead of a constant thickness, the lower limit $P_\textup{min}(a)$ decreases by 0.7~dex at $a=0.9$ and by more than two decades for $a\leq0.5$, which also reconciles the model with the high spins measured in XRBs, e.g.\ for $h_\textup{ISCO}=0.3$ and $\alpha\lesssim10^{-2}$ at all spins up to $0.998$.
-    \item Alignment is fast in both classes.
-    The number of cycles completed by a freely precessing flow does not depend on the mass, and is below $10^2$ unless the flow is a ring within $1.4$-$2.0\,r_\textup{ISCO}$ ($1.5$-$2.4\,r_\textup{ISCO}$ for a flow of constant aspect ratio).
-    The QPOs of RE~J1034+396 and 1ES~1927+654 are observed over $\sim10^5$ cycles, so their tilt must be maintained or restored, as in XRBs.
-    The duty cycle of QPOs is then set by how often, and for how long, the inner flow is fed out of the equatorial plane of the hole: permanently in XRBs, where the orbital plane fixes the orientation of the disc, and only at the beginning of an accretion event in AGNs, where hole and disc align in less than $\sim10^6$~yr.
-    \item Detectability is the only explanation that follows from the model without further assumptions.
-    Even with the least restrictive requirement of five cycles, a single exposure of 135~ks detects a precessing flow only for $\nu_\textup{obs}\gtrsim4\times10^{-5}$~Hz, which excludes the counterparts of type-C QPOs for $M\gtrsim8\times10^6\,M_\odot$, leaves only rapidly spinning holes with compact flows for $M\sim10^7$-$10^8\,M_\odot$, and nothing above $4\times10^8\,M_\odot$.
-    The concentration of the observed sample at $P\sim10^3$~Hz\,$M_\odot$ is the expected result of this selection.
+    At fixed disc parameters the valid configurations are those with $P_\textup{min}(a)<P<g_\textup{max}(a)$.
+    The upper limit is the precession frequency of a ring at the ISCO and depends only on the Kerr metric; the lower one is set by alignment or, for the highest spins, by wave propagation, and depends on the structure of the flow, above all on its thickness profile.
+    \item All the sources admit valid configurations within their published mass range.
+    Ten require a fast prograde spin, of at least $a\simeq0.3$--$0.8$ depending on the source, in agreement with the spins measured from X-ray reflection in six of them, and a compact flow, within $\simeq11\,R_g$ ($\simeq16\,R_g$ for any disc parameters).
+    The other five admit both signs of the spin and wider flows.
+    \item The upper limit on $P$ gives a maximum mass, $M<1.62\times10^4\,M_\odot\,(\nu_0/\textup{Hz})^{-1}$, which excludes part of the published mass estimates of NGC~4151 and, if its higher-frequency QPO is the fundamental, of 1H~0707-495, and of four more sources if $a\leq0.998$.
+    The limit doubles if the QPO is the second harmonic of the precession.
+    \item The drift of the QPO of 1ES~1927+654 can be interpreted as a contraction of the flow by a factor of $\simeq1.8$, which for the fiducial parameters requires $0.83\lesssim a\lesssim0.96$ and $M\lesssim1.7\times10^6\,M_\odot$, the tightest constraint of the sample.
+    \item Alignment is fast.
+    The number of cycles completed by a freely precessing flow does not depend on the mass, and for $|a|\gtrsim0.2$ it is below $10^2$ unless the flow ends within $\simeq2\,r_\textup{ISCO}$, whereas the QPOs of RE~J1034+396 and 1ES~1927+654 are observed over $\gtrsim10^5$ cycles.
+    In the detected sources, as in XRBs, the tilt must therefore be maintained or restored by a supply of misaligned gas: if QPOs are due to precession, they show that the inner flow is being fed out of the equatorial plane of the BH.
+    \item The rarity of QPOs in AGNs does not contradict the scaling with mass, which is exact within the model.
+    The two classes differ in the quantities that do not scale: the supply of misaligned gas, permanent in XRBs and intermittent in AGNs, and the length of the observations.
+    Even with the least restrictive requirement of five cycles, a single exposure of 135~ks cannot detect the counterparts of type-C QPOs for $M\gtrsim8\times10^6\,M_\odot$, and selects compact flows around rapidly spinning BHs, as observed.
 \end{enumerate}
-The rarity of QPOs in AGNs is thus not a failure of the scaling with mass.
-The scaling holds exactly within the flow; the two classes differ in the quantities that do not scale, the length of the observations and the supply of misaligned gas.
-The first can be tested with long, evenly sampled monitoring of AGNs with $M\lesssim10^7\,M_\odot$ at frequencies of $10^{-6}$-$10^{-4}$~Hz, where the counterparts of type-C QPOs are expected.
-The second predicts that QPOs appear preferentially in sources whose inner flow has recently been rearranged, such as changing-look AGNs and tidal disruption events.
+Both differences can be tested.
+Long, evenly sampled monitoring of AGNs with $M\lesssim10^7\,M_\odot$ at frequencies of $10^{-6}$--$10^{-4}$~Hz would reach the counterparts of type-C QPOs.
+If the tilt depends on the supply, QPOs should appear preferentially in sources whose inner flow has recently been rearranged, such as changing-look AGNs and tidal disruption events.

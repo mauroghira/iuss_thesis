@@ -100,7 +100,7 @@ Following \citet{FoucartLai2014}, we define the sound speed through the vertical
 \end{equation}
 where the vertical epicyclic frequency $\Omega_z$ is the restoring frequency of vertical hydrostatic equilibrium.
 \citet{Motta2017} use instead $c_s=H\,\Omega_\textup{K}$, with $\Omega_\textup{K}$ the Newtonian Keplerian frequency.
-The two definitions coincide in Newtonian gravity, but around a spinning hole $\Omega_z<\Omega_\textup{K}$ for $a>0$ and $\Omega_z>\Omega_\textup{K}$ for $a<0$ at every $r\geq r_\textup{ISCO}$.
+The two definitions coincide in Newtonian gravity, but around a spinning BH $\Omega_z<\Omega_\textup{K}$ for $a>0$ and $\Omega_z>\Omega_\textup{K}$ for $a<0$ at every $r\geq r_\textup{ISCO}$.
 The effect of this difference on the timescales introduced below is assessed in Appendix~\ref{app:choices}.
 
 To compute $c_s$, we reconstruct the thickness $H$ of the disc from the aspect ratio, assuming the radial profile of \citet{Motta2017},
@@ -181,14 +181,13 @@ for three reasons, discussed in Appendix~\ref{appM:omloc}.
 First, Eq.~\eqref{eq2:BC} holds by construction for every $\Sigma$, $a$ and $r_\textup{out}$.
 Second, $\Omega_\textup{LT}$ and $\mathcal{Z}\Omega_\varphi$ coincide at first order in the deviation from Keplerian motion, and wherever the bending-wave equations hold their relative difference, $\Omega_\textup{LT}/(2\Omega_\varphi)$, is of the order of the terms in $H/R$ that those equations neglect: the linear theory cannot distinguish between them.
 Third, with $\Omega_\textup{loc}=\Omega_\textup{LT}$ a narrow ring precesses at the exact nodal frequency of its geodesics, so that the single-particle limit of Sect.~\ref{sec2:pif} is recovered, with the same rate, in the observable frequency and in the stress.
-With respect to the closure of \citet{Motta2017}, our $t_\textup{align}$ differs by less than $5\%$ for $|a|\leq0.2$ and $r_\textup{out}\geq3\,r_\textup{ISCO}$, but by much more in compact flows around rapidly spinning prograde holes: it is shorter by up to a factor of about five at $r_\textup{out}\simeq2.2\,r_\textup{ISCO}$, and longer close to the ISCO, where the ratio of the two diverges (Fig.~\ref{fig:omloc_choice} and Appendix~\ref{appM:omloc}).
+With respect to the closure of \citet{Motta2017}, our $t_\textup{align}$ differs by less than $5\%$ for $|a|\leq0.2$ and $r_\textup{out}\geq3\,r_\textup{ISCO}$, but by much more in compact flows around rapidly spinning prograde BHs: it is shorter by up to a factor of about five at $r_\textup{out}\simeq2.2\,r_\textup{ISCO}$, and longer close to the ISCO, where the ratio of the two diverges (Fig.~\ref{fig:omloc_choice} and Appendix~\ref{appM:omloc}).
 In such flows the validity condition of the linear theory is itself violated, so that the choice of $\Omega_\textup{loc}$ is actually a systematic uncertainty that cannot be settled within it.
 
 The first-order solution holds for a small warp and a small twist gradient, $\gamma\ll\alpha\Omega_\varphi$, and $\alpha\lesssim H/R$ \citep{FoucartLai2014}.
 With $H/R=h_\textup{ISCO}\,r_\textup{ISCO}/r$ for $q=3/2$, the last condition reads $r\lesssim r_\textup{ISCO}\,h_\textup{ISCO}/\alpha$: for our fiducial values $(h_\textup{ISCO} = 0.1,\,\alpha=0.01)$ the bending-wave regime extends to $\simeq10\,r_\textup{ISCO}$.
 
 
-% forse sposterie  la seconda parte direttamentre nella sezione di discussion, lasciando solo la definizione dei due constraint per poi introudrre lo scaling con la mssa qui
 \subsection{Conditions for precession and observation}
 \label{sec:cond}
 
@@ -198,16 +197,7 @@ According to \citet{Motta2017} two conditions are required:
 (ii) the flow must not align with the BH equatorial plane within one precession period, $t_\textup{align}>1/\nu_0$, otherwise the precession is damped before a single cycle is completed and no periodic modulation can arise\footnote{\citet{Motta2017} impose the stricter condition $t_\textup{align}>2/\nu_0$, arguing that QPOs have quality factor $Q>2$ and that $Q$ approximates the number of precession cycles within $t_\textup{align}$. Since $Q>2$ is a classification convention, and the relation between $Q$ and $\nu_0 t_\textup{align}$ holds only up to a factor of order unity, we adopt the minimal requirement of one complete cycle. The allowed regions found here are therefore upper envelopes, whereas the excluded regions hold a fortiori under the stricter criterion.}.
 
 Condition (ii) compares $t_\textup{align}$ with a timescale of the flow itself.
-How often a QPO is visible depends instead on how $t_\textup{align}$ compares with the times on which misaligned gas reaches the inner disc.
-Assume that such episodes occur as a stationary Poisson process of rate $\Gamma$, and that after each episode the flow precesses visibly for a time $t_\textup{align}$ (and only if conditions (i) and (ii) hold).
-At a random time $t$, the time $s$ elapsed since the last episode has the distribution of the waiting time of a Poisson process, $\textup{Pr}(s\le\tau)=1-e^{-\Gamma\tau}$ for $\tau\ge0$.
-A QPO is visible at $t$ if and only if $s<t_\textup{align}$, so the fraction of time during which it is visible is
-\begin{equation}
-    \label{eq2:duty}
-    f_\textup{QPO}=1-e^{-\Gamma t_\textup{align}}\simeq\Gamma\,t_\textup{align}\qquad(\Gamma t_\textup{align}\ll1).
-\end{equation}
-In XRBs the companion keeps supplying misaligned gas, which corresponds to $\Gamma t_\textup{align}\gtrsim1$ and $f_\textup{QPO}\simeq1$; in AGNs $\Gamma$ is unknown and may be small.
-Equation~\eqref{eq2:duty} also holds when overlapping episodes simply restart the precession, since visibility depends only on the time since the last episode.
+How often a QPO is visible depends instead on the supply of misaligned gas to the inner disc, which we discuss in Sect.~\ref{sec5:align}.
 
 
 \subsection{Exact scalings and reduction to the $(a,P)$ plane}
@@ -268,10 +258,12 @@ The lower limit comes from Eq.~\eqref{eq2:Ncond}.
 For $q=3/2$ the product $g\,\tau_w$ increases and $g\,\tau_a$ decreases monotonically with $r_\textup{out}$: relative to its own precession period, a wider flow is crossed more slowly and aligns faster.
 This can be proved analytically for $a\leq0.95$, and we verified it numerically for every spin $a<1$ of the grid of Sect.~\ref{sec2:numerics}.
 For $a<1$ both conditions hold for $r_\textup{out}\to r_\textup{ISCO}$, because a ring is crossed instantly and has no differential precession; each of them then holds up to a single radius.
+\iffalse
 % Version with the proof in Appendix A (now commented out there):
 %For $a<1$ both conditions hold for $r_\textup{out}\to r_\textup{ISCO}$, because a ring is crossed instantly and has no differential precession.
 %As $r_\textup{out}$ grows, $g\,\tau_w$ increases and $g\,\tau_a$ decreases monotonically, as we prove in Appendix~\ref{appM:monotau}\footnote{For $p=3/5$, $q=3/2$ and $a\leq0.998$. The proof is analytic, except for $g\,\tau_w$ at $a>0.95$, where the last step is numerical. For $q=1/2$, $g\,\tau_w$ is not monotonic (Appendix~\ref{appA:q}).}: relative to its own precession period, a wider flow is crossed more slowly and aligns faster.
 %Each condition therefore holds up to a single radius.
+\fi
 Calling $r_\textup{max}(a)$ the smaller of the two radii, the valid configurations are those with
 \begin{equation}
     \label{eq4:rmax}
@@ -290,7 +282,7 @@ The upper limit depends on the Kerr metric alone, whereas the lower one depends 
 Let $A(P)$ be the set of spins for which a valid $\bar r$ exists at a given $P$.
 At fixed $(h_\textup{ISCO},\alpha, q)$ it is the same for an XRB and for an AGN with the same $P$, whatever their masses.
 A $10\,M_\odot$ BH with a QPO at $\nu_\textup{XRB}$ and an AGN of mass $M$ with a QPO at $\nu_0=\nu_\textup{XRB}\,(10\,M_\odot/M)$ are therefore equally allowed by the model.
-Differences in the occurrence of QPOs must come from the distribution of the two classes in $P$, from different values of $(h_\textup{ISCO},\alpha, q)$, or from quantities that do not enter Eqs.~\eqref{eq2:Ncond} and \eqref{eq2:Pcond}, such as $\Gamma$ in Eq.~\eqref{eq2:duty} or the duration of the observations (Sect.~\ref{sec:discussion}).
+Differences in the occurrence of QPOs must come from the distribution of the two classes in $P$, from different values of $(h_\textup{ISCO},\alpha, q)$, or from quantities that do not enter Eqs.~\eqref{eq2:Ncond} and \eqref{eq2:Pcond}, such as the supply of misaligned gas or the duration of the observations (Sect.~\ref{sec:discussion}).
 
 
 %--------------------------------------------------------------------------
@@ -307,7 +299,7 @@ The solution of Eq.~\eqref{eq2:Pcond}, which is unique (Sect.~\ref{sec2:scaling}
 Because validity depends only on $P$, each spin requires a single one-dimensional evaluation on a grid of $P$, which is then mapped onto any set of masses and frequencies.
 
 The upper limit $r_\textup{out}=200$ is not restrictive, for three reasons.
-First, the precessing flow is the region that emits the X-rays, which is placed within a few tens of $R_g$ of the hole \citep[e.g.][]{Uttley2014}.
+First, the precessing flow is the region that emits the X-rays, which is placed within a few tens of $R_g$ of the BH \citep[e.g.][]{Uttley2014}.
 Second, Eq.~\eqref{eq2:talign} holds only for $r\lesssim r_\textup{ISCO}\,h_\textup{ISCO}/\alpha$ (Sect.~\ref{sec2:timescales}), i.e.\ within $90\,R_g$ for the fiducial parameters, since $r_\textup{ISCO}\leq9$.
 Third, in the fiducial case the largest valid radius exceeds 200 only for $|a|\leq0.01$ (Sect.~\ref{sec4:rmax}), where the model is least reliable.
 In thicker or less viscous flows it does so for more spins (Appendix~\ref{app:params}): for $-0.14\leq a\leq0.095$ if $h_\textup{ISCO}^2/\alpha\simeq10$, and for all $a\leq0.44$ if $h_\textup{ISCO}^2/\alpha=90$; there the size of the flow is limited by the first argument, and not by Eq.~\eqref{eq2:Ncond}.
